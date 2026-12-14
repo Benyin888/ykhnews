@@ -1,0 +1,16 @@
+# SORTWATER 定时构建 —— crontab 用法
+#
+#   crontab -u www-data -e
+#   把下面的行粘进去（路径改成你自己的）
+#
+# 时间都是服务器本地时区。先 `timedatectl` 确认一下是不是你要的时区。
+
+SHELL=/bin/sh
+PATH=/usr/local/bin:/usr/bin:/bin
+MAILTO=""
+
+# 每 6 小时构建一次（01:10 / 07:10 / 13:10 / 19:10）
+10 1,7,13,19 * * * cd /srv/sortwater && /usr/bin/python3 build_static.py --out /srv/sortwater/site >> /var/log/sortwater.log 2>&1
+
+# 每天只构建一次（北京时间 07:10，前提是服务器时区是 Asia/Shanghai）
+# 10 7 * * * cd /srv/sortwater && /usr/bin/python3 build_static.py --out /srv/sortwater/site >> /var/log/sortwater.log 2>&1

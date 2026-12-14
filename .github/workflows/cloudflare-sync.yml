@@ -1,0 +1,56 @@
+# SORTWATER → Cloudflare KV（免费方案）
+#
+# 抓取跑在 GitHub 的 runner 上，结果写进 Cloudflare KV；
+# 线上 Worker 只负责读 KV + 托管静态页，Cloudflare 那边完全不花钱。
+#
+# ── 定时间隔（GitHub 按 job 向上取整到分钟计费）──────────────────────
+#   一次运行实际耗时 40–70 秒 → 计费 1–2 分钟
+#
+#   公共仓库：Actions 不计分钟数 → 10 分钟一次随便跑（下面就是）
+#   私有仓库：免费 2,000 分钟/月，必须改成每小时：
+#             把 cron 换成 '0 * * * *'
+#             10 分钟 = 4,320 次/月 × 1–2 分钟 = 4,320–8,640 分钟 → 必超
+#             60 分钟 = 720 次/月 × 1–2 分钟 = 720–1,440 分钟 → 安全
+#
+# 需要先在仓库 Settings → Secrets and variables → Actions 里配三个 secret：
+#   CF_API_TOKEN        权限：Workers KV Storage → Edit（部署 Worker 还需要 Workers Scripts → Edit）
+#   CF_ACCOUNT_ID       账号 ID
+#   CF_KV_NAMESPACE_ID  Cloudflare 里那个 KV 命名空间的 id
+
+name: Sortwater · News + Markets + Trending
+
+on:
+  schedule:
+    # 每 10 分钟（新闻 + Markets）。GitHub 的定时任务是「尽力而为」，高负载时可能延迟数分钟甚至跳过。
+    - cron: '*/10 * * * *'
+  workflow_dispatch:      # 也支持手动点一下
+
+permissions:
+  contents: read
+
+# 上一轮没跑完就别叠加，避免两个 runner 同时写同一个 KV 键
+concurrency:
+  group: sortwater-news
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    # 正常情况下 1 分钟内跑完；给个上限防止卡死烧分钟数
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # 不装 setup-python：ubuntu-latest 自带 python3（3.12），省 10–15 秒，
+      # 让 job 更稳地落在 1 分钟计费档内。
+      - name: 抓取 + 聚类 + 写入 KV
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
+        run: |
+          python3 -V
+          start=$(date +%s)
+          python3 build_all.py --news --markets --trending
+          echo "本次耗时 $(( $(date +%s) - start ))s（GitHub 按分钟向上取整计费）"

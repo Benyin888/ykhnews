@@ -1,0 +1,15 @@
+[Unit]
+Description=定时重建 SORTWATER（默认每 6 小时，北京时间 07:10 / 13:10 / 19:10 / 01:10）
+Documentation=https://github.com/yourname/sortwater
+
+[Timer]
+# 想做「每天一次」就改成：OnCalendar=*-*-* 07:10:00
+OnCalendar=*-*-* 01,07,13,19:10:00
+# 服务器重启/关机错过了就补跑一次
+Persistent=true
+# 加一点随机抖动，避免整点大家一起打人家服务器
+RandomizedDelaySec=180
+Unit=sortwater-build.service
+
+[Install]
+WantedBy=timers.target

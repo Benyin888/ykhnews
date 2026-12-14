@@ -1,0 +1,18 @@
+[Unit]
+Description=SORTWATER 新闻聚合静态构建
+Documentation=https://github.com/yourname/sortwater
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+WorkingDirectory=/srv/sortwater
+ExecStart=/usr/bin/python3 /srv/sortwater/build_static.py --out /srv/sortwater/site --min-sources 3
+# 构建失败（退出码 1/2）时不要标记为 failed 刷屏，看日志即可
+SuccessExitStatus=0 1 2
+Nice=10
+IOSchedulingClass=idle
+StandardOutput=journal
+StandardError=journal

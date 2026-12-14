@@ -1,0 +1,29 @@
+# SORTWATER on Cloudflare Workers —— 免费版（$0）
+#
+# 和 wrangler.toml 的区别只有一处：**没有 [triggers]**。
+# 抓取不再由 Worker 的 cron 做（免费版 10ms CPU 装不下 35 个源的解析 + 聚类），
+# 改由 GitHub Actions 每 10 分钟跑 Python 版，把结果写进同一个 KV。
+# Worker 只负责：读 KV → 返回 /api/stories，以及托管静态资源。
+# 这个活每次调用只有几毫秒 CPU，免费额度绰绰有余。
+#
+#   npx wrangler deploy -c wrangler.free.toml
+#
+# 注意：用这份配置部署会覆盖同名 Worker 的触发器配置（即把 cron 摘掉）。
+# 从免费版切回全托管版，用 `npx wrangler deploy` 即可。
+
+name = "sortwater"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+[assets]
+directory = "../static"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/markets.html", "/trending.html", "/", "/index.html", "/tech.html", "/bio.html"]
+
+[[kv_namespaces]]
+binding = "SORTWATER"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[observability]
+enabled = true

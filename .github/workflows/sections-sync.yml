@@ -1,0 +1,51 @@
+# Sortwater · Tech / Bio（每小时）
+#
+# 流程：抓 Tech + Bio 两套管线 → 渲染 static/tech.html、bio.html → 部署 Worker 更新静态页。
+# 新闻和 Markets 是另一个工作流（cloudflare-sync.yml），10 分钟一次，只写 KV 不部署。
+#
+# 为什么 Tech/Bio 可以走「部署」而新闻不行：
+#   部署不需要「额度」，但每次部署都要上传整个 Worker（几十 KB），10 分钟一次太频繁、也没必要。
+#   这里一天 24 次 = 720 次/月，完全没问题。
+#   Cloudflare 免费版不限制每天部署次数（限制的是 10 万次访客请求和 100 个 Worker 脚本）。
+#
+# 想改频率：改下面的 cron（UTC）。北京 = UTC+8。
+
+name: Sortwater · Tech / Bio
+
+on:
+  schedule:
+    # 每小时第 17 分（UTC），避开整点高峰；北京 = 每小时的第 17 分。
+    # 保留 7 天窗口 → 下面跑 build_all.py --sections --days 7。
+    - cron: '17 * * * *'
+  workflow_dispatch:      # 也可以手动跑一次
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sortwater-sections
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # 两条管线都是纯标准库，ubuntu-latest 自带 python3，不用装依赖
+      - name: 抓取 Tech / Bio 并渲染页面
+        run: python3 build_all.py --sections --days 7
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 部署到 Cloudflare（更新静态页）
+        working-directory: cloudflare
+        env:
+          CI: 'true'
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 deploy -c wrangler.free.toml

@@ -1,0 +1,23 @@
+{
+  "name": "sortwater-cloudflare",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sortwater 美国新闻聚合 —— Cloudflare Workers 版（静态站 + 20 分钟 cron + KV）",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "test": "node tools/test-local.mjs",
+    "sources": "python tools/export-sources.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "workerd"
+    ]
+  }
+}

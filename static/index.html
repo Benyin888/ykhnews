@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N48QZXDL');</script>
+<!-- End Google Tag Manager -->
+<title>Sortwater · News, Sorted</title>
+<meta name="description" content="News, tech, bio, markets and trending from U.S. and Chinese sources — grouped by story, not by outlet. Every headline links to the original publisher." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#15120e" />
+<link rel="canonical" href="./" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Sortwater" />
+<meta property="og:title" content="Sortwater · News, Sorted" />
+<meta property="og:description" content="News, tech, bio, markets and trending from U.S. and Chinese sources, sorted by story." />
+<meta property="og:locale" content="en_US" />
+<meta property="og:image" content="og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sortwater — News, Sorted" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Sortwater · News, Sorted" />
+<meta name="twitter:description" content="News, tech, bio, markets and trending from U.S. and Chinese sources, sorted by story." />
+<meta name="twitter:image" content="og-image.png" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="alternate" type="application/rss+xml" title="Sortwater headlines" href="feed.xml" />
+<link rel="stylesheet" href="style.css" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Sortwater","alternateName":"Sortwater News","description":"News, tech, bio, markets and trending, sorted by story.","inLanguage":"en-US","url":"./"}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N48QZXDL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index.html" title="Sortwater">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="3" rx="1.5"/><rect x="4" y="11" width="11" height="3" rx="1.5"/><rect x="4" y="16" width="6" height="3" rx="1.5"/></svg></span>
+      <span class="brand__type">
+        <strong>Sortwater</strong>
+        <em>NEWS, SORTED</em>
+      </span>
+    </a>
+
+    <nav class="nav">
+  <a href="index.html" class="is-active">News</a>
+  <a href="tech.html">Tech</a>
+  <a href="markets.html">Markets</a>
+  <a href="trending.html">Trending</a>
+  <a href="bio.html">Bio</a>
+</nav>
+
+    <div class="dateline">
+      <span id="dateline">Initializing…</span>
+      <span class="dateline__sep">|</span>
+      <span id="datestat" class="dateline__stat"></span>
+    </div>
+
+    <div class="tools">
+      <label class="search" id="searchWrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+        <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search headlines" />
+        <kbd>/</kbd>
+      </label>
+      <button id="refresh" class="btn" type="button">
+        <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" /></svg>
+        <span class="btn__label">Refresh</span>
+      </button>
+      <button id="theme" class="btn btn--ghost" type="button" title="Toggle light / dark" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobilebar" id="mobilebar"></div>
+
+<main class="layout">
+
+  <aside class="rail rail--left">
+    <section class="panel">
+      <h2 class="panel__title">Topics</h2>
+      <div class="chips" id="topics"></div>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel__title">Lean<span class="hint" data-tip="Rough grouping by each outlet's general editorial leaning — not a precise rating. Useful for seeing how differently outlets headline the same story.">?</span></h2>
+      <div class="chips chips--lean" id="leans"></div>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel__title">Sources<span id="srcStat" class="panel__meta"></span></h2>
+      <ul class="sources" id="sources"></ul>
+    </section>
+  </aside>
+
+  <section class="feed">
+    <div class="feedbar">
+      <div class="tabs" id="tabs">
+        <button class="tab is-active" data-view="stories" type="button">Stories<em>·</em><span id="cntStories">0</span></button>
+        <button class="tab" data-view="all" type="button">All headlines<em>·</em><span id="cntAll">0</span></button>
+      </div>
+      <div class="feedbar__right">
+        <span class="meta" id="resultMeta"></span>
+        <div class="sortswitch" id="sortswitch">
+          <button class="is-active" data-sort="rank" type="button">Top</button>
+          <button data-sort="new" type="button">Latest</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="feed" class="feed__body" aria-live="polite"></div>
+    <div class="feed__more" id="moreWrap" hidden>
+      <button id="more" class="btn btn--wide" type="button">Show more</button>
+    </div>
+  </section>
+
+  <aside class="rail rail--right">
+    <section class="panel">
+      <h2 class="panel__title">Latest<span class="live"></span></h2>
+      <ol class="latest" id="latest"></ol>
+    </section>
+  </aside>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <p class="foot__note">
+      Headlines and thumbnails belong to their publishers. This site does not republish article text —
+      every item links to the original story. Story grouping is done by a local algorithm
+      (weighted title-word overlap; no human editing, no LLM), so clusters and topic tags can be wrong.
+      Always check the source.
+    </p>
+    <p class="foot__meta" id="footmeta"></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

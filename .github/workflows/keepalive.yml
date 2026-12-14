@@ -1,0 +1,46 @@
+# 保活：防止 GitHub 因为「公共仓库 60 天没有提交」而停掉定时工作流。
+#
+# 背景：GitHub 的规则是——公共仓库如果连续 60 天没有任何提交活动，
+# 会自动停用它的 schedule 触发。我们的抓取工作流只往 Cloudflare 写数据、不提交代码，
+# 所以仓库会「看起来死了」，60 天后新闻站就会悄悄停止更新。
+#
+# 这个工作流每天写一个时间戳文件并提交一次，让仓库保持活跃。
+# 成本：每天约 30 秒 runner 时间；公共仓库的 Actions 不计分钟数。
+# 私有仓库不需要这个文件（那条规则只针对公共仓库），可以删掉。
+
+name: 保活
+
+on:
+  schedule:
+    # 每天 UTC 03:17（北京时间 11:17）。避开整点，减少和别的任务撞车。
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sortwater-keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 更新时间戳并提交
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .keepalive
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .keepalive
+          if git diff --cached --quiet; then
+            echo "内容没变，跳过提交"
+          else
+            git commit -m "chore: keepalive $(date -u +%Y-%m-%d)"
+            git push
+            echo "已提交保活时间戳"
+          fi

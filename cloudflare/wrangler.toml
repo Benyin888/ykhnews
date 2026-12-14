@@ -1,0 +1,37 @@
+# SORTWATER on Cloudflare Workers —— 全托管版（需要 Workers Paid）
+#
+# 部署步骤见 README.md。核心三步：
+#   npx wrangler kv namespace create SORTWATER     ← 把返回的 id 填到下面
+#   npx wrangler deploy
+#   npx wrangler tail                             ← 看 cron 日志
+#
+# 这个配置里 Worker 自己抓取 + 聚类，所以需要付费版的 CPU 额度。
+# 想完全免费请改用 wrangler.free.toml（抓取放到 GitHub Actions）。
+
+name = "sortwater"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+# 静态前端直接指向仓库里的 static 目录，不复制、不改动
+[assets]
+directory = "../static"
+binding = "ASSETS"
+# 这些路径交给 Worker 处理，其余当静态文件
+run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/markets.html", "/trending.html", "/", "/index.html", "/tech.html", "/bio.html"]
+
+[triggers]
+# 每 10 分钟。cron 是 UTC。
+# 想更勤快改 */10，但请先读 README 里「频率的代价」那一节。
+crons = ["*/10 * * * *"]
+
+[[kv_namespaces]]
+binding = "SORTWATER"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[observability]
+enabled = true
+
+# 想在浏览器里手动触发一次抓取，就取消下面这行的注释并填一个随机串：
+# [vars]
+# REFRESH_TOKEN = "换成你自己的随机字符串"
