@@ -23,7 +23,7 @@ run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/mark
 
 [[kv_namespaces]]
 binding = "SORTWATER"
-id = "REPLACE_WITH_YOUR_KV_ID"
+id = "a193adbfb1684c2087b7993953de27a8"
 
 [observability]
 enabled = true
