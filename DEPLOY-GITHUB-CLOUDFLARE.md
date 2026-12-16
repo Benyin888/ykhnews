@@ -17,8 +17,7 @@ GitHub 仓库 Benyin888/ykhnews（Public）
 │   ├── deploy-worker.yml        手动：部署 Worker + 全部静态文件
 │   ├── cloudflare-sync.yml      每 10 分钟：新闻 + Markets + Trending → 写 KV
 │   ├── sections-sync.yml        每小时：Tech + Bio → 重建页面并部署
-│   ├── keepalive.yml            每天：提交一个时间戳，防止 60 天无活动被停掉定时任务
-│   └── sortwater.yml            可选：GitHub Pages 静态版（默认关闭定时）
+│   └── keepalive.yml            每天：提交一个时间戳，防止 60 天无活动被停掉定时任务
 ├── cloudflare/                  Worker 代码 + wrangler 配置
 ├── pipeline/                    Tech / Bio / Markets / Trending 的管线
 ├── static/                      站点页面、CSS、JS、图标、og-image、ads.txt
@@ -164,7 +163,7 @@ GitHub 仓库 → **Settings** → 左侧 **Secrets and variables** → **Action
 
 ## 4. 第一次部署（按顺序做，每步都能单独验证）
 
-进仓库的 **Actions** 页，左侧会看到 5 个工作流。
+进仓库的 **Actions** 页，左侧会看到 4 个工作流。
 
 ### 第 1 步：部署 Worker
 

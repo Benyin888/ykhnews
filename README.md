@@ -221,19 +221,18 @@ sudo systemctl enable --now sortwater-live
 
 对外暴露的话，前面套一层 nginx 反代到 `127.0.0.1:8765`，别把裸端口开到公网。
 
-### C. 没有服务器：GitHub Actions + Pages（完全免费）
+### C. 没有服务器：Cloudflare Workers（推荐，免费）
 
-`.github/workflows/sortwater.yml` 已经写好了：
+现在仓库的正式部署方式就是 Cloudflare Workers + KV，已配好工作流，**不需要再开 GitHub Pages**：
 
-1. 推到 GitHub，Settings → Pages → Source 选 **GitHub Actions**
-2. 在 Actions 页点一次 “Run workflow” 验证
-3. 之后每天 UTC 23:10（北京 07:10）自动构建并发布
+- 每 10 分钟：`cloudflare-sync.yml` → 新闻 + Markets + Trending 写 KV
+- 每小时：`sections-sync.yml` → Tech/Bio 重建并部署
+- 部署说明见 **[DEPLOY-GITHUB-CLOUDFLARE.md](DEPLOY-GITHUB-CLOUDFLARE.md)**
 
-产物就是纯静态文件，Cloudflare Pages / Vercel / Netlify 同样适用（构建命令
-`python build_static.py --out site`，输出目录 `site`）。
-
-> 注意：这个 `sortwater` 文件夹就是仓库根，workflow 文件已经在正确位置（`.github/workflows/`），
-> 不需要额外挪动。本地自用的那份在隔壁 `news-hub\`，不推到 GitHub。
+> 想用纯静态托管（Cloudflare Pages / Vercel / Netlify）也可以：构建命令
+> `python build_static.py --out site`，输出目录 `site`。
+> 原来那份 GitHub Pages 的定时工作流（`sortwater.yml`）因为用不上已经删掉，
+> 需要的话可以从 git 历史里找回，或照 `build_static.py` 自己写一个。
 
 ### D. Docker
 
@@ -332,9 +331,10 @@ sortwater/                       ← 推到 GitHub 的就是这个文件夹
 │   ├── src/           index.js / aggregate.js / feed.js / cluster.js
 │   └── tools/         export-sources.py、test-local.mjs
 └── .github/workflows/
-    ├── cloudflare-sync.yml    定时写 KV（免费方案）
+    ├── cloudflare-sync.yml    每 10 分钟：新闻 + Markets + Trending → KV
+    ├── sections-sync.yml      每小时：Tech / Bio 重建 + 部署
     ├── deploy-worker.yml      手动部署 Worker
-    └── sortwater.yml           每日构建 + GitHub Pages
+    └── keepalive.yml          每日保活提交（防 60 天停用定时任务）
 ```
 
 > 本地自用那份在 `..\news-hub\`（server.py、start.cmd、桌面快捷方式都在那）。
