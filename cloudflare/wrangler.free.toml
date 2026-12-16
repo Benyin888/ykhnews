@@ -19,7 +19,7 @@ workers_dev = true
 [assets]
 directory = "../static"
 binding = "ASSETS"
-run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/markets.html", "/trending.html", "/", "/index.html", "/tech.html", "/bio.html"]
+run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/markets.html", "/trending.html", "/videos.html", "/", "/index.html", "/tech.html", "/bio.html"]
 
 [[kv_namespaces]]
 binding = "SORTWATER"

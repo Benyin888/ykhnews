@@ -24,7 +24,8 @@
 build_all.py --news        # 40 多个新闻源 → 聚类 → 写 Cloudflare KV（约 30 秒）
 build_all.py --markets     # 中美金融媒体 + 监管 + 期货/期权 → static/markets.html + KV markets_html
 build_all.py --trending    # 微博/百度/头条/抖音/B站/Google Trends/HN 热榜 → KV（状态保留 3 天）
-build_all.py --sections    # Tech + Bio 两套管线 → 渲染 static/tech.html、bio.html（约 1 分钟）
+build_all.py --videos      # YouTube 英语 6 区热门视频 → KV（累积保留 3 天，需要 YOUTUBE_API_KEY）
+build_all.py --sections    # Tech + Bio 两套管线 → 渲染 static/tech.html、bio.html（约 2 分钟）
 build_all.py --all         # 全都跑
 ```
 
@@ -33,13 +34,14 @@ build_all.py --all         # 全都跑
 | News | `aggregator.py` + `sources.py` | 每 10 分钟 |
 | Markets | `pipeline/markets_build.py`（中美金融媒体 + 监管 + 期货/期权/商品 + 顶部行情条 + Google News 查询） | 每 10 分钟 |
 | Trending | `pipeline/trending_build.py`（微博/百度/头条/抖音/B站/Google Trends/HN 热榜） | 每 10 分钟 |
+| Videos | `pipeline/videos_build.py`（YouTube Data API 英语 6 区热门榜，过滤新闻政治 / Shorts，点卡片嵌入播放） | 每 30 分钟 |
 | Tech | `pipeline/tech_build.py`（29 个 RSS + 15 个 Google News 查询 + HN 热度） | 每小时 |
 | Bio | `pipeline/bio_build.py`（22 个源 + arXiv + FDA + SEC Form D） | 每小时 |
 
 Tech/Bio 两个脚本是从 `D:\chuanqi\tech-front`、`D:\chuanqi\bio-tech` **原样复制**过来的，
 采集和排序算法一行没改，只是换了运行目录（各自写自己的 `pipeline/work/*/out/`）。
 
-**保留期**：News 保留 36 小时；**Tech / Bio 保留最近 7 天**；Markets / Trending 保留最近 3 天。
+**保留期**：News 保留 36 小时；**Tech / Bio 保留最近 7 天**；Markets / Trending / Videos 保留最近 3 天。
 
 **Markets 顶部行情条**：DJIA、S&P 500、NASDAQ、VIX、US 10-YR、OIL、GOLD、SOYBEAN、BITCOIN、
 SHANGHAI、SHENZHEN、HANG SENG、USD/CNY。生成页面时随每 10 分钟任务抓一次；页面里的 quotes.js
@@ -47,6 +49,11 @@ SHANGHAI、SHENZHEN、HANG SENG、USD/CNY。生成页面时随每 10 分钟任�
 Trending 页面顶部是**微博热搜完整 50 条**（按微博自己的排名，左右两列排）；同名话题若也上了百度/头条等榜，条目上会标 lso on ...。下面依次是「其它中文热榜」（两列）和「英文热榜」（单列）。它是**有状态**的：每 10 分钟拍一次快照，把 3 天内出现过的题目合并去重（状态存 KV 的
 `trending_state`），所以页面上既能看到刚爆的，也能看到还在榜上的。
 X（Twitter）的趋势没有免登录接口，英文侧用 Google Trends US + Hacker News 代替。
+
+**Videos（热门视频）**：YouTube Data API v3 的英语 6 区（US / GB / CA / AU / IE / NZ）热门榜，
+过滤新闻政治类和 Shorts，按 播放量 40% + 评论数 30% + 评论率 15% + 点赞率 10% + 时效 5% 排序，
+累积保留 3 天；点击卡片原地嵌入播放（youtube-nocookie）。需要 GitHub Secret `YOUTUBE_API_KEY`，
+申请步骤见 [DEPLOY-GITHUB-CLOUDFLARE.md](DEPLOY-GITHUB-CLOUDFLARE.md) 3.5 节。
 
 ---
 

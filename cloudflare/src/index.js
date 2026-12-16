@@ -9,6 +9,7 @@ const ETAG_KEY = 'etags';
 const BACKOFF_KEY = 'backoff';
 const MARKETS_KEY = 'markets_html';
 const TRENDING_KEY = 'trending_html';
+const VIDEOS_KEY = 'videos_html';
 
 // 顶部行情条/1 分钟刷新：与 markets_build.py 的 QUOTE_SYMBOLS 保持一致
 const QUOTE_SYMBOLS = [
@@ -193,6 +194,7 @@ export default {
         ['/bio.html', '0.8', 'daily', ''],
         ['/markets.html', '0.9', 'hourly', ''],
         ['/trending.html', '0.9', 'hourly', ''],
+        ['/videos.html', '0.9', 'hourly', ''],
       ];
       const body = '<?xml version="1.0" encoding="UTF-8"?>\n'
         + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -268,6 +270,21 @@ export default {
             'content-type': 'text/html; charset=utf-8',
             'cache-control': 'public, max-age=120',
           },
+        });
+      }
+      const asset = await env.ASSETS.fetch(request);
+      if ((asset.headers.get('content-type') || '').indexOf('text/html') === -1) return asset;
+      return new Response(htmlWithSeo(await asset.text(), url), {
+        headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=120' },
+      });
+    }
+
+    // /videos.html：优先返回 KV 里最新的热门视频页
+    if (url.pathname === '/videos.html') {
+      const raw = await env.SORTWATER.get(VIDEOS_KEY);
+      if (raw) {
+        return new Response(htmlWithSeo(raw, url), {
+          headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=120' },
         });
       }
       const asset = await env.ASSETS.fetch(request);

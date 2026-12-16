@@ -81,6 +81,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="tech.html"{tech_active}>Tech</a>
   <a href="markets.html"{markets_active}>Markets</a>
   <a href="trending.html"{trending_active}>Trending</a>
+  <a href="videos.html"{videos_active}>Videos</a>
   <a href="bio.html"{bio_active}>Bio</a>
 </nav>
 
@@ -285,7 +286,7 @@ def main():
         }, ensure_ascii=False).replace("</", "<\\/")
 
     pages = [
-        dict(file="tech.html", body_class="page-tech", tech_active=' class="is-active"', bio_active="", markets_active="", trending_active="",
+        dict(file="tech.html", body_class="page-tech", tech_active=' class="is-active"', bio_active="", markets_active="", trending_active="", videos_active="",
              title="Tech", kicker="Daily front page", heading="Tech",
              canonical="tech.html",
              jsonld=item_list_ld([dict(title=it.get("title"), link=it.get("link")) for it in tech[:tech_n]],
@@ -295,7 +296,7 @@ def main():
                   "recency, detail density and discussion heat.",
              desc="Daily tech front page: %d stories ranked by multi-source corroboration, source authority, recency and discussion heat." % tech_n,
              body=tech_col(tech)),
-        dict(file="bio.html", body_class="page-bio", tech_active="", bio_active=' class="is-active"', markets_active="", trending_active="",
+        dict(file="bio.html", body_class="page-bio", tech_active="", bio_active=' class="is-active"', markets_active="", trending_active="", videos_active="",
              title="Bio", kicker="Tech × Bio", heading="Bio",
              canonical="bio.html",
              jsonld=item_list_ld([dict(title=it.get("title"), link=it.get("link")) for it in events[:bio_n]],

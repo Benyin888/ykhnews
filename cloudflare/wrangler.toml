@@ -18,7 +18,7 @@ workers_dev = true
 directory = "../static"
 binding = "ASSETS"
 # 这些路径交给 Worker 处理，其余当静态文件
-run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/markets.html", "/trending.html", "/", "/index.html", "/tech.html", "/bio.html"]
+run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/markets.html", "/trending.html", "/videos.html", "/", "/index.html", "/tech.html", "/bio.html"]
 
 [triggers]
 # 每 10 分钟。cron 是 UTC。

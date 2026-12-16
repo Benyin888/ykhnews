@@ -1,0 +1,43 @@
+# Sortwater · Videos（每 30 分钟）
+#
+# 抓 YouTube Data API 的英语 6 区热门榜（US / GB / CA / AU / IE / NZ）：
+#   过滤：新闻政治类（category 25/29）、Shorts（≤60 秒）、播放 <10 万、评论 <200
+#   排序：播放量 40% + 评论数 30% + 评论率 15% + 点赞率 10% + 时效 5%
+#   状态：videos_state 累积保留 3 天；页面 videos_html
+#
+# 需要 4 个 Secret：
+#   CF_API_TOKEN / CF_ACCOUNT_ID / CF_KV_NAMESPACE_ID / YOUTUBE_API_KEY
+# YouTube Data API 免费配额 10,000 units/天；本任务 6 区 × 48 次/天 × 1 unit ≈ 288 units/天。
+#
+# 没有 YOUTUBE_API_KEY 也能跑，但不抓数据（页面显示占位内容/沿用旧状态）。
+
+name: Sortwater · Videos
+
+on:
+  schedule:
+    # 每 30 分钟（每小时第 13 分、43 分），避开整点
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sortwater-videos
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 抓取热门视频并写入 KV
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 build_all.py --videos

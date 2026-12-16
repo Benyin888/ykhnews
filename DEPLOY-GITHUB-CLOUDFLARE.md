@@ -17,9 +17,10 @@ GitHub 仓库 Benyin888/ykhnews（Public）
 │   ├── deploy-worker.yml        手动：部署 Worker + 全部静态文件
 │   ├── cloudflare-sync.yml      每 10 分钟：新闻 + Markets + Trending → 写 KV
 │   ├── sections-sync.yml        每小时：Tech + Bio → 重建页面并部署
+│   ├── videos-sync.yml          每 30 分钟：YouTube 热门视频 → KV
 │   └── keepalive.yml            每天：提交一个时间戳，防止 60 天无活动被停掉定时任务
 ├── cloudflare/                  Worker 代码 + wrangler 配置
-├── pipeline/                    Tech / Bio / Markets / Trending 的管线
+├── pipeline/                    Tech / Bio / Markets / Trending / Videos 的管线
 ├── static/                      站点页面、CSS、JS、图标、og-image、ads.txt
 ├── tools/sync-kv.py             抓取结果写 Cloudflare KV
 ├── build_all.py                 唯一入口
@@ -137,7 +138,7 @@ id = "REPLACE_WITH_YOUR_KV_ID"
 > 如果想用付费版 Worker 自带 cron（$5/月），把同一个 ID 也填进 `wrangler.toml`，
 > 之后「部署 Worker」选 `wrangler.toml` 即可。
 
-### 3.5 在 GitHub 仓库添加 3 个 Secret
+### 3.5 在 GitHub 仓库添加 4 个 Secret
 
 GitHub 仓库 → **Settings** → 左侧 **Secrets and variables** → **Actions** →
 **New repository secret**，依次添加：
@@ -147,9 +148,21 @@ GitHub 仓库 → **Settings** → 左侧 **Secrets and variables** → **Action
 | `CF_API_TOKEN` | 3.2 复制的 API Token |
 | `CF_ACCOUNT_ID` | 3.1 复制的 Account ID |
 | `CF_KV_NAMESPACE_ID` | 3.3 复制的 KV Namespace ID |
+| `YOUTUBE_API_KEY` | YouTube Data API v3 的 API Key（见下） |
 
-> 三个都要加。`CF_KV_NAMESPACE_ID` 是给 Python 写 KV 用的；
+> 四个都要加。`CF_KV_NAMESPACE_ID` 是给 Python 写 KV 用的；
 > wrangler 部署只用前两个。
+
+**YOUTUBE_API_KEY 怎么申请**（Videos 栏目用，免费）：
+
+1. 打开 https://console.cloud.google.com → 新建或选一个项目；
+2. APIs & Services → Library → 搜 **YouTube Data API v3** → Enable；
+3. APIs & Services → Credentials → Create credentials → API key → 复制；
+4. （建议）点 Restrict key，API restrictions 只勾 YouTube Data API v3；
+   不要限制 HTTP referrer，因为调用来自 GitHub Actions；
+5. 把 Key 加成 GitHub Secret：`YOUTUBE_API_KEY`。
+
+免费配额 10,000 units/天；本栏目 6 个地区 × 每 30 分钟一次 ≈ 288 units/天，够用。
 
 ### 3.6 Actions 权限
 
@@ -163,7 +176,7 @@ GitHub 仓库 → **Settings** → 左侧 **Secrets and variables** → **Action
 
 ## 4. 第一次部署（按顺序做，每步都能单独验证）
 
-进仓库的 **Actions** 页，左侧会看到 4 个工作流。
+进仓库的 **Actions** 页，左侧会看到 5 个工作流。
 
 ### 第 1 步：部署 Worker
 
@@ -195,7 +208,13 @@ Actions → 左侧 **「Sortwater · News + Markets + Trending」** → **Run wo
 Actions → 左侧 **「Sortwater · Tech / Bio」** → **Run workflow**。
 （约 2 分钟：抓 Tech + Bio 两套管线 → 渲染 `tech.html` / `bio.html` → 部署到 Worker。）
 
-### 第 4 步：打开站点验收
+### 第 4 步：Videos（热门视频，需要 YOUTUBE_API_KEY）
+
+Actions → 左侧 **「Sortwater · Videos」** → **Run workflow**。
+（约 1 分钟：抓 6 个英语区的 YouTube 热门榜 → 写 KV 的 `videos_state` / `videos_html`。
+如果还没加 `YOUTUBE_API_KEY`，这一步会跳过抓取，页面只显示占位内容。）
+
+### 第 5 步：打开站点验收
 
 打开：
 
@@ -210,9 +229,10 @@ https://sortwater.<你的子域>.workers.dev
 | 检查 | 方法 | 预期 |
 |---|---|---|
 | 首页 | 打开 `/` | 新闻卡片出来，每条标题点开是原站（不是 Google 中转） |
-| 五个栏目 | 点导航 | News · Tech · Markets · Trending · Bio 都正常 |
+| 六个栏目 | 点导航 | News · Tech · Markets · Trending · Videos · Bio 都正常 |
 | 行情条 | Markets 页顶部 | 13 项行情（DJIA / S&P 500 / NASDAQ / VIX / US 10-YR / OIL / GOLD / SOYBEAN / BITCOIN / SHANGHAI / SHENZHEN / HANG SENG / USD/CNY） |
 | 行情自动刷新 | F12 → Network | 每 60 秒请求一次 `/api/quotes`，页面数值原地变化 |
+| Videos | 点导航 Videos | 卡片有缩略图、播放量、评论数、地区；点卡片原地播放 |
 | 健康检查 | 打开 `/api/health` | `{"ok":true,"ready":true}` |
 | sitemap | 打开 `/sitemap.xml` | 5 个 URL，绝对地址 |
 | robots | 打开 `/robots.txt` | 有 `Sitemap: https://…/sitemap.xml` |
@@ -220,7 +240,7 @@ https://sortwater.<你的子域>.workers.dev
 | ads.txt | 打开 `/ads.txt` | `google.com, pub-8359167345183690, DIRECT, …` |
 | GTM | 查看源码 | 含 `GTM-N48QZXDL`；GTM 后台「预览」能连上 |
 | KV | Cloudflare → Workers KV → 你的命名空间 | 看到 `snapshot`、`markets_html`、`trending_html`、`trending_state`、`gn_cache` 等键 |
-| 定时 | Actions 页 | 三个工作流都显示 Scheduled |
+| 定时 | Actions 页 | 四个带定时的都显示 Scheduled（部署 Worker 是手动的） |
 
 > 打开页面右上角有「刷新」按钮；首次打开如果提示「首次抓取还没完成」，说明第 2 步
 > 还没跑或 KV 配置不对，回到 3.4 / 第 2 步。
@@ -233,6 +253,7 @@ https://sortwater.<你的子域>.workers.dev
 |---|---|---|---|
 | **Sortwater · News + Markets + Trending** | `*/10 * * * *`（每 10 分钟） | `build_all.py --news --markets --trending` | KV：`snapshot`、`markets_html`、`trending_state`、`trending_html`、`gn_cache` |
 | **Sortwater · Tech / Bio** | `17 * * * *`（每小时第 17 分） | `build_all.py --sections --days 7` + `wrangler deploy` | 静态页 `tech.html` / `bio.html` + 部署整个 Worker 资源 |
+| **Sortwater · Videos** | `13,43 * * * *`（每 30 分钟） | `build_all.py --videos` | KV：`videos_state`、`videos_html` |
 | **保活** | `17 3 * * *`（每天 UTC 03:17） | 提交 `.keepalive` 时间戳 | 防公共仓库 60 天无活动被停用定时任务 |
 
 说明：
@@ -240,8 +261,8 @@ https://sortwater.<你的子域>.workers.dev
 - GitHub 的定时任务会**延迟几分钟**（高负载时甚至跳过一轮），属于正常；
 - 每 10 分钟一次 = 4,320 次/月；公共仓库的 Actions **不计分钟数**，免费；
 - 每小时部署一次 Worker：免费版**不限制部署次数**；
-- KV 用量：每轮写约 5 个键 → 约 720 次/天，加上 Tech/Bio 每小时写 1 次缓存，
-  合计约 **744 次/天 < 1,000 次/天免费额度**；
+- KV 用量：News+Markets+Trending 每轮约 5 个键（≈720 次/天）+ Tech/Bio 每小时 1 次缓存（≈24 次/天）
+  + Videos 每 30 分钟 2 个键（≈96 次/天）→ 合计约 **840 次/天 < 1,000 次/天免费额度**；
 - 60 天无提交会被 GitHub 停掉定时任务 —— 所以 `keepalive.yml` 必须保留。
 
 ---
@@ -286,10 +307,11 @@ Cloudflare 控制台 → **Workers & Pages** → `sortwater` → **Settings** �
 | 改了什么 | 怎么生效 |
 |---|---|
 | 新闻源 `sources.py` / Markets 源 `pipeline/markets_build.py` / Trending 源 `pipeline/trending_build.py` | push 后等下一次 10 分钟任务，或手动跑一次该工作流 |
+| Videos 源 / 过滤 / 权重 `pipeline/videos_build.py`（保留天数 `KEEP_DAYS`） | push 后等下一次 30 分钟任务，或手动跑「Sortwater · Videos」 |
 | Tech/Bio 算法（在 `pipeline/tech_build.py`、`bio_build.py`） | 等每小时任务，或手动跑「Sortwater · Tech / Bio」 |
 | 样式 `static/style.css`、图片、`static/index.html`、`pipeline/render.py` | 「部署 Worker（免费版）」手动跑一次，或等每小时 Tech/Bio 部署 |
 | Worker 代码 `cloudflare/src/*` | 「部署 Worker（免费版）」或等每小时部署（里面会 `wrangler deploy`） |
-| 只改 `static/markets.html` / `trending.html` 模板 | 会由各自管线重新生成，旧页面不能只手改 |
+| 只改 `static/markets.html` / `trending.html` / `videos.html` 模板 | 会由各自管线重新生成，旧页面不能只手改 |
 
 ### 8.2 想改 Worker 名称（URL）
 
@@ -334,7 +356,7 @@ Cloudflare 控制台 → **Workers & Pages** → `sortwater` → **Settings** �
 |---|---|---|---|
 | GitHub Actions（公共仓库） | 每 10 分钟一轮 + 每小时一次 Tech/Bio | **不计分钟数** | ✅ |
 | Cloudflare Worker 请求 | 访客 × 页面/接口 | 10 万次/天 | ✅ |
-| Cloudflare KV 写入 | 约 744 次/天 | 1,000 次/天 | ✅（接近但够用） |
+| Cloudflare KV 写入 | 约 840 次/天 | 1,000 次/天 | ✅（接近但够用） |
 | Cloudflare KV 读取 | 每次刷新 1 次 | 10 万次/天 | ✅ |
 | Worker 部署次数 | 每小时 1 次 | 免费版不限 | ✅ |
 

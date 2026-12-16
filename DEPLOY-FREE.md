@@ -283,12 +283,13 @@ Actions 页 → 左栏 **Sortwater · News + Markets + Trending** → **Run work
 | URL | 内容 |
 |---|---|
 | /robots.txt | Allow: /，禁止 /api/，并指向 sitemap |
-| /sitemap.xml | 三个页面（首页 / tech / bio），首页带 lastmod（新闻快照时间） |
+| /sitemap.xml | 六个页面（首页 / tech / bio / markets / trending / videos），首页带 lastmod（新闻快照时间） |
 | /feed.xml | 最新 40 条头条的 RSS（浏览器里可以直接订阅） |
 | /markets.html | 证券栏目（KV markets_html 优先，静态文件兜底） |
 | /trending.html | 热搜栏目（KV `trending_html` 优先，静态文件兜底） |
+| /videos.html | 热门视频栏目（KV `videos_html` 优先，静态文件兜底；需要 YOUTUBE_API_KEY） |
 
-三个页面的 <head> 里也都补齐了：description、canonical、Open Graph、Twitter Card、JSON-LD
+六个页面的 <head> 里也都补齐了：description、canonical、Open Graph、Twitter Card、JSON-LD
 （首页是 WebSite，Tech/Bio 是 ItemList，列出该页条目）、以及 <link rel="alternate" type="application/rss+xml">。
 Tech/Bio 是服务端渲染的，爬虫能直接读到 25 条 / 20 条标题；首页的新闻列表是前端 JS 拉取渲染的
 （Google 会执行 JS，Bing 的支持弱一些）。
@@ -299,7 +300,7 @@ Bing 的 Webmaster Tools 同理。
 
 ---
 
-## 之后的自动运行（两个定时任务，一个入口）
+## 之后的自动运行（三个定时任务，一个入口）
 
 所有抓取都从同一个脚本进：`build_all.py`。两个工作流按不同节奏调用它。
 
@@ -307,6 +308,7 @@ Bing 的 Webmaster Tools 同理。
 |---|---|---|---|
 | **Sortwater · News + Markets + Trending** | 每 10 分钟 | `build_all.py --news --markets --trending` | 新闻快照、Markets 页、Trending 页写进 KV |
 | **Sortwater · Tech / Bio** | 每小时 | `build_all.py --sections --days 7` | 抓 Tech + Bio（7 天窗口）→ 渲染 `static/tech.html`、`bio.html` → 部署 Worker |
+| **Sortwater · Videos** | 每 30 分钟 | `build_all.py --videos` | YouTube 英语 6 区热门视频 → KV（`videos_state` / `videos_html`，保留 3 天） |
 
 **为什么一个走 KV、一个走部署**
 
