@@ -1864,6 +1864,412 @@
       ]
     },
     {
+      "id": "rankings",
+      "title": "Rankings & admissions",
+      "cn": "留学与大学排名",
+      "note": "University rankings, admission platforms and credential services.",
+      "items": [
+        {
+          "name": "U.S. News Best Colleges",
+          "en": "",
+          "url": "https://www.usnews.com/best-colleges",
+          "desc": "U.S. undergraduate rankings."
+        },
+        {
+          "name": "U.S. News Global Universities",
+          "en": "",
+          "url": "https://www.usnews.com/education/best-global-universities",
+          "desc": "Global university rankings."
+        },
+        {
+          "name": "QS World University Rankings",
+          "en": "",
+          "url": "https://www.topuniversities.com/world-university-rankings",
+          "desc": "QS global rankings."
+        },
+        {
+          "name": "Times Higher Education",
+          "en": "",
+          "url": "https://www.timeshighereducation.com/world-university-rankings",
+          "desc": "THE world rankings."
+        },
+        {
+          "name": "ARWU",
+          "en": "ShanghaiRanking",
+          "url": "https://www.shanghairanking.com/",
+          "desc": "Academic Ranking of World Universities."
+        },
+        {
+          "name": "软科中国大学排名",
+          "en": "ShanghaiRanking China",
+          "url": "https://www.shanghairanking.cn/",
+          "desc": "China university rankings."
+        },
+        {
+          "name": "Niche",
+          "en": "",
+          "url": "https://www.niche.com/colleges/",
+          "desc": "U.S. college profiles and rankings."
+        },
+        {
+          "name": "College Scorecard",
+          "en": "",
+          "url": "https://collegescorecard.ed.gov/",
+          "desc": "Official U.S. college data."
+        },
+        {
+          "name": "Common App",
+          "en": "",
+          "url": "https://www.commonapp.org/",
+          "desc": "U.S. undergraduate application platform."
+        },
+        {
+          "name": "College Board",
+          "en": "",
+          "url": "https://www.collegeboard.org/",
+          "desc": "SAT and AP programs."
+        },
+        {
+          "name": "TOEFL",
+          "en": "",
+          "url": "https://www.ets.org/toefl",
+          "desc": "ETS TOEFL test."
+        },
+        {
+          "name": "IELTS",
+          "en": "",
+          "url": "https://www.ielts.org/",
+          "desc": "IELTS test."
+        },
+        {
+          "name": "学信网",
+          "en": "CHSI",
+          "url": "https://www.chsi.com.cn/",
+          "desc": "China higher-education verification."
+        },
+        {
+          "name": "教育部留学服务中心",
+          "en": "Chinese Service Center for Scholarly Exchange",
+          "url": "https://www.cscse.edu.cn/",
+          "desc": "Degree recognition and study-abroad services."
+        },
+        {
+          "name": "教育部涉外监管信息网",
+          "en": "",
+          "url": "https://jsj.moe.gov.cn/",
+          "desc": "Official list of foreign institutions."
+        },
+        {
+          "name": "中国研究生招生信息网",
+          "en": "CHSI Graduate Admissions",
+          "url": "https://yz.chsi.com.cn/",
+          "desc": "China graduate admissions portal."
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research institutions",
+      "cn": "重点科研机构",
+      "note": "National academies, funding agencies and leading research institutes.",
+      "items": [
+        {
+          "name": "中国科学院",
+          "en": "Chinese Academy of Sciences (CAS)",
+          "url": "https://www.cas.cn/",
+          "desc": "China's national academy of sciences.",
+          "region": "CN"
+        },
+        {
+          "name": "中国工程院",
+          "en": "Chinese Academy of Engineering (CAE)",
+          "url": "https://www.cae.cn/",
+          "desc": "National engineering academy.",
+          "region": "CN"
+        },
+        {
+          "name": "国家自然科学基金委员会",
+          "en": "NSFC",
+          "url": "https://www.nsfc.gov.cn/",
+          "desc": "National natural science funding agency.",
+          "region": "CN"
+        },
+        {
+          "name": "中国科学技术协会",
+          "en": "China Association for Science and Technology",
+          "url": "https://www.cast.org.cn/",
+          "desc": "National science and technology association.",
+          "region": "CN"
+        },
+        {
+          "name": "中国农业科学院",
+          "en": "Chinese Academy of Agricultural Sciences",
+          "url": "https://www.caas.cn/",
+          "desc": "Agricultural research academy.",
+          "region": "CN"
+        },
+        {
+          "name": "中国医学科学院",
+          "en": "Chinese Academy of Medical Sciences",
+          "url": "https://www.cams.ac.cn/",
+          "desc": "Medical research academy.",
+          "region": "CN"
+        },
+        {
+          "name": "中国中医科学院",
+          "en": "China Academy of Chinese Medical Sciences",
+          "url": "https://www.cacms.ac.cn/",
+          "desc": "Traditional Chinese medicine research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国社会科学院",
+          "en": "Chinese Academy of Social Sciences",
+          "url": "https://www.cssn.cn/",
+          "desc": "Social science research academy.",
+          "region": "CN"
+        },
+        {
+          "name": "中国疾病预防控制中心",
+          "en": "China CDC",
+          "url": "https://www.chinacdc.cn/",
+          "desc": "Public health and disease control.",
+          "region": "CN"
+        },
+        {
+          "name": "中国环境科学研究院",
+          "en": "Chinese Research Academy of Environmental Sciences",
+          "url": "https://www.craes.cn/",
+          "desc": "Environmental research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国食品药品检定研究院",
+          "en": "NIFDC",
+          "url": "https://www.nifdc.org.cn/",
+          "desc": "Drug and food control testing.",
+          "region": "CN"
+        },
+        {
+          "name": "北京生命科学研究所",
+          "en": "National Institute of Biological Sciences, Beijing",
+          "url": "https://www.nibs.ac.cn/",
+          "desc": "Biomedical research institute.",
+          "region": "CN"
+        },
+        {
+          "name": "中国科学院深圳先进技术研究院",
+          "en": "SIAT, CAS",
+          "url": "https://www.siat.ac.cn/",
+          "desc": "Bio-medicine, robotics and computing.",
+          "region": "CN"
+        },
+        {
+          "name": "中国气象局",
+          "en": "China Meteorological Administration",
+          "url": "https://www.cma.gov.cn/",
+          "desc": "National meteorological service.",
+          "region": "CN"
+        },
+        {
+          "name": "NIH",
+          "en": "National Institutes of Health",
+          "url": "https://www.nih.gov/",
+          "desc": "U.S. biomedical research agency.",
+          "region": "US"
+        },
+        {
+          "name": "NSF",
+          "en": "National Science Foundation",
+          "url": "https://www.nsf.gov/",
+          "desc": "U.S. basic research funding.",
+          "region": "US"
+        },
+        {
+          "name": "National Academies",
+          "en": "U.S. National Academies",
+          "url": "https://www.nationalacademies.org/",
+          "desc": "Sciences, engineering and medicine.",
+          "region": "US"
+        },
+        {
+          "name": "NASA",
+          "en": "",
+          "url": "https://www.nasa.gov/",
+          "desc": "Space agency.",
+          "region": "US"
+        },
+        {
+          "name": "NASA JPL",
+          "en": "Jet Propulsion Laboratory",
+          "url": "https://www.jpl.nasa.gov/",
+          "desc": "Robotic space exploration.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Energy",
+          "en": "DOE",
+          "url": "https://www.energy.gov/",
+          "desc": "Energy and national labs.",
+          "region": "US"
+        },
+        {
+          "name": "DOE Office of Science",
+          "en": "",
+          "url": "https://science.energy.gov/",
+          "desc": "Physical sciences research funding.",
+          "region": "US"
+        },
+        {
+          "name": "NSF / NIH / CDC",
+          "en": "",
+          "url": "https://www.cdc.gov/",
+          "desc": "U.S. public health agency.",
+          "region": "US"
+        },
+        {
+          "name": "FDA",
+          "en": "Food and Drug Administration",
+          "url": "https://www.fda.gov/",
+          "desc": "Food and drug regulator.",
+          "region": "US"
+        },
+        {
+          "name": "NOAA",
+          "en": "National Oceanic and Atmospheric Administration",
+          "url": "https://www.noaa.gov/",
+          "desc": "Oceans, weather and climate.",
+          "region": "US"
+        },
+        {
+          "name": "USGS",
+          "en": "U.S. Geological Survey",
+          "url": "https://www.usgs.gov/",
+          "desc": "Earth and biological science agency.",
+          "region": "US"
+        },
+        {
+          "name": "EPA",
+          "en": "Environmental Protection Agency",
+          "url": "https://www.epa.gov/",
+          "desc": "Environmental regulator and science.",
+          "region": "US"
+        },
+        {
+          "name": "NIST",
+          "en": "National Institute of Standards and Technology",
+          "url": "https://www.nist.gov/",
+          "desc": "Measurement and standards.",
+          "region": "US"
+        },
+        {
+          "name": "Smithsonian Institution",
+          "en": "",
+          "url": "https://www.si.edu/",
+          "desc": "Museums and research institutes.",
+          "region": "US"
+        },
+        {
+          "name": "National Cancer Institute",
+          "en": "NCI",
+          "url": "https://www.cancer.gov/",
+          "desc": "Cancer research.",
+          "region": "US"
+        },
+        {
+          "name": "Broad Institute",
+          "en": "",
+          "url": "https://www.broadinstitute.org/",
+          "desc": "Genomics and medicine research.",
+          "region": "US"
+        },
+        {
+          "name": "Scripps Research",
+          "en": "",
+          "url": "https://www.scripps.edu/",
+          "desc": "Biomedical research.",
+          "region": "US"
+        },
+        {
+          "name": "Salk Institute",
+          "en": "",
+          "url": "https://www.salk.edu/",
+          "desc": "Biological research.",
+          "region": "US"
+        },
+        {
+          "name": "Cold Spring Harbor Laboratory",
+          "en": "CSHL",
+          "url": "https://www.cshl.edu/",
+          "desc": "Genetics and molecular biology.",
+          "region": "US"
+        },
+        {
+          "name": "HHMI",
+          "en": "Howard Hughes Medical Institute",
+          "url": "https://www.hhmi.org/",
+          "desc": "Biomedical research funding.",
+          "region": "US"
+        },
+        {
+          "name": "Rockefeller University",
+          "en": "",
+          "url": "https://www.rockefeller.edu/",
+          "desc": "Biomedical research university.",
+          "region": "US"
+        },
+        {
+          "name": "AAAS",
+          "en": "American Association for the Advancement of Science",
+          "url": "https://www.aaas.org/",
+          "desc": "Science society, publisher of Science.",
+          "region": "US"
+        },
+        {
+          "name": "USDA ARS",
+          "en": "Agricultural Research Service",
+          "url": "https://www.ars.usda.gov/",
+          "desc": "U.S. agricultural research.",
+          "region": "US"
+        },
+        {
+          "name": "Oak Ridge National Laboratory",
+          "en": "",
+          "url": "https://www.ornl.gov/",
+          "desc": "DOE national laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Argonne National Laboratory",
+          "en": "",
+          "url": "https://www.anl.gov/",
+          "desc": "DOE national laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "en": "",
+          "url": "https://www.lbl.gov/",
+          "desc": "DOE national laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Los Alamos National Laboratory",
+          "en": "",
+          "url": "https://www.lanl.gov/",
+          "desc": "DOE national security laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Fred Hutchinson Cancer Center",
+          "en": "",
+          "url": "https://www.fredhutch.org/",
+          "desc": "Cancer research and care.",
+          "region": "US"
+        }
+      ]
+    },
+    {
       "id": "journals",
       "title": "Journals",
       "cn": "重要期刊",
@@ -2198,304 +2604,136 @@
       ]
     },
     {
-      "id": "research",
-      "title": "Research institutions",
-      "cn": "重点科研机构",
-      "note": "National academies, funding agencies and leading research institutes.",
+      "id": "lifescience",
+      "title": "Life science databases",
+      "cn": "生命科学数据库",
+      "note": "Clinical trials, drugs, genes, proteins and other biomedical databases.",
       "items": [
         {
-          "name": "中国科学院",
-          "en": "Chinese Academy of Sciences (CAS)",
-          "url": "https://www.cas.cn/",
-          "desc": "China's national academy of sciences.",
-          "region": "CN"
-        },
-        {
-          "name": "中国工程院",
-          "en": "Chinese Academy of Engineering (CAE)",
-          "url": "https://www.cae.cn/",
-          "desc": "National engineering academy.",
-          "region": "CN"
-        },
-        {
-          "name": "国家自然科学基金委员会",
-          "en": "NSFC",
-          "url": "https://www.nsfc.gov.cn/",
-          "desc": "National natural science funding agency.",
-          "region": "CN"
-        },
-        {
-          "name": "中国科学技术协会",
-          "en": "China Association for Science and Technology",
-          "url": "https://www.cast.org.cn/",
-          "desc": "National science and technology association.",
-          "region": "CN"
-        },
-        {
-          "name": "中国农业科学院",
-          "en": "Chinese Academy of Agricultural Sciences",
-          "url": "https://www.caas.cn/",
-          "desc": "Agricultural research academy.",
-          "region": "CN"
-        },
-        {
-          "name": "中国医学科学院",
-          "en": "Chinese Academy of Medical Sciences",
-          "url": "https://www.cams.ac.cn/",
-          "desc": "Medical research academy.",
-          "region": "CN"
-        },
-        {
-          "name": "中国中医科学院",
-          "en": "China Academy of Chinese Medical Sciences",
-          "url": "https://www.cacms.ac.cn/",
-          "desc": "Traditional Chinese medicine research.",
-          "region": "CN"
-        },
-        {
-          "name": "中国社会科学院",
-          "en": "Chinese Academy of Social Sciences",
-          "url": "https://www.cssn.cn/",
-          "desc": "Social science research academy.",
-          "region": "CN"
-        },
-        {
-          "name": "中国疾病预防控制中心",
-          "en": "China CDC",
-          "url": "https://www.chinacdc.cn/",
-          "desc": "Public health and disease control.",
-          "region": "CN"
-        },
-        {
-          "name": "中国环境科学研究院",
-          "en": "Chinese Research Academy of Environmental Sciences",
-          "url": "https://www.craes.cn/",
-          "desc": "Environmental research.",
-          "region": "CN"
-        },
-        {
-          "name": "中国食品药品检定研究院",
-          "en": "NIFDC",
-          "url": "https://www.nifdc.org.cn/",
-          "desc": "Drug and food control testing.",
-          "region": "CN"
-        },
-        {
-          "name": "北京生命科学研究所",
-          "en": "National Institute of Biological Sciences, Beijing",
-          "url": "https://www.nibs.ac.cn/",
-          "desc": "Biomedical research institute.",
-          "region": "CN"
-        },
-        {
-          "name": "中国科学院深圳先进技术研究院",
-          "en": "SIAT, CAS",
-          "url": "https://www.siat.ac.cn/",
-          "desc": "Bio-medicine, robotics and computing.",
-          "region": "CN"
-        },
-        {
-          "name": "中国气象局",
-          "en": "China Meteorological Administration",
-          "url": "https://www.cma.gov.cn/",
-          "desc": "National meteorological service.",
-          "region": "CN"
-        },
-        {
-          "name": "NIH",
-          "en": "National Institutes of Health",
-          "url": "https://www.nih.gov/",
-          "desc": "U.S. biomedical research agency.",
-          "region": "US"
-        },
-        {
-          "name": "NSF",
-          "en": "National Science Foundation",
-          "url": "https://www.nsf.gov/",
-          "desc": "U.S. basic research funding.",
-          "region": "US"
-        },
-        {
-          "name": "National Academies",
-          "en": "U.S. National Academies",
-          "url": "https://www.nationalacademies.org/",
-          "desc": "Sciences, engineering and medicine.",
-          "region": "US"
-        },
-        {
-          "name": "NASA",
+          "name": "ClinicalTrials.gov",
           "en": "",
-          "url": "https://www.nasa.gov/",
-          "desc": "Space agency.",
-          "region": "US"
+          "url": "https://clinicaltrials.gov/",
+          "desc": "U.S. clinical trial registry."
         },
         {
-          "name": "NASA JPL",
-          "en": "Jet Propulsion Laboratory",
-          "url": "https://www.jpl.nasa.gov/",
-          "desc": "Robotic space exploration.",
-          "region": "US"
+          "name": "中国临床试验注册中心",
+          "en": "ChiCTR",
+          "url": "https://www.chictr.org.cn/",
+          "desc": "China clinical trial registry."
         },
         {
-          "name": "U.S. Department of Energy",
-          "en": "DOE",
-          "url": "https://www.energy.gov/",
-          "desc": "Energy and national labs.",
-          "region": "US"
-        },
-        {
-          "name": "DOE Office of Science",
+          "name": "WHO ICTRP",
           "en": "",
-          "url": "https://science.energy.gov/",
-          "desc": "Physical sciences research funding.",
-          "region": "US"
+          "url": "https://www.who.int/clinical-trials-registry-platform",
+          "desc": "WHO trial registry platform."
         },
         {
-          "name": "NSF / NIH / CDC",
+          "name": "PubChem",
           "en": "",
-          "url": "https://www.cdc.gov/",
-          "desc": "U.S. public health agency.",
-          "region": "US"
+          "url": "https://pubchem.ncbi.nlm.nih.gov/",
+          "desc": "Chemical compounds and bioassays."
         },
         {
-          "name": "FDA",
-          "en": "Food and Drug Administration",
-          "url": "https://www.fda.gov/",
-          "desc": "Food and drug regulator.",
-          "region": "US"
-        },
-        {
-          "name": "NOAA",
-          "en": "National Oceanic and Atmospheric Administration",
-          "url": "https://www.noaa.gov/",
-          "desc": "Oceans, weather and climate.",
-          "region": "US"
-        },
-        {
-          "name": "USGS",
-          "en": "U.S. Geological Survey",
-          "url": "https://www.usgs.gov/",
-          "desc": "Earth and biological science agency.",
-          "region": "US"
-        },
-        {
-          "name": "EPA",
-          "en": "Environmental Protection Agency",
-          "url": "https://www.epa.gov/",
-          "desc": "Environmental regulator and science.",
-          "region": "US"
-        },
-        {
-          "name": "NIST",
-          "en": "National Institute of Standards and Technology",
-          "url": "https://www.nist.gov/",
-          "desc": "Measurement and standards.",
-          "region": "US"
-        },
-        {
-          "name": "Smithsonian Institution",
+          "name": "DrugBank",
           "en": "",
-          "url": "https://www.si.edu/",
-          "desc": "Museums and research institutes.",
-          "region": "US"
+          "url": "https://go.drugbank.com/",
+          "desc": "Drug and target database."
         },
         {
-          "name": "National Cancer Institute",
-          "en": "NCI",
-          "url": "https://www.cancer.gov/",
-          "desc": "Cancer research.",
-          "region": "US"
-        },
-        {
-          "name": "Broad Institute",
+          "name": "UniProt",
           "en": "",
-          "url": "https://www.broadinstitute.org/",
-          "desc": "Genomics and medicine research.",
-          "region": "US"
+          "url": "https://www.uniprot.org/",
+          "desc": "Protein sequence and function."
         },
         {
-          "name": "Scripps Research",
+          "name": "RCSB PDB",
           "en": "",
-          "url": "https://www.scripps.edu/",
-          "desc": "Biomedical research.",
-          "region": "US"
+          "url": "https://www.rcsb.org/",
+          "desc": "Protein and nucleic acid structures."
         },
         {
-          "name": "Salk Institute",
+          "name": "Ensembl",
           "en": "",
-          "url": "https://www.salk.edu/",
-          "desc": "Biological research.",
-          "region": "US"
+          "url": "https://www.ensembl.org/",
+          "desc": "Genome browser."
         },
         {
-          "name": "Cold Spring Harbor Laboratory",
-          "en": "CSHL",
-          "url": "https://www.cshl.edu/",
-          "desc": "Genetics and molecular biology.",
-          "region": "US"
-        },
-        {
-          "name": "HHMI",
-          "en": "Howard Hughes Medical Institute",
-          "url": "https://www.hhmi.org/",
-          "desc": "Biomedical research funding.",
-          "region": "US"
-        },
-        {
-          "name": "Rockefeller University",
+          "name": "NCBI Gene",
           "en": "",
-          "url": "https://www.rockefeller.edu/",
-          "desc": "Biomedical research university.",
-          "region": "US"
+          "url": "https://www.ncbi.nlm.nih.gov/gene/",
+          "desc": "Gene database."
         },
         {
-          "name": "AAAS",
-          "en": "American Association for the Advancement of Science",
-          "url": "https://www.aaas.org/",
-          "desc": "Science society, publisher of Science.",
-          "region": "US"
-        },
-        {
-          "name": "USDA ARS",
-          "en": "Agricultural Research Service",
-          "url": "https://www.ars.usda.gov/",
-          "desc": "U.S. agricultural research.",
-          "region": "US"
-        },
-        {
-          "name": "Oak Ridge National Laboratory",
+          "name": "NCBI GEO",
           "en": "",
-          "url": "https://www.ornl.gov/",
-          "desc": "DOE national laboratory.",
-          "region": "US"
+          "url": "https://www.ncbi.nlm.nih.gov/geo/",
+          "desc": "Gene expression data."
         },
         {
-          "name": "Argonne National Laboratory",
+          "name": "KEGG",
           "en": "",
-          "url": "https://www.anl.gov/",
-          "desc": "DOE national laboratory.",
-          "region": "US"
+          "url": "https://www.kegg.jp/",
+          "desc": "Pathways and molecular networks."
         },
         {
-          "name": "Lawrence Berkeley National Laboratory",
+          "name": "ChEMBL",
           "en": "",
-          "url": "https://www.lbl.gov/",
-          "desc": "DOE national laboratory.",
-          "region": "US"
+          "url": "https://www.ebi.ac.uk/chembl/",
+          "desc": "Bioactive molecules and drug data."
         },
         {
-          "name": "Los Alamos National Laboratory",
+          "name": "Addgene",
           "en": "",
-          "url": "https://www.lanl.gov/",
-          "desc": "DOE national security laboratory.",
-          "region": "US"
+          "url": "https://www.addgene.org/",
+          "desc": "Plasmid repository."
         },
         {
-          "name": "Fred Hutchinson Cancer Center",
+          "name": "Human Protein Atlas",
           "en": "",
-          "url": "https://www.fredhutch.org/",
-          "desc": "Cancer research and care.",
-          "region": "US"
+          "url": "https://www.proteinatlas.org/",
+          "desc": "Protein expression map."
+        },
+        {
+          "name": "Cellosaurus",
+          "en": "",
+          "url": "https://www.cellosaurus.org/",
+          "desc": "Cell line knowledge base."
+        },
+        {
+          "name": "Reactome",
+          "en": "",
+          "url": "https://reactome.org/",
+          "desc": "Pathway database."
+        },
+        {
+          "name": "GDC",
+          "en": "NIH Genomic Data Commons",
+          "url": "https://portal.gdc.cancer.gov/",
+          "desc": "Cancer genomics data."
+        },
+        {
+          "name": "OMIM",
+          "en": "",
+          "url": "https://www.omim.org/",
+          "desc": "Human genes and genetic disorders."
+        },
+        {
+          "name": "ClinVar",
+          "en": "",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+          "desc": "Gene variants and clinical significance."
+        },
+        {
+          "name": "GTEx Portal",
+          "en": "",
+          "url": "https://gtexportal.org/",
+          "desc": "Tissue expression data."
+        },
+        {
+          "name": "Guide to Pharmacology",
+          "en": "",
+          "url": "https://www.guidetopharmacology.org/",
+          "desc": "IUPHAR/BPS pharmacology database."
         }
       ]
     },
@@ -2756,6 +2994,962 @@
           "url": "https://www.houstonmethodist.org/",
           "desc": "Houston, Texas.",
           "region": "US"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data & statistics",
+      "cn": "数据与统计",
+      "note": "Official statistics, economic data and open data portals.",
+      "items": [
+        {
+          "name": "FRED",
+          "en": "Federal Reserve Economic Data",
+          "url": "https://fred.stlouisfed.org/",
+          "desc": "U.S. economic time series."
+        },
+        {
+          "name": "BLS",
+          "en": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/",
+          "desc": "U.S. labor and price statistics."
+        },
+        {
+          "name": "BEA",
+          "en": "Bureau of Economic Analysis",
+          "url": "https://www.bea.gov/",
+          "desc": "U.S. GDP and trade accounts."
+        },
+        {
+          "name": "U.S. Census Bureau",
+          "en": "",
+          "url": "https://www.census.gov/",
+          "desc": "U.S. population and economic census."
+        },
+        {
+          "name": "Data.gov",
+          "en": "",
+          "url": "https://www.data.gov/",
+          "desc": "U.S. open data portal."
+        },
+        {
+          "name": "World Bank Open Data",
+          "en": "",
+          "url": "https://data.worldbank.org/",
+          "desc": "Global development data."
+        },
+        {
+          "name": "IMF Data",
+          "en": "",
+          "url": "https://data.imf.org/",
+          "desc": "IMF economic and financial data."
+        },
+        {
+          "name": "OECD Data",
+          "en": "",
+          "url": "https://data.oecd.org/",
+          "desc": "Cross-country indicators."
+        },
+        {
+          "name": "UN Comtrade",
+          "en": "",
+          "url": "https://comtradeplus.un.org/",
+          "desc": "International trade statistics."
+        },
+        {
+          "name": "UN Data",
+          "en": "",
+          "url": "https://data.un.org/",
+          "desc": "UN statistical databases."
+        },
+        {
+          "name": "Our World in Data",
+          "en": "",
+          "url": "https://ourworldindata.org/",
+          "desc": "Charts on global issues."
+        },
+        {
+          "name": "Eurostat",
+          "en": "",
+          "url": "https://ec.europa.eu/eurostat",
+          "desc": "EU statistics."
+        },
+        {
+          "name": "Trading Economics",
+          "en": "",
+          "url": "https://tradingeconomics.com/",
+          "desc": "Macro indicators by country."
+        },
+        {
+          "name": "Statista",
+          "en": "",
+          "url": "https://www.statista.com/",
+          "desc": "Market and consumer data."
+        },
+        {
+          "name": "Gapminder",
+          "en": "",
+          "url": "https://www.gapminder.org/",
+          "desc": "Global development visualizations."
+        },
+        {
+          "name": "国家数据",
+          "en": "National Data",
+          "url": "https://data.stats.gov.cn/",
+          "desc": "China's official statistics portal."
+        },
+        {
+          "name": "中国统计年鉴",
+          "en": "",
+          "url": "https://www.stats.gov.cn/sj/ndsj/",
+          "desc": "China Statistical Yearbook."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "Financial data & filings",
+      "cn": "金融数据与申报",
+      "note": "Company filings, exchanges, market data and financial regulators.",
+      "items": [
+        {
+          "name": "SEC EDGAR",
+          "en": "",
+          "url": "https://www.sec.gov/edgar",
+          "desc": "U.S. company filings.",
+          "region": "US"
+        },
+        {
+          "name": "NYSE",
+          "en": "",
+          "url": "https://www.nyse.com/",
+          "desc": "New York Stock Exchange.",
+          "region": "US"
+        },
+        {
+          "name": "Nasdaq",
+          "en": "",
+          "url": "https://www.nasdaq.com/",
+          "desc": "Nasdaq exchange and data.",
+          "region": "US"
+        },
+        {
+          "name": "CME Group",
+          "en": "",
+          "url": "https://www.cmegroup.com/",
+          "desc": "Futures and options exchange.",
+          "region": "US"
+        },
+        {
+          "name": "Cboe",
+          "en": "",
+          "url": "https://www.cboe.com/",
+          "desc": "Options exchange.",
+          "region": "US"
+        },
+        {
+          "name": "FINRA",
+          "en": "",
+          "url": "https://www.finra.org/",
+          "desc": "Broker-dealer regulator.",
+          "region": "US"
+        },
+        {
+          "name": "CFTC",
+          "en": "",
+          "url": "https://www.cftc.gov/",
+          "desc": "Futures and swaps regulator.",
+          "region": "US"
+        },
+        {
+          "name": "Yahoo Finance",
+          "en": "",
+          "url": "https://finance.yahoo.com/",
+          "desc": "Quotes and market news.",
+          "region": "US"
+        },
+        {
+          "name": "CNBC Markets",
+          "en": "",
+          "url": "https://www.cnbc.com/markets/",
+          "desc": "U.S. market coverage.",
+          "region": "US"
+        },
+        {
+          "name": "MarketWatch",
+          "en": "",
+          "url": "https://www.marketwatch.com/",
+          "desc": "Markets news and data.",
+          "region": "US"
+        },
+        {
+          "name": "Bloomberg Markets",
+          "en": "",
+          "url": "https://www.bloomberg.com/markets",
+          "desc": "Markets coverage.",
+          "region": "US"
+        },
+        {
+          "name": "Reuters Business",
+          "en": "",
+          "url": "https://www.reuters.com/business/",
+          "desc": "Business and markets news.",
+          "region": "US"
+        },
+        {
+          "name": "WSJ Markets",
+          "en": "",
+          "url": "https://www.wsj.com/finance/markets",
+          "desc": "Wall Street Journal markets.",
+          "region": "US"
+        },
+        {
+          "name": "FT Markets",
+          "en": "",
+          "url": "https://www.ft.com/markets",
+          "desc": "Financial Times markets.",
+          "region": "US"
+        },
+        {
+          "name": "Morningstar",
+          "en": "",
+          "url": "https://www.morningstar.com/",
+          "desc": "Funds and stocks research.",
+          "region": "US"
+        },
+        {
+          "name": "S&P Global",
+          "en": "",
+          "url": "https://www.spglobal.com/",
+          "desc": "Ratings and market intelligence.",
+          "region": "US"
+        },
+        {
+          "name": "MSCI",
+          "en": "",
+          "url": "https://www.msci.com/",
+          "desc": "Indexes and portfolio analytics.",
+          "region": "US"
+        },
+        {
+          "name": "Investing.com",
+          "en": "",
+          "url": "https://www.investing.com/",
+          "desc": "Quotes, charts and news.",
+          "region": "US"
+        },
+        {
+          "name": "TradingView",
+          "en": "",
+          "url": "https://www.tradingview.com/",
+          "desc": "Charts and market community.",
+          "region": "US"
+        },
+        {
+          "name": "巨潮资讯",
+          "en": "CNINFO",
+          "url": "https://www.cninfo.com.cn/",
+          "desc": "Shenzhen Stock Exchange disclosure site.",
+          "region": "CN"
+        },
+        {
+          "name": "上海证券交易所",
+          "en": "Shanghai Stock Exchange",
+          "url": "https://www.sse.com.cn/",
+          "desc": "SSE.",
+          "region": "CN"
+        },
+        {
+          "name": "深圳证券交易所",
+          "en": "Shenzhen Stock Exchange",
+          "url": "https://www.szse.cn/",
+          "desc": "SZSE.",
+          "region": "CN"
+        },
+        {
+          "name": "北京证券交易所",
+          "en": "Beijing Stock Exchange",
+          "url": "https://www.bse.cn/",
+          "desc": "BSE.",
+          "region": "CN"
+        },
+        {
+          "name": "香港交易所",
+          "en": "HKEX",
+          "url": "https://www.hkex.com.hk/",
+          "desc": "Hong Kong Exchanges and Clearing.",
+          "region": "CN"
+        },
+        {
+          "name": "中国金融期货交易所",
+          "en": "CFFEX",
+          "url": "http://www.cffex.com.cn/",
+          "desc": "Index futures and options.",
+          "region": "CN"
+        },
+        {
+          "name": "上海期货交易所",
+          "en": "SHFE",
+          "url": "https://www.shfe.com.cn/",
+          "desc": "Commodity futures.",
+          "region": "CN"
+        },
+        {
+          "name": "大连商品交易所",
+          "en": "DCE",
+          "url": "http://www.dce.com.cn/",
+          "desc": "Commodity futures.",
+          "region": "CN"
+        },
+        {
+          "name": "郑州商品交易所",
+          "en": "CZCE",
+          "url": "http://www.czce.com.cn/",
+          "desc": "Commodity futures.",
+          "region": "CN"
+        },
+        {
+          "name": "广州期货交易所",
+          "en": "GFEX",
+          "url": "http://www.gfex.com.cn/",
+          "desc": "New futures exchange.",
+          "region": "CN"
+        },
+        {
+          "name": "东方财富网",
+          "en": "Eastmoney",
+          "url": "https://www.eastmoney.com/",
+          "desc": "Quotes, data and news.",
+          "region": "CN"
+        },
+        {
+          "name": "同花顺",
+          "en": "10jqka",
+          "url": "https://www.10jqka.com.cn/",
+          "desc": "Quotes and market data.",
+          "region": "CN"
+        },
+        {
+          "name": "新浪财经",
+          "en": "Sina Finance",
+          "url": "https://finance.sina.com.cn/",
+          "desc": "Markets news and quotes.",
+          "region": "CN"
+        },
+        {
+          "name": "中国货币网",
+          "en": "ChinaMoney",
+          "url": "https://www.chinamoney.com.cn/",
+          "desc": "Interbank FX and money market.",
+          "region": "CN"
+        },
+        {
+          "name": "中国债券信息网",
+          "en": "ChinaBond",
+          "url": "https://www.chinabond.com.cn/",
+          "desc": "Bond market data.",
+          "region": "CN"
+        },
+        {
+          "name": "国家外汇管理局",
+          "en": "SAFE",
+          "url": "https://www.safe.gov.cn/",
+          "desc": "Foreign exchange regulator.",
+          "region": "CN"
+        },
+        {
+          "name": "中国结算",
+          "en": "ChinaClear",
+          "url": "http://www.chinaclear.cn/",
+          "desc": "Securities depository and clearing.",
+          "region": "CN"
+        }
+      ]
+    },
+    {
+      "id": "ailabs",
+      "title": "Tech & AI labs",
+      "cn": "科技公司与 AI 实验室",
+      "note": "AI companies, corporate research labs and leading university AI centers.",
+      "items": [
+        {
+          "name": "OpenAI",
+          "en": "",
+          "url": "https://openai.com/",
+          "desc": "AI research and products.",
+          "region": "US"
+        },
+        {
+          "name": "Anthropic",
+          "en": "",
+          "url": "https://www.anthropic.com/",
+          "desc": "AI safety and Claude.",
+          "region": "US"
+        },
+        {
+          "name": "Google DeepMind",
+          "en": "",
+          "url": "https://deepmind.google/",
+          "desc": "AI research lab.",
+          "region": "US"
+        },
+        {
+          "name": "Google Research",
+          "en": "",
+          "url": "https://research.google/",
+          "desc": "Google research publications.",
+          "region": "US"
+        },
+        {
+          "name": "Microsoft Research",
+          "en": "",
+          "url": "https://www.microsoft.com/en-us/research/",
+          "desc": "Microsoft research labs.",
+          "region": "US"
+        },
+        {
+          "name": "Meta AI",
+          "en": "",
+          "url": "https://ai.meta.com/",
+          "desc": "Meta AI research.",
+          "region": "US"
+        },
+        {
+          "name": "Apple Machine Learning Research",
+          "en": "",
+          "url": "https://machinelearning.apple.com/",
+          "desc": "Apple ML research.",
+          "region": "US"
+        },
+        {
+          "name": "NVIDIA Research",
+          "en": "",
+          "url": "https://www.nvidia.com/en-us/research/",
+          "desc": "GPU, AI and graphics research.",
+          "region": "US"
+        },
+        {
+          "name": "IBM Research",
+          "en": "",
+          "url": "https://research.ibm.com/",
+          "desc": "IBM research.",
+          "region": "US"
+        },
+        {
+          "name": "Allen Institute for AI",
+          "en": "AI2",
+          "url": "https://allenai.org/",
+          "desc": "Open AI research.",
+          "region": "US"
+        },
+        {
+          "name": "Hugging Face",
+          "en": "",
+          "url": "https://huggingface.co/",
+          "desc": "Models, datasets and demos.",
+          "region": "US"
+        },
+        {
+          "name": "GitHub",
+          "en": "",
+          "url": "https://github.com/",
+          "desc": "Code hosting and open source.",
+          "region": "US"
+        },
+        {
+          "name": "MIT CSAIL",
+          "en": "",
+          "url": "https://www.csail.mit.edu/",
+          "desc": "MIT computer science and AI lab.",
+          "region": "US"
+        },
+        {
+          "name": "Stanford HAI",
+          "en": "",
+          "url": "https://hai.stanford.edu/",
+          "desc": "Stanford human-centered AI.",
+          "region": "US"
+        },
+        {
+          "name": "Berkeley AI Research",
+          "en": "BAIR",
+          "url": "https://bair.berkeley.edu/",
+          "desc": "UC Berkeley AI research.",
+          "region": "US"
+        },
+        {
+          "name": "Bell Labs",
+          "en": "",
+          "url": "https://www.bell-labs.com/",
+          "desc": "Nokia Bell Labs research.",
+          "region": "US"
+        },
+        {
+          "name": "xAI",
+          "en": "",
+          "url": "https://x.ai/",
+          "desc": "AI research company.",
+          "region": "US"
+        },
+        {
+          "name": "阿里达摩院",
+          "en": "Alibaba DAMO Academy",
+          "url": "https://damo.alibaba.com/",
+          "desc": "Alibaba research.",
+          "region": "CN"
+        },
+        {
+          "name": "腾讯 AI Lab",
+          "en": "Tencent AI Lab",
+          "url": "https://ai.tencent.com/ailab/",
+          "desc": "Tencent AI research.",
+          "region": "CN"
+        },
+        {
+          "name": "百度研究院",
+          "en": "Baidu Research",
+          "url": "https://research.baidu.com/",
+          "desc": "Baidu AI research.",
+          "region": "CN"
+        },
+        {
+          "name": "华为诺亚方舟实验室",
+          "en": "Huawei Noah's Ark Lab",
+          "url": "https://www.noahlab.com.hk/",
+          "desc": "Huawei AI research.",
+          "region": "CN"
+        },
+        {
+          "name": "字节跳动 Seed",
+          "en": "ByteDance Seed",
+          "url": "https://seed.bytedance.com/",
+          "desc": "ByteDance AI research.",
+          "region": "CN"
+        },
+        {
+          "name": "上海人工智能实验室",
+          "en": "Shanghai AI Laboratory",
+          "url": "https://www.shlab.org.cn/",
+          "desc": "Shanghai AI research.",
+          "region": "CN"
+        },
+        {
+          "name": "北京智源人工智能研究院",
+          "en": "BAAI",
+          "url": "https://www.baai.ac.cn/",
+          "desc": "Beijing AI research institute.",
+          "region": "CN"
+        },
+        {
+          "name": "智谱 AI",
+          "en": "Zhipu AI",
+          "url": "https://www.zhipuai.cn/",
+          "desc": "Chinese LLM company.",
+          "region": "CN"
+        },
+        {
+          "name": "月之暗面",
+          "en": "Moonshot AI",
+          "url": "https://www.moonshot.cn/",
+          "desc": "Kimi AI assistant.",
+          "region": "CN"
+        },
+        {
+          "name": "深度求索",
+          "en": "DeepSeek",
+          "url": "https://www.deepseek.com/",
+          "desc": "Open-weight LLM research.",
+          "region": "CN"
+        },
+        {
+          "name": "百度飞桨",
+          "en": "PaddlePaddle",
+          "url": "https://www.paddlepaddle.org.cn/",
+          "desc": "Open-source deep learning platform.",
+          "region": "CN"
+        },
+        {
+          "name": "通义",
+          "en": "Tongyi",
+          "url": "https://tongyi.aliyun.com/",
+          "desc": "Alibaba Qwen models.",
+          "region": "CN"
+        },
+        {
+          "name": "商汤科技",
+          "en": "SenseTime",
+          "url": "https://www.sensetime.com/",
+          "desc": "Computer vision and AI.",
+          "region": "CN"
+        }
+      ]
+    },
+    {
+      "id": "thinktanks",
+      "title": "Think tanks & policy",
+      "cn": "智库与政策研究",
+      "note": "Policy research institutes in the United States and China.",
+      "items": [
+        {
+          "name": "Brookings Institution",
+          "en": "",
+          "url": "https://www.brookings.edu/",
+          "desc": "Washington, DC policy research.",
+          "region": "US"
+        },
+        {
+          "name": "CSIS",
+          "en": "Center for Strategic and International Studies",
+          "url": "https://www.csis.org/",
+          "desc": "Security and foreign policy.",
+          "region": "US"
+        },
+        {
+          "name": "Carnegie Endowment for International Peace",
+          "en": "",
+          "url": "https://carnegieendowment.org/",
+          "desc": "International affairs research.",
+          "region": "US"
+        },
+        {
+          "name": "Council on Foreign Relations",
+          "en": "CFR",
+          "url": "https://www.cfr.org/",
+          "desc": "Foreign policy and international affairs.",
+          "region": "US"
+        },
+        {
+          "name": "RAND Corporation",
+          "en": "",
+          "url": "https://www.rand.org/",
+          "desc": "Policy research and analysis.",
+          "region": "US"
+        },
+        {
+          "name": "PIIE",
+          "en": "Peterson Institute for International Economics",
+          "url": "https://www.piie.com/",
+          "desc": "International economics.",
+          "region": "US"
+        },
+        {
+          "name": "Atlantic Council",
+          "en": "",
+          "url": "https://www.atlanticcouncil.org/",
+          "desc": "Atlantic and global policy.",
+          "region": "US"
+        },
+        {
+          "name": "Cato Institute",
+          "en": "",
+          "url": "https://www.cato.org/",
+          "desc": "Libertarian policy research.",
+          "region": "US"
+        },
+        {
+          "name": "Heritage Foundation",
+          "en": "",
+          "url": "https://www.heritage.org/",
+          "desc": "Conservative policy research.",
+          "region": "US"
+        },
+        {
+          "name": "American Enterprise Institute",
+          "en": "AEI",
+          "url": "https://www.aei.org/",
+          "desc": "Conservative policy research.",
+          "region": "US"
+        },
+        {
+          "name": "Center for American Progress",
+          "en": "",
+          "url": "https://www.americanprogress.org/",
+          "desc": "Progressive policy research.",
+          "region": "US"
+        },
+        {
+          "name": "Wilson Center",
+          "en": "",
+          "url": "https://www.wilsoncenter.org/",
+          "desc": "International affairs research.",
+          "region": "US"
+        },
+        {
+          "name": "Urban Institute",
+          "en": "",
+          "url": "https://www.urban.org/",
+          "desc": "Social and economic policy.",
+          "region": "US"
+        },
+        {
+          "name": "国务院发展研究中心",
+          "en": "Development Research Center of the State Council",
+          "url": "https://www.drc.gov.cn/",
+          "desc": "State Council policy research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国现代国际关系研究院",
+          "en": "CICIR",
+          "url": "https://www.cicir.ac.cn/",
+          "desc": "International relations research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国国际问题研究院",
+          "en": "CIIS",
+          "url": "https://www.ciis.org.cn/",
+          "desc": "International affairs research.",
+          "region": "CN"
+        },
+        {
+          "name": "上海国际问题研究院",
+          "en": "SIIS",
+          "url": "https://www.siis.org.cn/",
+          "desc": "Shanghai foreign policy research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国宏观经济研究院",
+          "en": "Academy of Macroeconomic Research",
+          "url": "http://www.amr.gov.cn/",
+          "desc": "Macroeconomic policy research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国（深圳）综合开发研究院",
+          "en": "CDI",
+          "url": "https://www.cdi.org.cn/",
+          "desc": "Think tank in Shenzhen.",
+          "region": "CN"
+        },
+        {
+          "name": "上海社会科学院",
+          "en": "SASS",
+          "url": "https://www.sass.org.cn/",
+          "desc": "Social science research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国人民大学重阳金融研究院",
+          "en": "RDCY",
+          "url": "http://www.rdcy.org/",
+          "desc": "Finance and policy research.",
+          "region": "CN"
+        },
+        {
+          "name": "国家信息中心",
+          "en": "State Information Center",
+          "url": "https://www.sic.gov.cn/",
+          "desc": "Economic information research.",
+          "region": "CN"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "Law & courts",
+      "cn": "法律与法院",
+      "note": "Legislation, courts, official journals and legal research.",
+      "items": [
+        {
+          "name": "Congress.gov",
+          "en": "",
+          "url": "https://www.congress.gov/",
+          "desc": "U.S. federal legislation.",
+          "region": "US"
+        },
+        {
+          "name": "Supreme Court of the United States",
+          "en": "",
+          "url": "https://www.supremecourt.gov/",
+          "desc": "U.S. Supreme Court.",
+          "region": "US"
+        },
+        {
+          "name": "Federal Register",
+          "en": "",
+          "url": "https://www.federalregister.gov/",
+          "desc": "U.S. federal rules and notices.",
+          "region": "US"
+        },
+        {
+          "name": "CourtListener",
+          "en": "",
+          "url": "https://www.courtlistener.com/",
+          "desc": "U.S. court opinions and dockets.",
+          "region": "US"
+        },
+        {
+          "name": "Cornell LII",
+          "en": "Legal Information Institute",
+          "url": "https://www.law.cornell.edu/",
+          "desc": "Law and legal materials.",
+          "region": "US"
+        },
+        {
+          "name": "Oyez",
+          "en": "",
+          "url": "https://www.oyez.org/",
+          "desc": "U.S. Supreme Court cases and audio.",
+          "region": "US"
+        },
+        {
+          "name": "USA.gov",
+          "en": "",
+          "url": "https://www.usa.gov/",
+          "desc": "U.S. government services portal.",
+          "region": "US"
+        },
+        {
+          "name": "Federal Judicial Center",
+          "en": "",
+          "url": "https://www.fjc.gov/",
+          "desc": "Federal court research and history.",
+          "region": "US"
+        },
+        {
+          "name": "中国人大网",
+          "en": "NPC",
+          "url": "http://www.npc.gov.cn/",
+          "desc": "National People's Congress.",
+          "region": "CN"
+        },
+        {
+          "name": "最高人民法院",
+          "en": "Supreme People's Court",
+          "url": "https://www.court.gov.cn/",
+          "desc": "Supreme People's Court.",
+          "region": "CN"
+        },
+        {
+          "name": "最高人民检察院",
+          "en": "Supreme People's Procuratorate",
+          "url": "https://www.spp.gov.cn/",
+          "desc": "Supreme People's Procuratorate.",
+          "region": "CN"
+        },
+        {
+          "name": "中国裁判文书网",
+          "en": "China Judgements Online",
+          "url": "https://wenshu.court.gov.cn/",
+          "desc": "Published court judgments.",
+          "region": "CN"
+        },
+        {
+          "name": "国家法律法规数据库",
+          "en": "National Database of Laws and Regulations",
+          "url": "https://flk.npc.gov.cn/",
+          "desc": "Official laws and regulations.",
+          "region": "CN"
+        },
+        {
+          "name": "司法部",
+          "en": "Ministry of Justice",
+          "url": "https://www.moj.gov.cn/",
+          "desc": "Ministry of Justice.",
+          "region": "CN"
+        },
+        {
+          "name": "中国政府网政策库",
+          "en": "",
+          "url": "https://www.gov.cn/zhengce/",
+          "desc": "State Council policy documents.",
+          "region": "CN"
+        },
+        {
+          "name": "中国法院网",
+          "en": "China Court",
+          "url": "https://www.chinacourt.org/",
+          "desc": "China court news and cases.",
+          "region": "CN"
+        }
+      ]
+    },
+    {
+      "id": "patents",
+      "title": "Patents & standards",
+      "cn": "专利与标准",
+      "note": "Patent offices, patent search and standards bodies.",
+      "items": [
+        {
+          "name": "USPTO",
+          "en": "",
+          "url": "https://www.uspto.gov/",
+          "desc": "U.S. Patent and Trademark Office."
+        },
+        {
+          "name": "Google Patents",
+          "en": "",
+          "url": "https://patents.google.com/",
+          "desc": "Patent search across offices."
+        },
+        {
+          "name": "EPO",
+          "en": "",
+          "url": "https://www.epo.org/",
+          "desc": "European Patent Office."
+        },
+        {
+          "name": "WIPO",
+          "en": "",
+          "url": "https://www.wipo.int/",
+          "desc": "World Intellectual Property Organization."
+        },
+        {
+          "name": "Espacenet",
+          "en": "",
+          "url": "https://worldwide.espacenet.com/",
+          "desc": "EPO patent database."
+        },
+        {
+          "name": "PATENTSCOPE",
+          "en": "",
+          "url": "https://patentscope.wipo.int/",
+          "desc": "WIPO patent search."
+        },
+        {
+          "name": "Lens.org",
+          "en": "",
+          "url": "https://www.lens.org/",
+          "desc": "Patent and scholarly search."
+        },
+        {
+          "name": "ISO",
+          "en": "",
+          "url": "https://www.iso.org/",
+          "desc": "International standards."
+        },
+        {
+          "name": "IEEE Standards Association",
+          "en": "",
+          "url": "https://standards.ieee.org/",
+          "desc": "IEEE technical standards."
+        },
+        {
+          "name": "ANSI",
+          "en": "",
+          "url": "https://www.ansi.org/",
+          "desc": "U.S. standards coordination."
+        },
+        {
+          "name": "国家知识产权局",
+          "en": "CNIPA",
+          "url": "https://www.cnipa.gov.cn/",
+          "desc": "China patent office."
+        },
+        {
+          "name": "全国标准信息公共服务平台",
+          "en": "",
+          "url": "https://std.samr.gov.cn/",
+          "desc": "China standards portal."
+        },
+        {
+          "name": "中国标准在线服务网",
+          "en": "",
+          "url": "https://www.spc.org.cn/",
+          "desc": "China standards publishing."
         }
       ]
     },
@@ -3149,6 +4343,110 @@
           "url": "https://www.sba.gov/",
           "desc": "Small business support.",
           "region": "US"
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "International organizations",
+      "cn": "国际组织",
+      "note": "Major intergovernmental and international organizations.",
+      "items": [
+        {
+          "name": "United Nations",
+          "en": "",
+          "url": "https://www.un.org/",
+          "desc": "UN portal."
+        },
+        {
+          "name": "WHO",
+          "en": "World Health Organization",
+          "url": "https://www.who.int/",
+          "desc": "Global public health."
+        },
+        {
+          "name": "WTO",
+          "en": "World Trade Organization",
+          "url": "https://www.wto.org/",
+          "desc": "International trade rules."
+        },
+        {
+          "name": "OECD",
+          "en": "",
+          "url": "https://www.oecd.org/",
+          "desc": "Economic policy cooperation."
+        },
+        {
+          "name": "European Union",
+          "en": "",
+          "url": "https://european-union.europa.eu/",
+          "desc": "EU institutions and policy."
+        },
+        {
+          "name": "NATO",
+          "en": "",
+          "url": "https://www.nato.int/",
+          "desc": "North Atlantic Treaty Organization."
+        },
+        {
+          "name": "APEC",
+          "en": "",
+          "url": "https://www.apec.org/",
+          "desc": "Asia-Pacific Economic Cooperation."
+        },
+        {
+          "name": "ASEAN",
+          "en": "",
+          "url": "https://asean.org/",
+          "desc": "Association of Southeast Asian Nations."
+        },
+        {
+          "name": "World Economic Forum",
+          "en": "",
+          "url": "https://www.weforum.org/",
+          "desc": "Global business and policy forum."
+        },
+        {
+          "name": "International Energy Agency",
+          "en": "IEA",
+          "url": "https://www.iea.org/",
+          "desc": "Energy policy and data."
+        },
+        {
+          "name": "WMO",
+          "en": "World Meteorological Organization",
+          "url": "https://wmo.int/",
+          "desc": "Weather, climate and water."
+        },
+        {
+          "name": "IAEA",
+          "en": "International Atomic Energy Agency",
+          "url": "https://www.iaea.org/",
+          "desc": "Peaceful nuclear cooperation."
+        },
+        {
+          "name": "UNESCO",
+          "en": "",
+          "url": "https://www.unesco.org/",
+          "desc": "Education, science and culture."
+        },
+        {
+          "name": "ILO",
+          "en": "International Labour Organization",
+          "url": "https://www.ilo.org/",
+          "desc": "Labor standards."
+        },
+        {
+          "name": "FAO",
+          "en": "Food and Agriculture Organization",
+          "url": "https://www.fao.org/",
+          "desc": "Food and agriculture."
+        },
+        {
+          "name": "UNHCR",
+          "en": "",
+          "url": "https://www.unhcr.org/",
+          "desc": "Refugee agency."
         }
       ]
     }

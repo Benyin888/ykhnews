@@ -233,7 +233,7 @@ https://sortwater.<你的子域>.workers.dev
 | 行情条 | Markets 页顶部 | 13 项行情（DJIA / S&P 500 / NASDAQ / VIX / US 10-YR / OIL / GOLD / SOYBEAN / BITCOIN / SHANGHAI / SHENZHEN / HANG SENG / USD/CNY） |
 | 行情自动刷新 | F12 → Network | 每 60 秒请求一次 `/api/quotes`，页面数值原地变化 |
 | Videos | 点导航 Videos | 卡片有缩略图、播放量、评论数、地区；点卡片原地播放 |
-| Directory | 点导航 Directory | 6 个分类、200+ 条外链；搜索框能过滤；点开是各官网 |
+| Directory | 点导航 Directory | 15 个分类、638 条外链；搜索框能过滤；点开是各官网 |
 | 健康检查 | 打开 `/api/health` | `{"ok":true,"ready":true}` |
 | sitemap | 打开 `/sitemap.xml` | 5 个 URL，绝对地址 |
 | robots | 打开 `/robots.txt` | 有 `Sitemap: https://…/sitemap.xml` |

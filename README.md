@@ -55,8 +55,8 @@ X（Twitter）的趋势没有免登录接口，英文侧用 Google Trends US + H
 累积保留 3 天；点击卡片原地嵌入播放（youtube-nocookie）。需要 GitHub Secret `YOUTUBE_API_KEY`，
 申请步骤见 [DEPLOY-GITHUB-CLOUDFLARE.md](DEPLOY-GITHUB-CLOUDFLARE.md) 3.5 节。
 
-**Directory（网址导航）**：静态精选链接页，6 个分类、451 条链接 —— 中美大学（美国 101 含常春藤/文理学院、中国 164 含全部 985 + 各省重点）、重要期刊、论文查询入口、
-重点科研机构、主要医院、政府部门；支持页面内搜索过滤，全部外链官网。**没有任何定时任务**，
+**Directory（网址导航）**：静态精选链接页，15 个分类、638 条链接 —— 中美大学（美国 101 含常春藤/文理学院、中国 164 含全部 985 + 各省重点）、留学与大学排名、重要期刊、论文查询入口、生命科学数据库、
+重点科研机构、主要医院、数据与统计、金融数据与申报、科技与 AI 实验室、智库、法律与法院、专利与标准、政府部门、国际组织；支持页面内搜索过滤，全部外链官网。**没有任何定时任务**，
 改 `pipeline/links_data.json` 后运行 `python build_all.py --directory`（或 `python pipeline/links_build.py`）重新生成。
 
 ---
