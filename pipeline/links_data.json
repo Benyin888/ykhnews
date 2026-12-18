@@ -6,53 +6,1861 @@
       "cn": "中美重要大学",
       "note": "Major universities in the United States and China.",
       "items": [
-        {"name": "清华大学", "en": "Tsinghua University", "url": "https://www.tsinghua.edu.cn/", "desc": "Science and engineering leader in Beijing.", "region": "CN"},
-        {"name": "北京大学", "en": "Peking University", "url": "https://www.pku.edu.cn/", "desc": "Comprehensive university in Beijing.", "region": "CN"},
-        {"name": "复旦大学", "en": "Fudan University", "url": "https://www.fudan.edu.cn/", "desc": "Comprehensive university in Shanghai.", "region": "CN"},
-        {"name": "上海交通大学", "en": "Shanghai Jiao Tong University", "url": "https://www.sjtu.edu.cn/", "desc": "Engineering, medicine and management.", "region": "CN"},
-        {"name": "浙江大学", "en": "Zhejiang University", "url": "https://www.zju.edu.cn/", "desc": "Large comprehensive university in Hangzhou.", "region": "CN"},
-        {"name": "南京大学", "en": "Nanjing University", "url": "https://www.nju.edu.cn/", "desc": "Comprehensive university in Nanjing.", "region": "CN"},
-        {"name": "中国科学技术大学", "en": "University of Science and Technology of China", "url": "https://www.ustc.edu.cn/", "desc": "Science and technology in Hefei.", "region": "CN"},
-        {"name": "武汉大学", "en": "Wuhan University", "url": "https://www.whu.edu.cn/", "desc": "Comprehensive university in Wuhan.", "region": "CN"},
-        {"name": "华中科技大学", "en": "Huazhong University of Science and Technology", "url": "https://www.hust.edu.cn/", "desc": "Engineering and medicine in Wuhan.", "region": "CN"},
-        {"name": "中山大学", "en": "Sun Yat-sen University", "url": "https://www.sysu.edu.cn/", "desc": "Comprehensive university in Guangzhou.", "region": "CN"},
-        {"name": "西安交通大学", "en": "Xi'an Jiaotong University", "url": "https://www.xjtu.edu.cn/", "desc": "Engineering and medicine in Xi'an.", "region": "CN"},
-        {"name": "哈尔滨工业大学", "en": "Harbin Institute of Technology", "url": "https://www.hit.edu.cn/", "desc": "Engineering and aerospace.", "region": "CN"},
-        {"name": "同济大学", "en": "Tongji University", "url": "https://www.tongji.edu.cn/", "desc": "Architecture, civil engineering, medicine.", "region": "CN"},
-        {"name": "北京航空航天大学", "en": "Beihang University", "url": "https://www.buaa.edu.cn/", "desc": "Aerospace and engineering.", "region": "CN"},
-        {"name": "南开大学", "en": "Nankai University", "url": "https://www.nankai.edu.cn/", "desc": "Comprehensive university in Tianjin.", "region": "CN"},
-        {"name": "天津大学", "en": "Tianjin University", "url": "https://www.tju.edu.cn/", "desc": "Engineering in Tianjin.", "region": "CN"},
-        {"name": "四川大学", "en": "Sichuan University", "url": "https://www.scu.edu.cn/", "desc": "Comprehensive university in Chengdu.", "region": "CN"},
-        {"name": "厦门大学", "en": "Xiamen University", "url": "https://www.xmu.edu.cn/", "desc": "Comprehensive university in Xiamen.", "region": "CN"},
-        {"name": "中国人民大学", "en": "Renmin University of China", "url": "https://www.ruc.edu.cn/", "desc": "Humanities and social sciences.", "region": "CN"},
-        {"name": "北京师范大学", "en": "Beijing Normal University", "url": "https://www.bnu.edu.cn/", "desc": "Education and basic sciences.", "region": "CN"},
-        {"name": "香港大学", "en": "The University of Hong Kong", "url": "https://www.hku.hk/", "desc": "Hong Kong's oldest university.", "region": "CN"},
-        {"name": "香港中文大学", "en": "The Chinese University of Hong Kong", "url": "https://www.cuhk.edu.hk/", "desc": "Research university in Hong Kong.", "region": "CN"},
-
-        {"name": "Harvard University", "en": "", "url": "https://www.harvard.edu/", "desc": "Cambridge, Massachusetts.", "region": "US"},
-        {"name": "MIT", "en": "", "url": "https://www.mit.edu/", "desc": "Science, engineering and technology.", "region": "US"},
-        {"name": "Stanford University", "en": "", "url": "https://www.stanford.edu/", "desc": "Research university in California.", "region": "US"},
-        {"name": "Princeton University", "en": "", "url": "https://www.princeton.edu/", "desc": "Research university in New Jersey.", "region": "US"},
-        {"name": "Yale University", "en": "", "url": "https://www.yale.edu/", "desc": "Research university in Connecticut.", "region": "US"},
-        {"name": "Caltech", "en": "", "url": "https://www.caltech.edu/", "desc": "Science and engineering in Pasadena.", "region": "US"},
-        {"name": "University of Chicago", "en": "", "url": "https://www.uchicago.edu/", "desc": "Research university in Chicago.", "region": "US"},
-        {"name": "Columbia University", "en": "", "url": "https://www.columbia.edu/", "desc": "Research university in New York.", "region": "US"},
-        {"name": "UC Berkeley", "en": "", "url": "https://www.berkeley.edu/", "desc": "Public research university in California.", "region": "US"},
-        {"name": "UCLA", "en": "", "url": "https://www.ucla.edu/", "desc": "Public research university in Los Angeles.", "region": "US"},
-        {"name": "Cornell University", "en": "", "url": "https://www.cornell.edu/", "desc": "Ivy League university in Ithaca.", "region": "US"},
-        {"name": "University of Pennsylvania", "en": "", "url": "https://www.upenn.edu/", "desc": "Research university in Philadelphia.", "region": "US"},
-        {"name": "Johns Hopkins University", "en": "", "url": "https://www.jhu.edu/", "desc": "Research university in Baltimore.", "region": "US"},
-        {"name": "Northwestern University", "en": "", "url": "https://www.northwestern.edu/", "desc": "Research university near Chicago.", "region": "US"},
-        {"name": "Duke University", "en": "", "url": "https://www.duke.edu/", "desc": "Research university in North Carolina.", "region": "US"},
-        {"name": "University of Michigan", "en": "", "url": "https://umich.edu/", "desc": "Public research university in Ann Arbor.", "region": "US"},
-        {"name": "NYU", "en": "", "url": "https://www.nyu.edu/", "desc": "Research university in New York.", "region": "US"},
-        {"name": "Carnegie Mellon University", "en": "", "url": "https://www.cmu.edu/", "desc": "Computer science, engineering, robotics.", "region": "US"},
-        {"name": "UC San Diego", "en": "", "url": "https://ucsd.edu/", "desc": "Public research university in La Jolla.", "region": "US"},
-        {"name": "University of Washington", "en": "", "url": "https://www.washington.edu/", "desc": "Public research university in Seattle.", "region": "US"},
-        {"name": "UIUC", "en": "", "url": "https://illinois.edu/", "desc": "University of Illinois Urbana-Champaign.", "region": "US"},
-        {"name": "Georgia Tech", "en": "", "url": "https://www.gatech.edu/", "desc": "Engineering and technology in Atlanta.", "region": "US"},
-        {"name": "UT Austin", "en": "", "url": "https://www.utexas.edu/", "desc": "University of Texas at Austin.", "region": "US"},
-        {"name": "University of Wisconsin-Madison", "en": "", "url": "https://www.wisc.edu/", "desc": "Public research university in Wisconsin.", "region": "US"}
+        {
+          "name": "Harvard University",
+          "en": "",
+          "url": "https://www.harvard.edu/",
+          "desc": "Ivy League · Cambridge, MA",
+          "region": "US"
+        },
+        {
+          "name": "Yale University",
+          "en": "",
+          "url": "https://www.yale.edu/",
+          "desc": "Ivy League · New Haven, CT",
+          "region": "US"
+        },
+        {
+          "name": "Princeton University",
+          "en": "",
+          "url": "https://www.princeton.edu/",
+          "desc": "Ivy League · Princeton, NJ",
+          "region": "US"
+        },
+        {
+          "name": "Columbia University",
+          "en": "",
+          "url": "https://www.columbia.edu/",
+          "desc": "Ivy League · New York, NY",
+          "region": "US"
+        },
+        {
+          "name": "University of Pennsylvania",
+          "en": "",
+          "url": "https://www.upenn.edu/",
+          "desc": "Ivy League · Philadelphia, PA",
+          "region": "US"
+        },
+        {
+          "name": "Brown University",
+          "en": "",
+          "url": "https://www.brown.edu/",
+          "desc": "Ivy League · Providence, RI",
+          "region": "US"
+        },
+        {
+          "name": "Dartmouth College",
+          "en": "",
+          "url": "https://home.dartmouth.edu/",
+          "desc": "Ivy League · Hanover, NH",
+          "region": "US"
+        },
+        {
+          "name": "Cornell University",
+          "en": "",
+          "url": "https://www.cornell.edu/",
+          "desc": "Ivy League · Ithaca, NY",
+          "region": "US"
+        },
+        {
+          "name": "MIT",
+          "en": "",
+          "url": "https://www.mit.edu/",
+          "desc": "Engineering & technology · Cambridge, MA",
+          "region": "US"
+        },
+        {
+          "name": "Stanford University",
+          "en": "",
+          "url": "https://www.stanford.edu/",
+          "desc": "Research university · Stanford, CA",
+          "region": "US"
+        },
+        {
+          "name": "Caltech",
+          "en": "",
+          "url": "https://www.caltech.edu/",
+          "desc": "Science & engineering · Pasadena, CA",
+          "region": "US"
+        },
+        {
+          "name": "University of Chicago",
+          "en": "",
+          "url": "https://www.uchicago.edu/",
+          "desc": "Research university · Chicago, IL",
+          "region": "US"
+        },
+        {
+          "name": "Johns Hopkins University",
+          "en": "",
+          "url": "https://www.jhu.edu/",
+          "desc": "Research university · Baltimore, MD",
+          "region": "US"
+        },
+        {
+          "name": "Northwestern University",
+          "en": "",
+          "url": "https://www.northwestern.edu/",
+          "desc": "Research university · Evanston, IL",
+          "region": "US"
+        },
+        {
+          "name": "Duke University",
+          "en": "",
+          "url": "https://www.duke.edu/",
+          "desc": "Research university · Durham, NC",
+          "region": "US"
+        },
+        {
+          "name": "NYU",
+          "en": "",
+          "url": "https://www.nyu.edu/",
+          "desc": "Research university · New York, NY",
+          "region": "US"
+        },
+        {
+          "name": "Carnegie Mellon University",
+          "en": "",
+          "url": "https://www.cmu.edu/",
+          "desc": "CS, engineering, robotics · Pittsburgh, PA",
+          "region": "US"
+        },
+        {
+          "name": "Georgetown University",
+          "en": "",
+          "url": "https://www.georgetown.edu/",
+          "desc": "Washington, DC",
+          "region": "US"
+        },
+        {
+          "name": "Emory University",
+          "en": "",
+          "url": "https://www.emory.edu/",
+          "desc": "Atlanta, GA",
+          "region": "US"
+        },
+        {
+          "name": "Vanderbilt University",
+          "en": "",
+          "url": "https://www.vanderbilt.edu/",
+          "desc": "Nashville, TN",
+          "region": "US"
+        },
+        {
+          "name": "Rice University",
+          "en": "",
+          "url": "https://www.rice.edu/",
+          "desc": "Houston, TX",
+          "region": "US"
+        },
+        {
+          "name": "University of Notre Dame",
+          "en": "",
+          "url": "https://www.nd.edu/",
+          "desc": "Notre Dame, IN",
+          "region": "US"
+        },
+        {
+          "name": "Washington University in St. Louis",
+          "en": "",
+          "url": "https://washu.edu/",
+          "desc": "St. Louis, MO",
+          "region": "US"
+        },
+        {
+          "name": "Tufts University",
+          "en": "",
+          "url": "https://www.tufts.edu/",
+          "desc": "Medford, MA",
+          "region": "US"
+        },
+        {
+          "name": "University of Southern California",
+          "en": "",
+          "url": "https://www.usc.edu/",
+          "desc": "Los Angeles, CA",
+          "region": "US"
+        },
+        {
+          "name": "Wake Forest University",
+          "en": "",
+          "url": "https://www.wfu.edu/",
+          "desc": "Winston-Salem, NC",
+          "region": "US"
+        },
+        {
+          "name": "University of Rochester",
+          "en": "",
+          "url": "https://www.rochester.edu/",
+          "desc": "Rochester, NY",
+          "region": "US"
+        },
+        {
+          "name": "Case Western Reserve University",
+          "en": "",
+          "url": "https://case.edu/",
+          "desc": "Cleveland, OH",
+          "region": "US"
+        },
+        {
+          "name": "Boston University",
+          "en": "",
+          "url": "https://www.bu.edu/",
+          "desc": "Boston, MA",
+          "region": "US"
+        },
+        {
+          "name": "Boston College",
+          "en": "",
+          "url": "https://www.bc.edu/",
+          "desc": "Chestnut Hill, MA",
+          "region": "US"
+        },
+        {
+          "name": "Northeastern University",
+          "en": "",
+          "url": "https://www.northeastern.edu/",
+          "desc": "Boston, MA",
+          "region": "US"
+        },
+        {
+          "name": "Brandeis University",
+          "en": "",
+          "url": "https://www.brandeis.edu/",
+          "desc": "Waltham, MA",
+          "region": "US"
+        },
+        {
+          "name": "Lehigh University",
+          "en": "",
+          "url": "https://www.lehigh.edu/",
+          "desc": "Bethlehem, PA",
+          "region": "US"
+        },
+        {
+          "name": "Rensselaer Polytechnic Institute",
+          "en": "",
+          "url": "https://www.rpi.edu/",
+          "desc": "Troy, NY",
+          "region": "US"
+        },
+        {
+          "name": "UC Berkeley",
+          "en": "",
+          "url": "https://www.berkeley.edu/",
+          "desc": "Public flagship · Berkeley, CA",
+          "region": "US"
+        },
+        {
+          "name": "UCLA",
+          "en": "",
+          "url": "https://www.ucla.edu/",
+          "desc": "Public flagship · Los Angeles, CA",
+          "region": "US"
+        },
+        {
+          "name": "UC San Diego",
+          "en": "",
+          "url": "https://ucsd.edu/",
+          "desc": "La Jolla, CA",
+          "region": "US"
+        },
+        {
+          "name": "UC Santa Barbara",
+          "en": "",
+          "url": "https://www.ucsb.edu/",
+          "desc": "Santa Barbara, CA",
+          "region": "US"
+        },
+        {
+          "name": "UC Irvine",
+          "en": "",
+          "url": "https://www.uci.edu/",
+          "desc": "Irvine, CA",
+          "region": "US"
+        },
+        {
+          "name": "UC Davis",
+          "en": "",
+          "url": "https://www.ucdavis.edu/",
+          "desc": "Davis, CA",
+          "region": "US"
+        },
+        {
+          "name": "University of Washington",
+          "en": "",
+          "url": "https://www.washington.edu/",
+          "desc": "Seattle, WA",
+          "region": "US"
+        },
+        {
+          "name": "UIUC",
+          "en": "",
+          "url": "https://illinois.edu/",
+          "desc": "Champaign-Urbana, IL",
+          "region": "US"
+        },
+        {
+          "name": "University of Michigan",
+          "en": "",
+          "url": "https://umich.edu/",
+          "desc": "Ann Arbor, MI",
+          "region": "US"
+        },
+        {
+          "name": "University of Wisconsin-Madison",
+          "en": "",
+          "url": "https://www.wisc.edu/",
+          "desc": "Madison, WI",
+          "region": "US"
+        },
+        {
+          "name": "UT Austin",
+          "en": "",
+          "url": "https://www.utexas.edu/",
+          "desc": "Austin, TX",
+          "region": "US"
+        },
+        {
+          "name": "Georgia Tech",
+          "en": "",
+          "url": "https://www.gatech.edu/",
+          "desc": "Atlanta, GA",
+          "region": "US"
+        },
+        {
+          "name": "University of Virginia",
+          "en": "",
+          "url": "https://www.virginia.edu/",
+          "desc": "Charlottesville, VA",
+          "region": "US"
+        },
+        {
+          "name": "UNC Chapel Hill",
+          "en": "",
+          "url": "https://www.unc.edu/",
+          "desc": "Chapel Hill, NC",
+          "region": "US"
+        },
+        {
+          "name": "University of Florida",
+          "en": "",
+          "url": "https://www.ufl.edu/",
+          "desc": "Gainesville, FL",
+          "region": "US"
+        },
+        {
+          "name": "Ohio State University",
+          "en": "",
+          "url": "https://www.osu.edu/",
+          "desc": "Columbus, OH",
+          "region": "US"
+        },
+        {
+          "name": "Penn State",
+          "en": "",
+          "url": "https://www.psu.edu/",
+          "desc": "University Park, PA",
+          "region": "US"
+        },
+        {
+          "name": "Purdue University",
+          "en": "",
+          "url": "https://www.purdue.edu/",
+          "desc": "West Lafayette, IN",
+          "region": "US"
+        },
+        {
+          "name": "Texas A&M University",
+          "en": "",
+          "url": "https://www.tamu.edu/",
+          "desc": "College Station, TX",
+          "region": "US"
+        },
+        {
+          "name": "University of Maryland",
+          "en": "",
+          "url": "https://www.umd.edu/",
+          "desc": "College Park, MD",
+          "region": "US"
+        },
+        {
+          "name": "University of Minnesota",
+          "en": "",
+          "url": "https://twin-cities.umn.edu/",
+          "desc": "Minneapolis, MN",
+          "region": "US"
+        },
+        {
+          "name": "Indiana University Bloomington",
+          "en": "",
+          "url": "https://www.iu.edu/",
+          "desc": "Bloomington, IN",
+          "region": "US"
+        },
+        {
+          "name": "University of Georgia",
+          "en": "",
+          "url": "https://www.uga.edu/",
+          "desc": "Athens, GA",
+          "region": "US"
+        },
+        {
+          "name": "University of Colorado Boulder",
+          "en": "",
+          "url": "https://www.colorado.edu/",
+          "desc": "Boulder, CO",
+          "region": "US"
+        },
+        {
+          "name": "University of Arizona",
+          "en": "",
+          "url": "https://www.arizona.edu/",
+          "desc": "Tucson, AZ",
+          "region": "US"
+        },
+        {
+          "name": "University of Pittsburgh",
+          "en": "",
+          "url": "https://www.pitt.edu/",
+          "desc": "Pittsburgh, PA",
+          "region": "US"
+        },
+        {
+          "name": "Michigan State University",
+          "en": "",
+          "url": "https://msu.edu/",
+          "desc": "East Lansing, MI",
+          "region": "US"
+        },
+        {
+          "name": "UMass Amherst",
+          "en": "",
+          "url": "https://www.umass.edu/",
+          "desc": "Amherst, MA",
+          "region": "US"
+        },
+        {
+          "name": "Rutgers University",
+          "en": "",
+          "url": "https://www.rutgers.edu/",
+          "desc": "New Brunswick, NJ",
+          "region": "US"
+        },
+        {
+          "name": "Stony Brook University",
+          "en": "",
+          "url": "https://www.stonybrook.edu/",
+          "desc": "Stony Brook, NY",
+          "region": "US"
+        },
+        {
+          "name": "University of Connecticut",
+          "en": "",
+          "url": "https://uconn.edu/",
+          "desc": "Storrs, CT",
+          "region": "US"
+        },
+        {
+          "name": "University of Iowa",
+          "en": "",
+          "url": "https://uiowa.edu/",
+          "desc": "Iowa City, IA",
+          "region": "US"
+        },
+        {
+          "name": "University of Missouri",
+          "en": "",
+          "url": "https://missouri.edu/",
+          "desc": "Columbia, MO",
+          "region": "US"
+        },
+        {
+          "name": "NC State University",
+          "en": "",
+          "url": "https://www.ncsu.edu/",
+          "desc": "Raleigh, NC",
+          "region": "US"
+        },
+        {
+          "name": "Virginia Tech",
+          "en": "",
+          "url": "https://vt.edu/",
+          "desc": "Blacksburg, VA",
+          "region": "US"
+        },
+        {
+          "name": "Clemson University",
+          "en": "",
+          "url": "https://www.clemson.edu/",
+          "desc": "Clemson, SC",
+          "region": "US"
+        },
+        {
+          "name": "University of Miami",
+          "en": "",
+          "url": "https://www.miami.edu/",
+          "desc": "Coral Gables, FL",
+          "region": "US"
+        },
+        {
+          "name": "Florida State University",
+          "en": "",
+          "url": "https://www.fsu.edu/",
+          "desc": "Tallahassee, FL",
+          "region": "US"
+        },
+        {
+          "name": "Williams College",
+          "en": "",
+          "url": "https://www.williams.edu/",
+          "desc": "Liberal arts · Williamstown, MA",
+          "region": "US"
+        },
+        {
+          "name": "Amherst College",
+          "en": "",
+          "url": "https://www.amherst.edu/",
+          "desc": "Liberal arts · Amherst, MA",
+          "region": "US"
+        },
+        {
+          "name": "Swarthmore College",
+          "en": "",
+          "url": "https://www.swarthmore.edu/",
+          "desc": "Liberal arts · Swarthmore, PA",
+          "region": "US"
+        },
+        {
+          "name": "Pomona College",
+          "en": "",
+          "url": "https://www.pomona.edu/",
+          "desc": "Liberal arts · Claremont, CA",
+          "region": "US"
+        },
+        {
+          "name": "Bowdoin College",
+          "en": "",
+          "url": "https://www.bowdoin.edu/",
+          "desc": "Liberal arts · Brunswick, ME",
+          "region": "US"
+        },
+        {
+          "name": "Middlebury College",
+          "en": "",
+          "url": "https://www.middlebury.edu/",
+          "desc": "Liberal arts · Middlebury, VT",
+          "region": "US"
+        },
+        {
+          "name": "Wellesley College",
+          "en": "",
+          "url": "https://www.wellesley.edu/",
+          "desc": "Liberal arts · Wellesley, MA",
+          "region": "US"
+        },
+        {
+          "name": "Carleton College",
+          "en": "",
+          "url": "https://www.carleton.edu/",
+          "desc": "Liberal arts · Northfield, MN",
+          "region": "US"
+        },
+        {
+          "name": "Claremont McKenna College",
+          "en": "",
+          "url": "https://www.cmc.edu/",
+          "desc": "Liberal arts · Claremont, CA",
+          "region": "US"
+        },
+        {
+          "name": "Harvey Mudd College",
+          "en": "",
+          "url": "https://www.hmc.edu/",
+          "desc": "STEM liberal arts · Claremont, CA",
+          "region": "US"
+        },
+        {
+          "name": "Davidson College",
+          "en": "",
+          "url": "https://www.davidson.edu/",
+          "desc": "Liberal arts · Davidson, NC",
+          "region": "US"
+        },
+        {
+          "name": "Vassar College",
+          "en": "",
+          "url": "https://www.vassar.edu/",
+          "desc": "Liberal arts · Poughkeepsie, NY",
+          "region": "US"
+        },
+        {
+          "name": "Barnard College",
+          "en": "",
+          "url": "https://barnard.edu/",
+          "desc": "Liberal arts · New York, NY",
+          "region": "US"
+        },
+        {
+          "name": "Colby College",
+          "en": "",
+          "url": "https://www.colby.edu/",
+          "desc": "Liberal arts · Waterville, ME",
+          "region": "US"
+        },
+        {
+          "name": "Bates College",
+          "en": "",
+          "url": "https://www.bates.edu/",
+          "desc": "Liberal arts · Lewiston, ME",
+          "region": "US"
+        },
+        {
+          "name": "Haverford College",
+          "en": "",
+          "url": "https://www.haverford.edu/",
+          "desc": "Liberal arts · Haverford, PA",
+          "region": "US"
+        },
+        {
+          "name": "Grinnell College",
+          "en": "",
+          "url": "https://www.grinnell.edu/",
+          "desc": "Liberal arts · Grinnell, IA",
+          "region": "US"
+        },
+        {
+          "name": "Smith College",
+          "en": "",
+          "url": "https://www.smith.edu/",
+          "desc": "Liberal arts · Northampton, MA",
+          "region": "US"
+        },
+        {
+          "name": "Wesleyan University",
+          "en": "",
+          "url": "https://www.wesleyan.edu/",
+          "desc": "Liberal arts · Middletown, CT",
+          "region": "US"
+        },
+        {
+          "name": "Colgate University",
+          "en": "",
+          "url": "https://www.colgate.edu/",
+          "desc": "Liberal arts · Hamilton, NY",
+          "region": "US"
+        },
+        {
+          "name": "Oberlin College",
+          "en": "",
+          "url": "https://www.oberlin.edu/",
+          "desc": "Liberal arts · Oberlin, OH",
+          "region": "US"
+        },
+        {
+          "name": "Reed College",
+          "en": "",
+          "url": "https://www.reed.edu/",
+          "desc": "Liberal arts · Portland, OR",
+          "region": "US"
+        },
+        {
+          "name": "Bryn Mawr College",
+          "en": "",
+          "url": "https://www.brynmawr.edu/",
+          "desc": "Liberal arts · Bryn Mawr, PA",
+          "region": "US"
+        },
+        {
+          "name": "Mount Holyoke College",
+          "en": "",
+          "url": "https://www.mtholyoke.edu/",
+          "desc": "Liberal arts · South Hadley, MA",
+          "region": "US"
+        },
+        {
+          "name": "Kenyon College",
+          "en": "",
+          "url": "https://www.kenyon.edu/",
+          "desc": "Liberal arts · Gambier, OH",
+          "region": "US"
+        },
+        {
+          "name": "Washington and Lee University",
+          "en": "",
+          "url": "https://www.wlu.edu/",
+          "desc": "Liberal arts · Lexington, VA",
+          "region": "US"
+        },
+        {
+          "name": "United States Military Academy (West Point)",
+          "en": "",
+          "url": "https://www.westpoint.edu/",
+          "desc": "Service academy · West Point, NY",
+          "region": "US"
+        },
+        {
+          "name": "United States Naval Academy",
+          "en": "",
+          "url": "https://www.usna.edu/",
+          "desc": "Service academy · Annapolis, MD",
+          "region": "US"
+        },
+        {
+          "name": "United States Air Force Academy",
+          "en": "",
+          "url": "https://www.usafa.edu/",
+          "desc": "Service academy · Colorado Springs, CO",
+          "region": "US"
+        },
+        {
+          "name": "北京大学",
+          "en": "Peking University",
+          "url": "https://www.pku.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "清华大学",
+          "en": "Tsinghua University",
+          "url": "https://www.tsinghua.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中国人民大学",
+          "en": "Renmin University of China",
+          "url": "https://www.ruc.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京航空航天大学",
+          "en": "Beihang University",
+          "url": "https://www.buaa.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京理工大学",
+          "en": "Beijing Institute of Technology",
+          "url": "https://www.bit.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中国农业大学",
+          "en": "China Agricultural University",
+          "url": "https://www.cau.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京师范大学",
+          "en": "Beijing Normal University",
+          "url": "https://www.bnu.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中央民族大学",
+          "en": "Minzu University of China",
+          "url": "https://www.muc.edu.cn/",
+          "desc": "985 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "南开大学",
+          "en": "Nankai University",
+          "url": "https://www.nankai.edu.cn/",
+          "desc": "985 · 双一流 · Tianjin",
+          "region": "CN"
+        },
+        {
+          "name": "天津大学",
+          "en": "Tianjin University",
+          "url": "https://www.tju.edu.cn/",
+          "desc": "985 · 双一流 · Tianjin",
+          "region": "CN"
+        },
+        {
+          "name": "大连理工大学",
+          "en": "Dalian University of Technology",
+          "url": "https://www.dlut.edu.cn/",
+          "desc": "985 · 双一流 · Dalian",
+          "region": "CN"
+        },
+        {
+          "name": "东北大学",
+          "en": "Northeastern University",
+          "url": "https://www.neu.edu.cn/",
+          "desc": "985 · 双一流 · Shenyang",
+          "region": "CN"
+        },
+        {
+          "name": "吉林大学",
+          "en": "Jilin University",
+          "url": "https://www.jlu.edu.cn/",
+          "desc": "985 · 双一流 · Changchun",
+          "region": "CN"
+        },
+        {
+          "name": "哈尔滨工业大学",
+          "en": "Harbin Institute of Technology",
+          "url": "https://www.hit.edu.cn/",
+          "desc": "985 · 双一流 · Harbin",
+          "region": "CN"
+        },
+        {
+          "name": "复旦大学",
+          "en": "Fudan University",
+          "url": "https://www.fudan.edu.cn/",
+          "desc": "985 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "同济大学",
+          "en": "Tongji University",
+          "url": "https://www.tongji.edu.cn/",
+          "desc": "985 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "上海交通大学",
+          "en": "Shanghai Jiao Tong University",
+          "url": "https://www.sjtu.edu.cn/",
+          "desc": "985 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "华东师范大学",
+          "en": "East China Normal University",
+          "url": "https://www.ecnu.edu.cn/",
+          "desc": "985 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "南京大学",
+          "en": "Nanjing University",
+          "url": "https://www.nju.edu.cn/",
+          "desc": "985 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "东南大学",
+          "en": "Southeast University",
+          "url": "https://www.seu.edu.cn/",
+          "desc": "985 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "浙江大学",
+          "en": "Zhejiang University",
+          "url": "https://www.zju.edu.cn/",
+          "desc": "985 · 双一流 · Hangzhou",
+          "region": "CN"
+        },
+        {
+          "name": "中国科学技术大学",
+          "en": "University of Science and Technology of China",
+          "url": "https://www.ustc.edu.cn/",
+          "desc": "985 · 双一流 · Hefei",
+          "region": "CN"
+        },
+        {
+          "name": "厦门大学",
+          "en": "Xiamen University",
+          "url": "https://www.xmu.edu.cn/",
+          "desc": "985 · 双一流 · Xiamen",
+          "region": "CN"
+        },
+        {
+          "name": "山东大学",
+          "en": "Shandong University",
+          "url": "https://www.sdu.edu.cn/",
+          "desc": "985 · 双一流 · Jinan",
+          "region": "CN"
+        },
+        {
+          "name": "中国海洋大学",
+          "en": "Ocean University of China",
+          "url": "https://www.ouc.edu.cn/",
+          "desc": "985 · 双一流 · Qingdao",
+          "region": "CN"
+        },
+        {
+          "name": "武汉大学",
+          "en": "Wuhan University",
+          "url": "https://www.whu.edu.cn/",
+          "desc": "985 · 双一流 · Wuhan",
+          "region": "CN"
+        },
+        {
+          "name": "华中科技大学",
+          "en": "Huazhong University of Science and Technology",
+          "url": "https://www.hust.edu.cn/",
+          "desc": "985 · 双一流 · Wuhan",
+          "region": "CN"
+        },
+        {
+          "name": "湖南大学",
+          "en": "Hunan University",
+          "url": "https://www.hnu.edu.cn/",
+          "desc": "985 · 双一流 · Changsha",
+          "region": "CN"
+        },
+        {
+          "name": "中南大学",
+          "en": "Central South University",
+          "url": "https://www.csu.edu.cn/",
+          "desc": "985 · 双一流 · Changsha",
+          "region": "CN"
+        },
+        {
+          "name": "中山大学",
+          "en": "Sun Yat-sen University",
+          "url": "https://www.sysu.edu.cn/",
+          "desc": "985 · 双一流 · Guangzhou",
+          "region": "CN"
+        },
+        {
+          "name": "华南理工大学",
+          "en": "South China University of Technology",
+          "url": "https://www.scut.edu.cn/",
+          "desc": "985 · 双一流 · Guangzhou",
+          "region": "CN"
+        },
+        {
+          "name": "四川大学",
+          "en": "Sichuan University",
+          "url": "https://www.scu.edu.cn/",
+          "desc": "985 · 双一流 · Chengdu",
+          "region": "CN"
+        },
+        {
+          "name": "电子科技大学",
+          "en": "University of Electronic Science and Technology of China",
+          "url": "https://www.uestc.edu.cn/",
+          "desc": "985 · 双一流 · Chengdu",
+          "region": "CN"
+        },
+        {
+          "name": "重庆大学",
+          "en": "Chongqing University",
+          "url": "https://www.cqu.edu.cn/",
+          "desc": "985 · 双一流 · Chongqing",
+          "region": "CN"
+        },
+        {
+          "name": "西安交通大学",
+          "en": "Xi'an Jiaotong University",
+          "url": "https://www.xjtu.edu.cn/",
+          "desc": "985 · 双一流 · Xi'an",
+          "region": "CN"
+        },
+        {
+          "name": "西北工业大学",
+          "en": "Northwestern Polytechnical University",
+          "url": "https://www.nwpu.edu.cn/",
+          "desc": "985 · 双一流 · Xi'an",
+          "region": "CN"
+        },
+        {
+          "name": "西北农林科技大学",
+          "en": "Northwest A&F University",
+          "url": "https://www.nwafu.edu.cn/",
+          "desc": "985 · 双一流 · Yangling",
+          "region": "CN"
+        },
+        {
+          "name": "兰州大学",
+          "en": "Lanzhou University",
+          "url": "https://www.lzu.edu.cn/",
+          "desc": "985 · 双一流 · Lanzhou",
+          "region": "CN"
+        },
+        {
+          "name": "国防科技大学",
+          "en": "National University of Defense Technology",
+          "url": "https://www.nudt.edu.cn/",
+          "desc": "985 · 双一流 · Changsha",
+          "region": "CN"
+        },
+        {
+          "name": "北京邮电大学",
+          "en": "Beijing University of Posts and Telecommunications",
+          "url": "https://www.bupt.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京交通大学",
+          "en": "Beijing Jiaotong University",
+          "url": "https://www.bjtu.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京科技大学",
+          "en": "University of Science and Technology Beijing",
+          "url": "https://www.ustb.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京化工大学",
+          "en": "Beijing University of Chemical Technology",
+          "url": "https://www.buct.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京工业大学",
+          "en": "Beijing University of Technology",
+          "url": "https://www.bjut.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京林业大学",
+          "en": "Beijing Forestry University",
+          "url": "https://www.bjfu.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京中医药大学",
+          "en": "Beijing University of Chinese Medicine",
+          "url": "https://www.bucm.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "首都医科大学",
+          "en": "Capital Medical University",
+          "url": "https://www.ccmu.edu.cn/",
+          "desc": "Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京协和医学院",
+          "en": "Peking Union Medical College",
+          "url": "https://www.pumc.edu.cn/",
+          "desc": "Top medical school · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中国政法大学",
+          "en": "China University of Political Science and Law",
+          "url": "https://www.cupl.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中央财经大学",
+          "en": "Central University of Finance and Economics",
+          "url": "https://www.cufe.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "对外经济贸易大学",
+          "en": "University of International Business and Economics",
+          "url": "https://www.uibe.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "北京外国语大学",
+          "en": "Beijing Foreign Studies University",
+          "url": "https://www.bfsu.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中国传媒大学",
+          "en": "Communication University of China",
+          "url": "https://www.cuc.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "华北电力大学",
+          "en": "North China Electric Power University",
+          "url": "https://www.ncepu.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中国石油大学(北京)",
+          "en": "China University of Petroleum, Beijing",
+          "url": "https://www.cup.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中国地质大学(北京)",
+          "en": "China University of Geosciences, Beijing",
+          "url": "https://www.cugb.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "中国矿业大学(北京)",
+          "en": "China University of Mining and Technology, Beijing",
+          "url": "https://www.cumtb.edu.cn/",
+          "desc": "211 · 双一流 · Beijing",
+          "region": "CN"
+        },
+        {
+          "name": "上海财经大学",
+          "en": "Shanghai University of Finance and Economics",
+          "url": "https://www.sufe.edu.cn/",
+          "desc": "211 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "上海外国语大学",
+          "en": "Shanghai International Studies University",
+          "url": "https://www.shisu.edu.cn/",
+          "desc": "211 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "东华大学",
+          "en": "Donghua University",
+          "url": "https://www.dhu.edu.cn/",
+          "desc": "211 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "华东理工大学",
+          "en": "East China University of Science and Technology",
+          "url": "https://www.ecust.edu.cn/",
+          "desc": "211 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "上海大学",
+          "en": "Shanghai University",
+          "url": "https://www.shu.edu.cn/",
+          "desc": "211 · 双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "上海师范大学",
+          "en": "Shanghai Normal University",
+          "url": "https://www.shnu.edu.cn/",
+          "desc": "Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "上海科技大学",
+          "en": "ShanghaiTech University",
+          "url": "https://www.shanghaitech.edu.cn/",
+          "desc": "Research university · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "上海中医药大学",
+          "en": "Shanghai University of Traditional Chinese Medicine",
+          "url": "https://www.shutcm.edu.cn/",
+          "desc": "双一流 · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "华东政法大学",
+          "en": "East China University of Political Science and Law",
+          "url": "https://www.ecupl.edu.cn/",
+          "desc": "Law · Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "上海理工大学",
+          "en": "University of Shanghai for Science and Technology",
+          "url": "https://www.usst.edu.cn/",
+          "desc": "Shanghai",
+          "region": "CN"
+        },
+        {
+          "name": "南京航空航天大学",
+          "en": "Nanjing University of Aeronautics and Astronautics",
+          "url": "https://www.nuaa.edu.cn/",
+          "desc": "211 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "南京理工大学",
+          "en": "Nanjing University of Science and Technology",
+          "url": "https://www.njust.edu.cn/",
+          "desc": "211 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "河海大学",
+          "en": "Hohai University",
+          "url": "https://www.hhu.edu.cn/",
+          "desc": "211 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "南京农业大学",
+          "en": "Nanjing Agricultural University",
+          "url": "https://www.njau.edu.cn/",
+          "desc": "211 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "中国药科大学",
+          "en": "China Pharmaceutical University",
+          "url": "https://www.cpu.edu.cn/",
+          "desc": "211 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "南京师范大学",
+          "en": "Nanjing Normal University",
+          "url": "https://www.njnu.edu.cn/",
+          "desc": "211 · 双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "苏州大学",
+          "en": "Soochow University",
+          "url": "https://www.suda.edu.cn/",
+          "desc": "211 · 双一流 · Suzhou",
+          "region": "CN"
+        },
+        {
+          "name": "江南大学",
+          "en": "Jiangnan University",
+          "url": "https://www.jiangnan.edu.cn/",
+          "desc": "211 · 双一流 · Wuxi",
+          "region": "CN"
+        },
+        {
+          "name": "中国矿业大学",
+          "en": "China University of Mining and Technology",
+          "url": "https://www.cumt.edu.cn/",
+          "desc": "211 · 双一流 · Xuzhou",
+          "region": "CN"
+        },
+        {
+          "name": "南京邮电大学",
+          "en": "Nanjing University of Posts and Telecommunications",
+          "url": "https://www.njupt.edu.cn/",
+          "desc": "双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "南京信息工程大学",
+          "en": "Nanjing University of Information Science and Technology",
+          "url": "https://www.nuist.edu.cn/",
+          "desc": "双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "南京医科大学",
+          "en": "Nanjing Medical University",
+          "url": "https://www.njmu.edu.cn/",
+          "desc": "双一流 · Nanjing",
+          "region": "CN"
+        },
+        {
+          "name": "浙江工业大学",
+          "en": "Zhejiang University of Technology",
+          "url": "https://www.zjut.edu.cn/",
+          "desc": "Zhejiang",
+          "region": "CN"
+        },
+        {
+          "name": "宁波大学",
+          "en": "Ningbo University",
+          "url": "https://www.nbu.edu.cn/",
+          "desc": "双一流 · Ningbo",
+          "region": "CN"
+        },
+        {
+          "name": "杭州电子科技大学",
+          "en": "Hangzhou Dianzi University",
+          "url": "https://www.hdu.edu.cn/",
+          "desc": "Zhejiang",
+          "region": "CN"
+        },
+        {
+          "name": "浙江师范大学",
+          "en": "Zhejiang Normal University",
+          "url": "https://www.zjnu.edu.cn/",
+          "desc": "Zhejiang",
+          "region": "CN"
+        },
+        {
+          "name": "安徽大学",
+          "en": "Anhui University",
+          "url": "https://www.ahu.edu.cn/",
+          "desc": "211 · 双一流 · Hefei",
+          "region": "CN"
+        },
+        {
+          "name": "合肥工业大学",
+          "en": "Hefei University of Technology",
+          "url": "https://www.hfut.edu.cn/",
+          "desc": "211 · 双一流 · Hefei",
+          "region": "CN"
+        },
+        {
+          "name": "福州大学",
+          "en": "Fuzhou University",
+          "url": "https://www.fzu.edu.cn/",
+          "desc": "211 · 双一流 · Fuzhou",
+          "region": "CN"
+        },
+        {
+          "name": "福建师范大学",
+          "en": "Fujian Normal University",
+          "url": "https://www.fjnu.edu.cn/",
+          "desc": "Fujian",
+          "region": "CN"
+        },
+        {
+          "name": "华侨大学",
+          "en": "Huaqiao University",
+          "url": "https://www.hqu.edu.cn/",
+          "desc": "Fujian",
+          "region": "CN"
+        },
+        {
+          "name": "南昌大学",
+          "en": "Nanchang University",
+          "url": "https://www.ncu.edu.cn/",
+          "desc": "211 · 双一流 · Nanchang",
+          "region": "CN"
+        },
+        {
+          "name": "江西财经大学",
+          "en": "Jiangxi University of Finance and Economics",
+          "url": "https://www.jxufe.edu.cn/",
+          "desc": "Jiangxi",
+          "region": "CN"
+        },
+        {
+          "name": "中国石油大学(华东)",
+          "en": "China University of Petroleum, East China",
+          "url": "https://www.upc.edu.cn/",
+          "desc": "211 · 双一流 · Qingdao",
+          "region": "CN"
+        },
+        {
+          "name": "青岛大学",
+          "en": "Qingdao University",
+          "url": "https://www.qdu.edu.cn/",
+          "desc": "Shandong",
+          "region": "CN"
+        },
+        {
+          "name": "郑州大学",
+          "en": "Zhengzhou University",
+          "url": "https://www.zzu.edu.cn/",
+          "desc": "211 · 双一流 · Zhengzhou",
+          "region": "CN"
+        },
+        {
+          "name": "河南大学",
+          "en": "Henan University",
+          "url": "https://www.henu.edu.cn/",
+          "desc": "双一流 · Kaifeng",
+          "region": "CN"
+        },
+        {
+          "name": "华中师范大学",
+          "en": "Central China Normal University",
+          "url": "https://www.ccnu.edu.cn/",
+          "desc": "211 · 双一流 · Wuhan",
+          "region": "CN"
+        },
+        {
+          "name": "武汉理工大学",
+          "en": "Wuhan University of Technology",
+          "url": "https://www.whut.edu.cn/",
+          "desc": "211 · 双一流 · Wuhan",
+          "region": "CN"
+        },
+        {
+          "name": "华中农业大学",
+          "en": "Huazhong Agricultural University",
+          "url": "https://www.hzau.edu.cn/",
+          "desc": "211 · 双一流 · Wuhan",
+          "region": "CN"
+        },
+        {
+          "name": "中南财经政法大学",
+          "en": "Zhongnan University of Economics and Law",
+          "url": "https://www.zuel.edu.cn/",
+          "desc": "211 · 双一流 · Wuhan",
+          "region": "CN"
+        },
+        {
+          "name": "中国地质大学(武汉)",
+          "en": "China University of Geosciences, Wuhan",
+          "url": "https://www.cug.edu.cn/",
+          "desc": "211 · 双一流 · Wuhan",
+          "region": "CN"
+        },
+        {
+          "name": "湖北大学",
+          "en": "Hubei University",
+          "url": "https://www.hubu.edu.cn/",
+          "desc": "Hubei",
+          "region": "CN"
+        },
+        {
+          "name": "湖南师范大学",
+          "en": "Hunan Normal University",
+          "url": "https://www.hunnu.edu.cn/",
+          "desc": "211 · 双一流 · Changsha",
+          "region": "CN"
+        },
+        {
+          "name": "湘潭大学",
+          "en": "Xiangtan University",
+          "url": "https://www.xtu.edu.cn/",
+          "desc": "双一流 · Xiangtan",
+          "region": "CN"
+        },
+        {
+          "name": "暨南大学",
+          "en": "Jinan University",
+          "url": "https://www.jnu.edu.cn/",
+          "desc": "211 · 双一流 · Guangzhou",
+          "region": "CN"
+        },
+        {
+          "name": "华南师范大学",
+          "en": "South China Normal University",
+          "url": "https://www.scnu.edu.cn/",
+          "desc": "211 · 双一流 · Guangzhou",
+          "region": "CN"
+        },
+        {
+          "name": "华南农业大学",
+          "en": "South China Agricultural University",
+          "url": "https://www.scau.edu.cn/",
+          "desc": "双一流 · Guangzhou",
+          "region": "CN"
+        },
+        {
+          "name": "南方医科大学",
+          "en": "Southern Medical University",
+          "url": "https://www.smu.edu.cn/",
+          "desc": "Guangdong",
+          "region": "CN"
+        },
+        {
+          "name": "深圳大学",
+          "en": "Shenzhen University",
+          "url": "https://www.szu.edu.cn/",
+          "desc": "Shenzhen",
+          "region": "CN"
+        },
+        {
+          "name": "南方科技大学",
+          "en": "Southern University of Science and Technology",
+          "url": "https://www.sustech.edu.cn/",
+          "desc": "Research university · Shenzhen",
+          "region": "CN"
+        },
+        {
+          "name": "广东工业大学",
+          "en": "Guangdong University of Technology",
+          "url": "https://www.gdut.edu.cn/",
+          "desc": "Guangdong",
+          "region": "CN"
+        },
+        {
+          "name": "广州中医药大学",
+          "en": "Guangzhou University of Chinese Medicine",
+          "url": "https://www.gzucm.edu.cn/",
+          "desc": "双一流 · Guangzhou",
+          "region": "CN"
+        },
+        {
+          "name": "香港中文大学(深圳)",
+          "en": "The Chinese University of Hong Kong, Shenzhen",
+          "url": "https://www.cuhk.edu.cn/",
+          "desc": "Shenzhen",
+          "region": "CN"
+        },
+        {
+          "name": "西南交通大学",
+          "en": "Southwest Jiaotong University",
+          "url": "https://www.swjtu.edu.cn/",
+          "desc": "211 · 双一流 · Chengdu",
+          "region": "CN"
+        },
+        {
+          "name": "西南财经大学",
+          "en": "Southwestern University of Finance and Economics",
+          "url": "https://www.swufe.edu.cn/",
+          "desc": "211 · 双一流 · Chengdu",
+          "region": "CN"
+        },
+        {
+          "name": "四川农业大学",
+          "en": "Sichuan Agricultural University",
+          "url": "https://www.sicau.edu.cn/",
+          "desc": "211 · 双一流 · Chengdu",
+          "region": "CN"
+        },
+        {
+          "name": "成都理工大学",
+          "en": "Chengdu University of Technology",
+          "url": "https://www.cdut.edu.cn/",
+          "desc": "双一流 · Chengdu",
+          "region": "CN"
+        },
+        {
+          "name": "西南石油大学",
+          "en": "Southwest Petroleum University",
+          "url": "https://www.swpu.edu.cn/",
+          "desc": "双一流 · Chengdu",
+          "region": "CN"
+        },
+        {
+          "name": "西南大学",
+          "en": "Southwest University",
+          "url": "https://www.swu.edu.cn/",
+          "desc": "211 · 双一流 · Chongqing",
+          "region": "CN"
+        },
+        {
+          "name": "西南政法大学",
+          "en": "Southwest University of Political Science and Law",
+          "url": "https://www.swupl.edu.cn/",
+          "desc": "Law · Chongqing",
+          "region": "CN"
+        },
+        {
+          "name": "重庆医科大学",
+          "en": "Chongqing Medical University",
+          "url": "https://www.cqmu.edu.cn/",
+          "desc": "Chongqing",
+          "region": "CN"
+        },
+        {
+          "name": "西安电子科技大学",
+          "en": "Xidian University",
+          "url": "https://www.xidian.edu.cn/",
+          "desc": "211 · 双一流 · Xi'an",
+          "region": "CN"
+        },
+        {
+          "name": "陕西师范大学",
+          "en": "Shaanxi Normal University",
+          "url": "https://www.snnu.edu.cn/",
+          "desc": "211 · 双一流 · Xi'an",
+          "region": "CN"
+        },
+        {
+          "name": "长安大学",
+          "en": "Chang'an University",
+          "url": "https://www.chd.edu.cn/",
+          "desc": "211 · 双一流 · Xi'an",
+          "region": "CN"
+        },
+        {
+          "name": "西北大学",
+          "en": "Northwest University",
+          "url": "https://www.nwu.edu.cn/",
+          "desc": "211 · 双一流 · Xi'an",
+          "region": "CN"
+        },
+        {
+          "name": "西北师范大学",
+          "en": "Northwest Normal University",
+          "url": "https://www.nwnu.edu.cn/",
+          "desc": "Gansu",
+          "region": "CN"
+        },
+        {
+          "name": "大连海事大学",
+          "en": "Dalian Maritime University",
+          "url": "https://www.dlmu.edu.cn/",
+          "desc": "211 · 双一流 · Dalian",
+          "region": "CN"
+        },
+        {
+          "name": "辽宁大学",
+          "en": "Liaoning University",
+          "url": "https://www.lnu.edu.cn/",
+          "desc": "211 · 双一流 · Shenyang",
+          "region": "CN"
+        },
+        {
+          "name": "中国医科大学",
+          "en": "China Medical University",
+          "url": "https://www.cmu.edu.cn/",
+          "desc": "Liaoning",
+          "region": "CN"
+        },
+        {
+          "name": "东北财经大学",
+          "en": "Dongbei University of Finance and Economics",
+          "url": "https://www.dufe.edu.cn/",
+          "desc": "Liaoning",
+          "region": "CN"
+        },
+        {
+          "name": "延边大学",
+          "en": "Yanbian University",
+          "url": "https://www.ybu.edu.cn/",
+          "desc": "211 · 双一流 · Yanji",
+          "region": "CN"
+        },
+        {
+          "name": "东北师范大学",
+          "en": "Northeast Normal University",
+          "url": "https://www.nenu.edu.cn/",
+          "desc": "211 · 双一流 · Changchun",
+          "region": "CN"
+        },
+        {
+          "name": "哈尔滨工程大学",
+          "en": "Harbin Engineering University",
+          "url": "https://www.hrbeu.edu.cn/",
+          "desc": "211 · 双一流 · Harbin",
+          "region": "CN"
+        },
+        {
+          "name": "东北农业大学",
+          "en": "Northeast Agricultural University",
+          "url": "https://www.neau.edu.cn/",
+          "desc": "211 · 双一流 · Harbin",
+          "region": "CN"
+        },
+        {
+          "name": "东北林业大学",
+          "en": "Northeast Forestry University",
+          "url": "https://www.nefu.edu.cn/",
+          "desc": "211 · 双一流 · Harbin",
+          "region": "CN"
+        },
+        {
+          "name": "黑龙江大学",
+          "en": "Heilongjiang University",
+          "url": "https://www.hlju.edu.cn/",
+          "desc": "Heilongjiang",
+          "region": "CN"
+        },
+        {
+          "name": "哈尔滨医科大学",
+          "en": "Harbin Medical University",
+          "url": "https://www.hrbmu.edu.cn/",
+          "desc": "Heilongjiang",
+          "region": "CN"
+        },
+        {
+          "name": "内蒙古大学",
+          "en": "Inner Mongolia University",
+          "url": "https://www.imu.edu.cn/",
+          "desc": "211 · 双一流 · Hohhot",
+          "region": "CN"
+        },
+        {
+          "name": "太原理工大学",
+          "en": "Taiyuan University of Technology",
+          "url": "https://www.tyut.edu.cn/",
+          "desc": "211 · 双一流 · Taiyuan",
+          "region": "CN"
+        },
+        {
+          "name": "山西大学",
+          "en": "Shanxi University",
+          "url": "https://www.sxu.edu.cn/",
+          "desc": "双一流 · Taiyuan",
+          "region": "CN"
+        },
+        {
+          "name": "河北工业大学",
+          "en": "Hebei University of Technology",
+          "url": "https://www.hebut.edu.cn/",
+          "desc": "211 · 双一流 · Tianjin",
+          "region": "CN"
+        },
+        {
+          "name": "燕山大学",
+          "en": "Yanshan University",
+          "url": "https://www.ysu.edu.cn/",
+          "desc": "Hebei",
+          "region": "CN"
+        },
+        {
+          "name": "河北大学",
+          "en": "Hebei University",
+          "url": "https://www.hbu.edu.cn/",
+          "desc": "Hebei",
+          "region": "CN"
+        },
+        {
+          "name": "河北医科大学",
+          "en": "Hebei Medical University",
+          "url": "https://www.hebmu.edu.cn/",
+          "desc": "Hebei",
+          "region": "CN"
+        },
+        {
+          "name": "天津医科大学",
+          "en": "Tianjin Medical University",
+          "url": "https://www.tmu.edu.cn/",
+          "desc": "211 · 双一流 · Tianjin",
+          "region": "CN"
+        },
+        {
+          "name": "天津工业大学",
+          "en": "Tiangong University",
+          "url": "https://www.tiangong.edu.cn/",
+          "desc": "双一流 · Tianjin",
+          "region": "CN"
+        },
+        {
+          "name": "天津师范大学",
+          "en": "Tianjin Normal University",
+          "url": "https://www.tjnu.edu.cn/",
+          "desc": "Tianjin",
+          "region": "CN"
+        },
+        {
+          "name": "云南大学",
+          "en": "Yunnan University",
+          "url": "https://www.ynu.edu.cn/",
+          "desc": "211 · 双一流 · Kunming",
+          "region": "CN"
+        },
+        {
+          "name": "昆明理工大学",
+          "en": "Kunming University of Science and Technology",
+          "url": "https://www.kust.edu.cn/",
+          "desc": "Yunnan",
+          "region": "CN"
+        },
+        {
+          "name": "贵州大学",
+          "en": "Guizhou University",
+          "url": "https://www.gzu.edu.cn/",
+          "desc": "211 · 双一流 · Guiyang",
+          "region": "CN"
+        },
+        {
+          "name": "广西大学",
+          "en": "Guangxi University",
+          "url": "https://www.gxu.edu.cn/",
+          "desc": "211 · 双一流 · Nanning",
+          "region": "CN"
+        },
+        {
+          "name": "广西师范大学",
+          "en": "Guangxi Normal University",
+          "url": "https://www.gxnu.edu.cn/",
+          "desc": "Guangxi",
+          "region": "CN"
+        },
+        {
+          "name": "海南大学",
+          "en": "Hainan University",
+          "url": "https://www.hainanu.edu.cn/",
+          "desc": "211 · 双一流 · Haikou",
+          "region": "CN"
+        },
+        {
+          "name": "新疆大学",
+          "en": "Xinjiang University",
+          "url": "https://www.xju.edu.cn/",
+          "desc": "211 · 双一流 · Urumqi",
+          "region": "CN"
+        },
+        {
+          "name": "石河子大学",
+          "en": "Shihezi University",
+          "url": "https://www.shzu.edu.cn/",
+          "desc": "211 · 双一流 · Shihezi",
+          "region": "CN"
+        },
+        {
+          "name": "宁夏大学",
+          "en": "Ningxia University",
+          "url": "https://www.nxu.edu.cn/",
+          "desc": "211 · 双一流 · Yinchuan",
+          "region": "CN"
+        },
+        {
+          "name": "青海大学",
+          "en": "Qinghai University",
+          "url": "https://www.qhu.edu.cn/",
+          "desc": "211 · 双一流 · Xining",
+          "region": "CN"
+        },
+        {
+          "name": "西藏大学",
+          "en": "Tibet University",
+          "url": "https://www.utibet.edu.cn/",
+          "desc": "211 · 双一流 · Lhasa",
+          "region": "CN"
+        },
+        {
+          "name": "香港大学",
+          "en": "The University of Hong Kong",
+          "url": "https://www.hku.hk/",
+          "desc": "Hong Kong",
+          "region": "CN"
+        },
+        {
+          "name": "香港中文大学",
+          "en": "The Chinese University of Hong Kong",
+          "url": "https://www.cuhk.edu.hk/",
+          "desc": "Hong Kong",
+          "region": "CN"
+        },
+        {
+          "name": "香港科技大学",
+          "en": "The Hong Kong University of Science and Technology",
+          "url": "https://www.hkust.edu.hk/",
+          "desc": "Hong Kong",
+          "region": "CN"
+        },
+        {
+          "name": "香港城市大学",
+          "en": "City University of Hong Kong",
+          "url": "https://www.cityu.edu.hk/",
+          "desc": "Hong Kong",
+          "region": "CN"
+        },
+        {
+          "name": "香港理工大学",
+          "en": "The Hong Kong Polytechnic University",
+          "url": "https://www.polyu.edu.hk/",
+          "desc": "Hong Kong",
+          "region": "CN"
+        },
+        {
+          "name": "香港浸会大学",
+          "en": "Hong Kong Baptist University",
+          "url": "https://www.hkbu.edu.hk/",
+          "desc": "Hong Kong",
+          "region": "CN"
+        },
+        {
+          "name": "澳门大学",
+          "en": "University of Macau",
+          "url": "https://www.um.edu.mo/",
+          "desc": "Macau",
+          "region": "CN"
+        },
+        {
+          "name": "澳门科技大学",
+          "en": "Macau University of Science and Technology",
+          "url": "https://www.must.edu.mo/",
+          "desc": "Macau",
+          "region": "CN"
+        }
       ]
     },
     {
@@ -61,29 +1869,144 @@
       "cn": "重要期刊",
       "note": "Flagship international and Chinese journals across science, medicine and technology.",
       "items": [
-        {"name": "Nature", "en": "", "url": "https://www.nature.com/", "desc": "Weekly multidisciplinary science journal."},
-        {"name": "Science", "en": "", "url": "https://www.science.org/", "desc": "AAAS flagship science journal."},
-        {"name": "Cell", "en": "", "url": "https://www.cell.com/", "desc": "Cell Press flagship life-science journal."},
-        {"name": "The Lancet", "en": "", "url": "https://www.thelancet.com/", "desc": "Clinical medicine and global health."},
-        {"name": "NEJM", "en": "New England Journal of Medicine", "url": "https://www.nejm.org/", "desc": "General medicine."},
-        {"name": "JAMA", "en": "JAMA Network", "url": "https://jamanetwork.com/", "desc": "General medicine and clinical research."},
-        {"name": "BMJ", "en": "", "url": "https://www.bmj.com/", "desc": "General medical journal."},
-        {"name": "PNAS", "en": "Proceedings of the National Academy of Sciences", "url": "https://www.pnas.org/", "desc": "Multidisciplinary science."},
-        {"name": "Nature Medicine", "en": "", "url": "https://www.nature.com/nm/", "desc": "Biomedical research and clinical translation."},
-        {"name": "Nature Biotechnology", "en": "", "url": "https://www.nature.com/nbt/", "desc": "Biotech applications."},
-        {"name": "Science Translational Medicine", "en": "", "url": "https://www.science.org/journal/stm", "desc": "Translational biomedical research."},
-        {"name": "Cell Metabolism", "en": "", "url": "https://www.cell.com/cell-metabolism/home", "desc": "Metabolism and energy research."},
-        {"name": "Cell Stem Cell", "en": "", "url": "https://www.cell.com/cell-stem-cell/home", "desc": "Stem cell biology."},
-        {"name": "Neuron", "en": "", "url": "https://www.cell.com/neuron/home", "desc": "Neuroscience."},
-        {"name": "Immunity", "en": "", "url": "https://www.cell.com/immunity/home", "desc": "Immunology."},
-        {"name": "eLife", "en": "", "url": "https://elifesciences.org/", "desc": "Open-access life sciences."},
-        {"name": "PLOS Biology", "en": "", "url": "https://journals.plos.org/plosbiology/", "desc": "Open-access biology."},
-        {"name": "PLOS ONE", "en": "", "url": "https://journals.plos.org/plosone/", "desc": "Multidisciplinary open access."},
-        {"name": "Nature Communications", "en": "", "url": "https://www.nature.com/ncomms/", "desc": "Open-access multidisciplinary journal."},
-        {"name": "Science Advances", "en": "", "url": "https://www.science.org/journal/sciadv", "desc": "AAAS open-access multidisciplinary journal."},
-        {"name": "National Science Review", "en": "", "url": "https://academic.oup.com/nsr", "desc": "Chinese flagship multidisciplinary journal."},
-        {"name": "Science Bulletin", "en": "", "url": "https://www.sciencedirect.com/journal/science-bulletin", "desc": "Chinese flagship science journal."},
-        {"name": "中国科学", "en": "Science China (SciEngine)", "url": "https://www.sciengine.com/", "desc": "Science China series, Chinese Academy of Sciences."}
+        {
+          "name": "Nature",
+          "en": "",
+          "url": "https://www.nature.com/",
+          "desc": "Weekly multidisciplinary science journal."
+        },
+        {
+          "name": "Science",
+          "en": "",
+          "url": "https://www.science.org/",
+          "desc": "AAAS flagship science journal."
+        },
+        {
+          "name": "Cell",
+          "en": "",
+          "url": "https://www.cell.com/",
+          "desc": "Cell Press flagship life-science journal."
+        },
+        {
+          "name": "The Lancet",
+          "en": "",
+          "url": "https://www.thelancet.com/",
+          "desc": "Clinical medicine and global health."
+        },
+        {
+          "name": "NEJM",
+          "en": "New England Journal of Medicine",
+          "url": "https://www.nejm.org/",
+          "desc": "General medicine."
+        },
+        {
+          "name": "JAMA",
+          "en": "JAMA Network",
+          "url": "https://jamanetwork.com/",
+          "desc": "General medicine and clinical research."
+        },
+        {
+          "name": "BMJ",
+          "en": "",
+          "url": "https://www.bmj.com/",
+          "desc": "General medical journal."
+        },
+        {
+          "name": "PNAS",
+          "en": "Proceedings of the National Academy of Sciences",
+          "url": "https://www.pnas.org/",
+          "desc": "Multidisciplinary science."
+        },
+        {
+          "name": "Nature Medicine",
+          "en": "",
+          "url": "https://www.nature.com/nm/",
+          "desc": "Biomedical research and clinical translation."
+        },
+        {
+          "name": "Nature Biotechnology",
+          "en": "",
+          "url": "https://www.nature.com/nbt/",
+          "desc": "Biotech applications."
+        },
+        {
+          "name": "Science Translational Medicine",
+          "en": "",
+          "url": "https://www.science.org/journal/stm",
+          "desc": "Translational biomedical research."
+        },
+        {
+          "name": "Cell Metabolism",
+          "en": "",
+          "url": "https://www.cell.com/cell-metabolism/home",
+          "desc": "Metabolism and energy research."
+        },
+        {
+          "name": "Cell Stem Cell",
+          "en": "",
+          "url": "https://www.cell.com/cell-stem-cell/home",
+          "desc": "Stem cell biology."
+        },
+        {
+          "name": "Neuron",
+          "en": "",
+          "url": "https://www.cell.com/neuron/home",
+          "desc": "Neuroscience."
+        },
+        {
+          "name": "Immunity",
+          "en": "",
+          "url": "https://www.cell.com/immunity/home",
+          "desc": "Immunology."
+        },
+        {
+          "name": "eLife",
+          "en": "",
+          "url": "https://elifesciences.org/",
+          "desc": "Open-access life sciences."
+        },
+        {
+          "name": "PLOS Biology",
+          "en": "",
+          "url": "https://journals.plos.org/plosbiology/",
+          "desc": "Open-access biology."
+        },
+        {
+          "name": "PLOS ONE",
+          "en": "",
+          "url": "https://journals.plos.org/plosone/",
+          "desc": "Multidisciplinary open access."
+        },
+        {
+          "name": "Nature Communications",
+          "en": "",
+          "url": "https://www.nature.com/ncomms/",
+          "desc": "Open-access multidisciplinary journal."
+        },
+        {
+          "name": "Science Advances",
+          "en": "",
+          "url": "https://www.science.org/journal/sciadv",
+          "desc": "AAAS open-access multidisciplinary journal."
+        },
+        {
+          "name": "National Science Review",
+          "en": "",
+          "url": "https://academic.oup.com/nsr",
+          "desc": "Chinese flagship multidisciplinary journal."
+        },
+        {
+          "name": "Science Bulletin",
+          "en": "",
+          "url": "https://www.sciencedirect.com/journal/science-bulletin",
+          "desc": "Chinese flagship science journal."
+        },
+        {
+          "name": "中国科学",
+          "en": "Science China (SciEngine)",
+          "url": "https://www.sciengine.com/",
+          "desc": "Science China series, Chinese Academy of Sciences."
+        }
       ]
     },
     {
@@ -92,36 +2015,186 @@
       "cn": "论文查询入口",
       "note": "Search engines, indexes, full-text databases and open-access repositories.",
       "items": [
-        {"name": "Google Scholar", "en": "", "url": "https://scholar.google.com/", "desc": "Broad academic search engine."},
-        {"name": "PubMed", "en": "", "url": "https://pubmed.ncbi.nlm.nih.gov/", "desc": "NCBI biomedical literature database."},
-        {"name": "PubMed Central", "en": "", "url": "https://pmc.ncbi.nlm.nih.gov/", "desc": "Free full-text biomedical archive."},
-        {"name": "arXiv", "en": "", "url": "https://arxiv.org/", "desc": "Preprints in physics, math, CS, bio and more."},
-        {"name": "bioRxiv", "en": "", "url": "https://www.biorxiv.org/", "desc": "Biology preprints."},
-        {"name": "medRxiv", "en": "", "url": "https://www.medrxiv.org/", "desc": "Health-science preprints."},
-        {"name": "ChemRxiv", "en": "", "url": "https://chemrxiv.org/", "desc": "Chemistry preprints."},
-        {"name": "Semantic Scholar", "en": "", "url": "https://www.semanticscholar.org/", "desc": "AI-powered literature search."},
-        {"name": "OpenAlex", "en": "", "url": "https://openalex.org/", "desc": "Open scholarly metadata index."},
-        {"name": "Crossref", "en": "", "url": "https://www.crossref.org/", "desc": "DOI registry and metadata search."},
-        {"name": "Dimensions", "en": "", "url": "https://app.dimensions.ai/", "desc": "Publications, grants and patents."},
-        {"name": "Web of Science", "en": "", "url": "https://www.webofscience.com/", "desc": "Citation index (subscription)."},
-        {"name": "Scopus", "en": "", "url": "https://www.scopus.com/", "desc": "Abstract and citation database (subscription)."},
-        {"name": "JSTOR", "en": "", "url": "https://www.jstor.org/", "desc": "Academic journals and books."},
-        {"name": "IEEE Xplore", "en": "", "url": "https://ieeexplore.ieee.org/", "desc": "Engineering and computer science papers."},
-        {"name": "ACM Digital Library", "en": "", "url": "https://dl.acm.org/", "desc": "Computing literature."},
-        {"name": "ScienceDirect", "en": "", "url": "https://www.sciencedirect.com/", "desc": "Elsevier journal platform."},
-        {"name": "SpringerLink", "en": "", "url": "https://link.springer.com/", "desc": "Springer journals and books."},
-        {"name": "Wiley Online Library", "en": "", "url": "https://onlinelibrary.wiley.com/", "desc": "Wiley journals and books."},
-        {"name": "Europe PMC", "en": "", "url": "https://europepmc.org/", "desc": "Life-science literature and preprints."},
-        {"name": "DOAJ", "en": "Directory of Open Access Journals", "url": "https://doaj.org/", "desc": "Index of open-access journals."},
-        {"name": "Unpaywall", "en": "", "url": "https://unpaywall.org/", "desc": "Find legal open-access versions."},
-        {"name": "SSRN", "en": "", "url": "https://www.ssrn.com/", "desc": "Social science research network."},
-        {"name": "中文知网", "en": "CNKI", "url": "https://www.cnki.net/", "desc": "China's largest academic database."},
-        {"name": "万方数据", "en": "Wanfang Data", "url": "https://www.wanfangdata.com.cn/", "desc": "Chinese journals, theses and patents."},
-        {"name": "维普网", "en": "VIP (CQVIP)", "url": "https://www.cqvip.com/", "desc": "Chinese journal database."},
-        {"name": "百度学术", "en": "Baidu Scholar", "url": "https://xueshu.baidu.com/", "desc": "Chinese academic search."},
-        {"name": "国家科技图书文献中心", "en": "NSTL", "url": "https://www.nstl.gov.cn/", "desc": "National science and technology library."},
-        {"name": "中国科学技术信息研究所", "en": "ISTIC", "url": "https://www.istic.ac.cn/", "desc": "Science and technology information institute."},
-        {"name": "WorldCat", "en": "", "url": "https://search.worldcat.org/", "desc": "Worldwide library catalog."}
+        {
+          "name": "Google Scholar",
+          "en": "",
+          "url": "https://scholar.google.com/",
+          "desc": "Broad academic search engine."
+        },
+        {
+          "name": "PubMed",
+          "en": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/",
+          "desc": "NCBI biomedical literature database."
+        },
+        {
+          "name": "PubMed Central",
+          "en": "",
+          "url": "https://pmc.ncbi.nlm.nih.gov/",
+          "desc": "Free full-text biomedical archive."
+        },
+        {
+          "name": "arXiv",
+          "en": "",
+          "url": "https://arxiv.org/",
+          "desc": "Preprints in physics, math, CS, bio and more."
+        },
+        {
+          "name": "bioRxiv",
+          "en": "",
+          "url": "https://www.biorxiv.org/",
+          "desc": "Biology preprints."
+        },
+        {
+          "name": "medRxiv",
+          "en": "",
+          "url": "https://www.medrxiv.org/",
+          "desc": "Health-science preprints."
+        },
+        {
+          "name": "ChemRxiv",
+          "en": "",
+          "url": "https://chemrxiv.org/",
+          "desc": "Chemistry preprints."
+        },
+        {
+          "name": "Semantic Scholar",
+          "en": "",
+          "url": "https://www.semanticscholar.org/",
+          "desc": "AI-powered literature search."
+        },
+        {
+          "name": "OpenAlex",
+          "en": "",
+          "url": "https://openalex.org/",
+          "desc": "Open scholarly metadata index."
+        },
+        {
+          "name": "Crossref",
+          "en": "",
+          "url": "https://www.crossref.org/",
+          "desc": "DOI registry and metadata search."
+        },
+        {
+          "name": "Dimensions",
+          "en": "",
+          "url": "https://app.dimensions.ai/",
+          "desc": "Publications, grants and patents."
+        },
+        {
+          "name": "Web of Science",
+          "en": "",
+          "url": "https://www.webofscience.com/",
+          "desc": "Citation index (subscription)."
+        },
+        {
+          "name": "Scopus",
+          "en": "",
+          "url": "https://www.scopus.com/",
+          "desc": "Abstract and citation database (subscription)."
+        },
+        {
+          "name": "JSTOR",
+          "en": "",
+          "url": "https://www.jstor.org/",
+          "desc": "Academic journals and books."
+        },
+        {
+          "name": "IEEE Xplore",
+          "en": "",
+          "url": "https://ieeexplore.ieee.org/",
+          "desc": "Engineering and computer science papers."
+        },
+        {
+          "name": "ACM Digital Library",
+          "en": "",
+          "url": "https://dl.acm.org/",
+          "desc": "Computing literature."
+        },
+        {
+          "name": "ScienceDirect",
+          "en": "",
+          "url": "https://www.sciencedirect.com/",
+          "desc": "Elsevier journal platform."
+        },
+        {
+          "name": "SpringerLink",
+          "en": "",
+          "url": "https://link.springer.com/",
+          "desc": "Springer journals and books."
+        },
+        {
+          "name": "Wiley Online Library",
+          "en": "",
+          "url": "https://onlinelibrary.wiley.com/",
+          "desc": "Wiley journals and books."
+        },
+        {
+          "name": "Europe PMC",
+          "en": "",
+          "url": "https://europepmc.org/",
+          "desc": "Life-science literature and preprints."
+        },
+        {
+          "name": "DOAJ",
+          "en": "Directory of Open Access Journals",
+          "url": "https://doaj.org/",
+          "desc": "Index of open-access journals."
+        },
+        {
+          "name": "Unpaywall",
+          "en": "",
+          "url": "https://unpaywall.org/",
+          "desc": "Find legal open-access versions."
+        },
+        {
+          "name": "SSRN",
+          "en": "",
+          "url": "https://www.ssrn.com/",
+          "desc": "Social science research network."
+        },
+        {
+          "name": "中文知网",
+          "en": "CNKI",
+          "url": "https://www.cnki.net/",
+          "desc": "China's largest academic database."
+        },
+        {
+          "name": "万方数据",
+          "en": "Wanfang Data",
+          "url": "https://www.wanfangdata.com.cn/",
+          "desc": "Chinese journals, theses and patents."
+        },
+        {
+          "name": "维普网",
+          "en": "VIP (CQVIP)",
+          "url": "https://www.cqvip.com/",
+          "desc": "Chinese journal database."
+        },
+        {
+          "name": "百度学术",
+          "en": "Baidu Scholar",
+          "url": "https://xueshu.baidu.com/",
+          "desc": "Chinese academic search."
+        },
+        {
+          "name": "国家科技图书文献中心",
+          "en": "NSTL",
+          "url": "https://www.nstl.gov.cn/",
+          "desc": "National science and technology library."
+        },
+        {
+          "name": "中国科学技术信息研究所",
+          "en": "ISTIC",
+          "url": "https://www.istic.ac.cn/",
+          "desc": "Science and technology information institute."
+        },
+        {
+          "name": "WorldCat",
+          "en": "",
+          "url": "https://search.worldcat.org/",
+          "desc": "Worldwide library catalog."
+        }
       ]
     },
     {
@@ -130,49 +2203,300 @@
       "cn": "重点科研机构",
       "note": "National academies, funding agencies and leading research institutes.",
       "items": [
-        {"name": "中国科学院", "en": "Chinese Academy of Sciences (CAS)", "url": "https://www.cas.cn/", "desc": "China's national academy of sciences.", "region": "CN"},
-        {"name": "中国工程院", "en": "Chinese Academy of Engineering (CAE)", "url": "https://www.cae.cn/", "desc": "National engineering academy.", "region": "CN"},
-        {"name": "国家自然科学基金委员会", "en": "NSFC", "url": "https://www.nsfc.gov.cn/", "desc": "National natural science funding agency.", "region": "CN"},
-        {"name": "中国科学技术协会", "en": "China Association for Science and Technology", "url": "https://www.cast.org.cn/", "desc": "National science and technology association.", "region": "CN"},
-        {"name": "中国农业科学院", "en": "Chinese Academy of Agricultural Sciences", "url": "https://www.caas.cn/", "desc": "Agricultural research academy.", "region": "CN"},
-        {"name": "中国医学科学院", "en": "Chinese Academy of Medical Sciences", "url": "https://www.cams.ac.cn/", "desc": "Medical research academy.", "region": "CN"},
-        {"name": "中国中医科学院", "en": "China Academy of Chinese Medical Sciences", "url": "https://www.cacms.ac.cn/", "desc": "Traditional Chinese medicine research.", "region": "CN"},
-        {"name": "中国社会科学院", "en": "Chinese Academy of Social Sciences", "url": "https://www.cssn.cn/", "desc": "Social science research academy.", "region": "CN"},
-        {"name": "中国疾病预防控制中心", "en": "China CDC", "url": "https://www.chinacdc.cn/", "desc": "Public health and disease control.", "region": "CN"},
-        {"name": "中国环境科学研究院", "en": "Chinese Research Academy of Environmental Sciences", "url": "https://www.craes.cn/", "desc": "Environmental research.", "region": "CN"},
-        {"name": "中国食品药品检定研究院", "en": "NIFDC", "url": "https://www.nifdc.org.cn/", "desc": "Drug and food control testing.", "region": "CN"},
-        {"name": "北京生命科学研究所", "en": "National Institute of Biological Sciences, Beijing", "url": "https://www.nibs.ac.cn/", "desc": "Biomedical research institute.", "region": "CN"},
-        {"name": "中国科学院深圳先进技术研究院", "en": "SIAT, CAS", "url": "https://www.siat.ac.cn/", "desc": "Bio-medicine, robotics and computing.", "region": "CN"},
-        {"name": "中国气象局", "en": "China Meteorological Administration", "url": "https://www.cma.gov.cn/", "desc": "National meteorological service.", "region": "CN"},
-
-        {"name": "NIH", "en": "National Institutes of Health", "url": "https://www.nih.gov/", "desc": "U.S. biomedical research agency.", "region": "US"},
-        {"name": "NSF", "en": "National Science Foundation", "url": "https://www.nsf.gov/", "desc": "U.S. basic research funding.", "region": "US"},
-        {"name": "National Academies", "en": "U.S. National Academies", "url": "https://www.nationalacademies.org/", "desc": "Sciences, engineering and medicine.", "region": "US"},
-        {"name": "NASA", "en": "", "url": "https://www.nasa.gov/", "desc": "Space agency.", "region": "US"},
-        {"name": "NASA JPL", "en": "Jet Propulsion Laboratory", "url": "https://www.jpl.nasa.gov/", "desc": "Robotic space exploration.", "region": "US"},
-        {"name": "U.S. Department of Energy", "en": "DOE", "url": "https://www.energy.gov/", "desc": "Energy and national labs.", "region": "US"},
-        {"name": "DOE Office of Science", "en": "", "url": "https://science.energy.gov/", "desc": "Physical sciences research funding.", "region": "US"},
-        {"name": "NSF / NIH / CDC", "en": "", "url": "https://www.cdc.gov/", "desc": "U.S. public health agency.", "region": "US"},
-        {"name": "FDA", "en": "Food and Drug Administration", "url": "https://www.fda.gov/", "desc": "Food and drug regulator.", "region": "US"},
-        {"name": "NOAA", "en": "National Oceanic and Atmospheric Administration", "url": "https://www.noaa.gov/", "desc": "Oceans, weather and climate.", "region": "US"},
-        {"name": "USGS", "en": "U.S. Geological Survey", "url": "https://www.usgs.gov/", "desc": "Earth and biological science agency.", "region": "US"},
-        {"name": "EPA", "en": "Environmental Protection Agency", "url": "https://www.epa.gov/", "desc": "Environmental regulator and science.", "region": "US"},
-        {"name": "NIST", "en": "National Institute of Standards and Technology", "url": "https://www.nist.gov/", "desc": "Measurement and standards.", "region": "US"},
-        {"name": "Smithsonian Institution", "en": "", "url": "https://www.si.edu/", "desc": "Museums and research institutes.", "region": "US"},
-        {"name": "National Cancer Institute", "en": "NCI", "url": "https://www.cancer.gov/", "desc": "Cancer research.", "region": "US"},
-        {"name": "Broad Institute", "en": "", "url": "https://www.broadinstitute.org/", "desc": "Genomics and medicine research.", "region": "US"},
-        {"name": "Scripps Research", "en": "", "url": "https://www.scripps.edu/", "desc": "Biomedical research.", "region": "US"},
-        {"name": "Salk Institute", "en": "", "url": "https://www.salk.edu/", "desc": "Biological research.", "region": "US"},
-        {"name": "Cold Spring Harbor Laboratory", "en": "CSHL", "url": "https://www.cshl.edu/", "desc": "Genetics and molecular biology.", "region": "US"},
-        {"name": "HHMI", "en": "Howard Hughes Medical Institute", "url": "https://www.hhmi.org/", "desc": "Biomedical research funding.", "region": "US"},
-        {"name": "Rockefeller University", "en": "", "url": "https://www.rockefeller.edu/", "desc": "Biomedical research university.", "region": "US"},
-        {"name": "AAAS", "en": "American Association for the Advancement of Science", "url": "https://www.aaas.org/", "desc": "Science society, publisher of Science.", "region": "US"},
-        {"name": "USDA ARS", "en": "Agricultural Research Service", "url": "https://www.ars.usda.gov/", "desc": "U.S. agricultural research.", "region": "US"},
-        {"name": "Oak Ridge National Laboratory", "en": "", "url": "https://www.ornl.gov/", "desc": "DOE national laboratory.", "region": "US"},
-        {"name": "Argonne National Laboratory", "en": "", "url": "https://www.anl.gov/", "desc": "DOE national laboratory.", "region": "US"},
-        {"name": "Lawrence Berkeley National Laboratory", "en": "", "url": "https://www.lbl.gov/", "desc": "DOE national laboratory.", "region": "US"},
-        {"name": "Los Alamos National Laboratory", "en": "", "url": "https://www.lanl.gov/", "desc": "DOE national security laboratory.", "region": "US"},
-        {"name": "Fred Hutchinson Cancer Center", "en": "", "url": "https://www.fredhutch.org/", "desc": "Cancer research and care.", "region": "US"}
+        {
+          "name": "中国科学院",
+          "en": "Chinese Academy of Sciences (CAS)",
+          "url": "https://www.cas.cn/",
+          "desc": "China's national academy of sciences.",
+          "region": "CN"
+        },
+        {
+          "name": "中国工程院",
+          "en": "Chinese Academy of Engineering (CAE)",
+          "url": "https://www.cae.cn/",
+          "desc": "National engineering academy.",
+          "region": "CN"
+        },
+        {
+          "name": "国家自然科学基金委员会",
+          "en": "NSFC",
+          "url": "https://www.nsfc.gov.cn/",
+          "desc": "National natural science funding agency.",
+          "region": "CN"
+        },
+        {
+          "name": "中国科学技术协会",
+          "en": "China Association for Science and Technology",
+          "url": "https://www.cast.org.cn/",
+          "desc": "National science and technology association.",
+          "region": "CN"
+        },
+        {
+          "name": "中国农业科学院",
+          "en": "Chinese Academy of Agricultural Sciences",
+          "url": "https://www.caas.cn/",
+          "desc": "Agricultural research academy.",
+          "region": "CN"
+        },
+        {
+          "name": "中国医学科学院",
+          "en": "Chinese Academy of Medical Sciences",
+          "url": "https://www.cams.ac.cn/",
+          "desc": "Medical research academy.",
+          "region": "CN"
+        },
+        {
+          "name": "中国中医科学院",
+          "en": "China Academy of Chinese Medical Sciences",
+          "url": "https://www.cacms.ac.cn/",
+          "desc": "Traditional Chinese medicine research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国社会科学院",
+          "en": "Chinese Academy of Social Sciences",
+          "url": "https://www.cssn.cn/",
+          "desc": "Social science research academy.",
+          "region": "CN"
+        },
+        {
+          "name": "中国疾病预防控制中心",
+          "en": "China CDC",
+          "url": "https://www.chinacdc.cn/",
+          "desc": "Public health and disease control.",
+          "region": "CN"
+        },
+        {
+          "name": "中国环境科学研究院",
+          "en": "Chinese Research Academy of Environmental Sciences",
+          "url": "https://www.craes.cn/",
+          "desc": "Environmental research.",
+          "region": "CN"
+        },
+        {
+          "name": "中国食品药品检定研究院",
+          "en": "NIFDC",
+          "url": "https://www.nifdc.org.cn/",
+          "desc": "Drug and food control testing.",
+          "region": "CN"
+        },
+        {
+          "name": "北京生命科学研究所",
+          "en": "National Institute of Biological Sciences, Beijing",
+          "url": "https://www.nibs.ac.cn/",
+          "desc": "Biomedical research institute.",
+          "region": "CN"
+        },
+        {
+          "name": "中国科学院深圳先进技术研究院",
+          "en": "SIAT, CAS",
+          "url": "https://www.siat.ac.cn/",
+          "desc": "Bio-medicine, robotics and computing.",
+          "region": "CN"
+        },
+        {
+          "name": "中国气象局",
+          "en": "China Meteorological Administration",
+          "url": "https://www.cma.gov.cn/",
+          "desc": "National meteorological service.",
+          "region": "CN"
+        },
+        {
+          "name": "NIH",
+          "en": "National Institutes of Health",
+          "url": "https://www.nih.gov/",
+          "desc": "U.S. biomedical research agency.",
+          "region": "US"
+        },
+        {
+          "name": "NSF",
+          "en": "National Science Foundation",
+          "url": "https://www.nsf.gov/",
+          "desc": "U.S. basic research funding.",
+          "region": "US"
+        },
+        {
+          "name": "National Academies",
+          "en": "U.S. National Academies",
+          "url": "https://www.nationalacademies.org/",
+          "desc": "Sciences, engineering and medicine.",
+          "region": "US"
+        },
+        {
+          "name": "NASA",
+          "en": "",
+          "url": "https://www.nasa.gov/",
+          "desc": "Space agency.",
+          "region": "US"
+        },
+        {
+          "name": "NASA JPL",
+          "en": "Jet Propulsion Laboratory",
+          "url": "https://www.jpl.nasa.gov/",
+          "desc": "Robotic space exploration.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Energy",
+          "en": "DOE",
+          "url": "https://www.energy.gov/",
+          "desc": "Energy and national labs.",
+          "region": "US"
+        },
+        {
+          "name": "DOE Office of Science",
+          "en": "",
+          "url": "https://science.energy.gov/",
+          "desc": "Physical sciences research funding.",
+          "region": "US"
+        },
+        {
+          "name": "NSF / NIH / CDC",
+          "en": "",
+          "url": "https://www.cdc.gov/",
+          "desc": "U.S. public health agency.",
+          "region": "US"
+        },
+        {
+          "name": "FDA",
+          "en": "Food and Drug Administration",
+          "url": "https://www.fda.gov/",
+          "desc": "Food and drug regulator.",
+          "region": "US"
+        },
+        {
+          "name": "NOAA",
+          "en": "National Oceanic and Atmospheric Administration",
+          "url": "https://www.noaa.gov/",
+          "desc": "Oceans, weather and climate.",
+          "region": "US"
+        },
+        {
+          "name": "USGS",
+          "en": "U.S. Geological Survey",
+          "url": "https://www.usgs.gov/",
+          "desc": "Earth and biological science agency.",
+          "region": "US"
+        },
+        {
+          "name": "EPA",
+          "en": "Environmental Protection Agency",
+          "url": "https://www.epa.gov/",
+          "desc": "Environmental regulator and science.",
+          "region": "US"
+        },
+        {
+          "name": "NIST",
+          "en": "National Institute of Standards and Technology",
+          "url": "https://www.nist.gov/",
+          "desc": "Measurement and standards.",
+          "region": "US"
+        },
+        {
+          "name": "Smithsonian Institution",
+          "en": "",
+          "url": "https://www.si.edu/",
+          "desc": "Museums and research institutes.",
+          "region": "US"
+        },
+        {
+          "name": "National Cancer Institute",
+          "en": "NCI",
+          "url": "https://www.cancer.gov/",
+          "desc": "Cancer research.",
+          "region": "US"
+        },
+        {
+          "name": "Broad Institute",
+          "en": "",
+          "url": "https://www.broadinstitute.org/",
+          "desc": "Genomics and medicine research.",
+          "region": "US"
+        },
+        {
+          "name": "Scripps Research",
+          "en": "",
+          "url": "https://www.scripps.edu/",
+          "desc": "Biomedical research.",
+          "region": "US"
+        },
+        {
+          "name": "Salk Institute",
+          "en": "",
+          "url": "https://www.salk.edu/",
+          "desc": "Biological research.",
+          "region": "US"
+        },
+        {
+          "name": "Cold Spring Harbor Laboratory",
+          "en": "CSHL",
+          "url": "https://www.cshl.edu/",
+          "desc": "Genetics and molecular biology.",
+          "region": "US"
+        },
+        {
+          "name": "HHMI",
+          "en": "Howard Hughes Medical Institute",
+          "url": "https://www.hhmi.org/",
+          "desc": "Biomedical research funding.",
+          "region": "US"
+        },
+        {
+          "name": "Rockefeller University",
+          "en": "",
+          "url": "https://www.rockefeller.edu/",
+          "desc": "Biomedical research university.",
+          "region": "US"
+        },
+        {
+          "name": "AAAS",
+          "en": "American Association for the Advancement of Science",
+          "url": "https://www.aaas.org/",
+          "desc": "Science society, publisher of Science.",
+          "region": "US"
+        },
+        {
+          "name": "USDA ARS",
+          "en": "Agricultural Research Service",
+          "url": "https://www.ars.usda.gov/",
+          "desc": "U.S. agricultural research.",
+          "region": "US"
+        },
+        {
+          "name": "Oak Ridge National Laboratory",
+          "en": "",
+          "url": "https://www.ornl.gov/",
+          "desc": "DOE national laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Argonne National Laboratory",
+          "en": "",
+          "url": "https://www.anl.gov/",
+          "desc": "DOE national laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "en": "",
+          "url": "https://www.lbl.gov/",
+          "desc": "DOE national laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Los Alamos National Laboratory",
+          "en": "",
+          "url": "https://www.lanl.gov/",
+          "desc": "DOE national security laboratory.",
+          "region": "US"
+        },
+        {
+          "name": "Fred Hutchinson Cancer Center",
+          "en": "",
+          "url": "https://www.fredhutch.org/",
+          "desc": "Cancer research and care.",
+          "region": "US"
+        }
       ]
     },
     {
@@ -181,43 +2505,258 @@
       "cn": "主要医院",
       "note": "Leading hospitals in the United States and China.",
       "items": [
-        {"name": "北京协和医院", "en": "Peking Union Medical College Hospital", "url": "https://www.pumch.cn/", "desc": "Top hospital in Beijing.", "region": "CN"},
-        {"name": "四川大学华西医院", "en": "West China Hospital, Sichuan University", "url": "https://www.wchscu.cn/", "desc": "Large hospital in Chengdu.", "region": "CN"},
-        {"name": "中国人民解放军总医院", "en": "PLA General Hospital (301)", "url": "https://www.301hospital.com.cn/", "desc": "Major hospital in Beijing.", "region": "CN"},
-        {"name": "上海瑞金医院", "en": "Ruijin Hospital, Shanghai Jiao Tong University", "url": "https://www.rjh.com.cn/", "desc": "Major hospital in Shanghai.", "region": "CN"},
-        {"name": "复旦大学附属中山医院", "en": "Zhongshan Hospital, Fudan University", "url": "https://www.zs-hospital.sh.cn/", "desc": "Major hospital in Shanghai.", "region": "CN"},
-        {"name": "中山大学附属第一医院", "en": "First Affiliated Hospital, Sun Yat-sen University", "url": "https://www.fahsysu.org.cn/", "desc": "Major hospital in Guangzhou.", "region": "CN"},
-        {"name": "同济医院", "en": "Tongji Hospital, Huazhong University of Science and Technology", "url": "https://www.tjh.com.cn/", "desc": "Major hospital in Wuhan.", "region": "CN"},
-        {"name": "武汉协和医院", "en": "Union Hospital, Huazhong University of Science and Technology", "url": "https://www.whuh.com/", "desc": "Major hospital in Wuhan.", "region": "CN"},
-        {"name": "浙大一院", "en": "First Affiliated Hospital, Zhejiang University", "url": "https://www.zy91.com/", "desc": "Major hospital in Hangzhou.", "region": "CN"},
-        {"name": "湘雅医院", "en": "Xiangya Hospital, Central South University", "url": "https://www.xiangya.com.cn/", "desc": "Major hospital in Changsha.", "region": "CN"},
-        {"name": "山东大学齐鲁医院", "en": "Qilu Hospital of Shandong University", "url": "https://www.qiluhospital.com/", "desc": "Major hospital in Jinan.", "region": "CN"},
-        {"name": "北京大学第一医院", "en": "Peking University First Hospital", "url": "https://www.pkufh.com/", "desc": "Teaching hospital in Beijing.", "region": "CN"},
-        {"name": "北京大学人民医院", "en": "Peking University People's Hospital", "url": "https://www.pkuph.cn/", "desc": "Teaching hospital in Beijing.", "region": "CN"},
-        {"name": "北京天坛医院", "en": "Beijing Tiantan Hospital", "url": "https://www.bjtth.org/", "desc": "Neuroscience hospital in Beijing.", "region": "CN"},
-        {"name": "北京儿童医院", "en": "Beijing Children's Hospital", "url": "https://www.bch.com.cn/", "desc": "Pediatric hospital in Beijing.", "region": "CN"},
-        {"name": "中国医学科学院肿瘤医院", "en": "Cancer Hospital, Chinese Academy of Medical Sciences", "url": "https://www.cicams.ac.cn/", "desc": "Cancer center in Beijing.", "region": "CN"},
-
-        {"name": "Mayo Clinic", "en": "", "url": "https://www.mayoclinic.org/", "desc": "Rochester, Minnesota.", "region": "US"},
-        {"name": "Cleveland Clinic", "en": "", "url": "https://my.clevelandclinic.org/", "desc": "Cleveland, Ohio.", "region": "US"},
-        {"name": "Johns Hopkins Medicine", "en": "", "url": "https://www.hopkinsmedicine.org/", "desc": "Baltimore, Maryland.", "region": "US"},
-        {"name": "Massachusetts General Hospital", "en": "Mass General", "url": "https://www.massgeneral.org/", "desc": "Boston, Massachusetts.", "region": "US"},
-        {"name": "Brigham and Women's Hospital", "en": "", "url": "https://www.brighamandwomens.org/", "desc": "Boston, Massachusetts.", "region": "US"},
-        {"name": "UCSF Health", "en": "", "url": "https://www.ucsfhealth.org/", "desc": "San Francisco, California.", "region": "US"},
-        {"name": "Stanford Health Care", "en": "", "url": "https://stanfordhealthcare.org/", "desc": "Palo Alto, California.", "region": "US"},
-        {"name": "MD Anderson Cancer Center", "en": "", "url": "https://www.mdanderson.org/", "desc": "Houston, Texas.", "region": "US"},
-        {"name": "Memorial Sloan Kettering", "en": "MSK", "url": "https://www.mskcc.org/", "desc": "New York City.", "region": "US"},
-        {"name": "Cedars-Sinai", "en": "", "url": "https://www.cedars-sinai.org/", "desc": "Los Angeles, California.", "region": "US"},
-        {"name": "NewYork-Presbyterian", "en": "", "url": "https://www.nyp.org/", "desc": "New York City.", "region": "US"},
-        {"name": "Northwestern Medicine", "en": "", "url": "https://www.nm.org/", "desc": "Chicago, Illinois.", "region": "US"},
-        {"name": "Penn Medicine", "en": "", "url": "https://www.pennmedicine.org/", "desc": "Philadelphia, Pennsylvania.", "region": "US"},
-        {"name": "Duke Health", "en": "", "url": "https://www.dukehealth.org/", "desc": "Durham, North Carolina.", "region": "US"},
-        {"name": "Michigan Medicine", "en": "", "url": "https://www.uofmhealth.org/", "desc": "Ann Arbor, Michigan.", "region": "US"},
-        {"name": "UPMC", "en": "", "url": "https://www.upmc.com/", "desc": "Pittsburgh, Pennsylvania.", "region": "US"},
-        {"name": "Mount Sinai", "en": "", "url": "https://www.mountsinai.org/", "desc": "New York City.", "region": "US"},
-        {"name": "Vanderbilt University Medical Center", "en": "", "url": "https://www.vumc.org/", "desc": "Nashville, Tennessee.", "region": "US"},
-        {"name": "Barnes-Jewish Hospital", "en": "", "url": "https://www.barnesjewish.org/", "desc": "St. Louis, Missouri.", "region": "US"},
-        {"name": "Houston Methodist", "en": "", "url": "https://www.houstonmethodist.org/", "desc": "Houston, Texas.", "region": "US"}
+        {
+          "name": "北京协和医院",
+          "en": "Peking Union Medical College Hospital",
+          "url": "https://www.pumch.cn/",
+          "desc": "Top hospital in Beijing.",
+          "region": "CN"
+        },
+        {
+          "name": "四川大学华西医院",
+          "en": "West China Hospital, Sichuan University",
+          "url": "https://www.wchscu.cn/",
+          "desc": "Large hospital in Chengdu.",
+          "region": "CN"
+        },
+        {
+          "name": "中国人民解放军总医院",
+          "en": "PLA General Hospital (301)",
+          "url": "https://www.301hospital.com.cn/",
+          "desc": "Major hospital in Beijing.",
+          "region": "CN"
+        },
+        {
+          "name": "上海瑞金医院",
+          "en": "Ruijin Hospital, Shanghai Jiao Tong University",
+          "url": "https://www.rjh.com.cn/",
+          "desc": "Major hospital in Shanghai.",
+          "region": "CN"
+        },
+        {
+          "name": "复旦大学附属中山医院",
+          "en": "Zhongshan Hospital, Fudan University",
+          "url": "https://www.zs-hospital.sh.cn/",
+          "desc": "Major hospital in Shanghai.",
+          "region": "CN"
+        },
+        {
+          "name": "中山大学附属第一医院",
+          "en": "First Affiliated Hospital, Sun Yat-sen University",
+          "url": "https://www.fahsysu.org.cn/",
+          "desc": "Major hospital in Guangzhou.",
+          "region": "CN"
+        },
+        {
+          "name": "同济医院",
+          "en": "Tongji Hospital, Huazhong University of Science and Technology",
+          "url": "https://www.tjh.com.cn/",
+          "desc": "Major hospital in Wuhan.",
+          "region": "CN"
+        },
+        {
+          "name": "武汉协和医院",
+          "en": "Union Hospital, Huazhong University of Science and Technology",
+          "url": "https://www.whuh.com/",
+          "desc": "Major hospital in Wuhan.",
+          "region": "CN"
+        },
+        {
+          "name": "浙大一院",
+          "en": "First Affiliated Hospital, Zhejiang University",
+          "url": "https://www.zy91.com/",
+          "desc": "Major hospital in Hangzhou.",
+          "region": "CN"
+        },
+        {
+          "name": "湘雅医院",
+          "en": "Xiangya Hospital, Central South University",
+          "url": "https://www.xiangya.com.cn/",
+          "desc": "Major hospital in Changsha.",
+          "region": "CN"
+        },
+        {
+          "name": "山东大学齐鲁医院",
+          "en": "Qilu Hospital of Shandong University",
+          "url": "https://www.qiluhospital.com/",
+          "desc": "Major hospital in Jinan.",
+          "region": "CN"
+        },
+        {
+          "name": "北京大学第一医院",
+          "en": "Peking University First Hospital",
+          "url": "https://www.pkufh.com/",
+          "desc": "Teaching hospital in Beijing.",
+          "region": "CN"
+        },
+        {
+          "name": "北京大学人民医院",
+          "en": "Peking University People's Hospital",
+          "url": "https://www.pkuph.cn/",
+          "desc": "Teaching hospital in Beijing.",
+          "region": "CN"
+        },
+        {
+          "name": "北京天坛医院",
+          "en": "Beijing Tiantan Hospital",
+          "url": "https://www.bjtth.org/",
+          "desc": "Neuroscience hospital in Beijing.",
+          "region": "CN"
+        },
+        {
+          "name": "北京儿童医院",
+          "en": "Beijing Children's Hospital",
+          "url": "https://www.bch.com.cn/",
+          "desc": "Pediatric hospital in Beijing.",
+          "region": "CN"
+        },
+        {
+          "name": "中国医学科学院肿瘤医院",
+          "en": "Cancer Hospital, Chinese Academy of Medical Sciences",
+          "url": "https://www.cicams.ac.cn/",
+          "desc": "Cancer center in Beijing.",
+          "region": "CN"
+        },
+        {
+          "name": "Mayo Clinic",
+          "en": "",
+          "url": "https://www.mayoclinic.org/",
+          "desc": "Rochester, Minnesota.",
+          "region": "US"
+        },
+        {
+          "name": "Cleveland Clinic",
+          "en": "",
+          "url": "https://my.clevelandclinic.org/",
+          "desc": "Cleveland, Ohio.",
+          "region": "US"
+        },
+        {
+          "name": "Johns Hopkins Medicine",
+          "en": "",
+          "url": "https://www.hopkinsmedicine.org/",
+          "desc": "Baltimore, Maryland.",
+          "region": "US"
+        },
+        {
+          "name": "Massachusetts General Hospital",
+          "en": "Mass General",
+          "url": "https://www.massgeneral.org/",
+          "desc": "Boston, Massachusetts.",
+          "region": "US"
+        },
+        {
+          "name": "Brigham and Women's Hospital",
+          "en": "",
+          "url": "https://www.brighamandwomens.org/",
+          "desc": "Boston, Massachusetts.",
+          "region": "US"
+        },
+        {
+          "name": "UCSF Health",
+          "en": "",
+          "url": "https://www.ucsfhealth.org/",
+          "desc": "San Francisco, California.",
+          "region": "US"
+        },
+        {
+          "name": "Stanford Health Care",
+          "en": "",
+          "url": "https://stanfordhealthcare.org/",
+          "desc": "Palo Alto, California.",
+          "region": "US"
+        },
+        {
+          "name": "MD Anderson Cancer Center",
+          "en": "",
+          "url": "https://www.mdanderson.org/",
+          "desc": "Houston, Texas.",
+          "region": "US"
+        },
+        {
+          "name": "Memorial Sloan Kettering",
+          "en": "MSK",
+          "url": "https://www.mskcc.org/",
+          "desc": "New York City.",
+          "region": "US"
+        },
+        {
+          "name": "Cedars-Sinai",
+          "en": "",
+          "url": "https://www.cedars-sinai.org/",
+          "desc": "Los Angeles, California.",
+          "region": "US"
+        },
+        {
+          "name": "NewYork-Presbyterian",
+          "en": "",
+          "url": "https://www.nyp.org/",
+          "desc": "New York City.",
+          "region": "US"
+        },
+        {
+          "name": "Northwestern Medicine",
+          "en": "",
+          "url": "https://www.nm.org/",
+          "desc": "Chicago, Illinois.",
+          "region": "US"
+        },
+        {
+          "name": "Penn Medicine",
+          "en": "",
+          "url": "https://www.pennmedicine.org/",
+          "desc": "Philadelphia, Pennsylvania.",
+          "region": "US"
+        },
+        {
+          "name": "Duke Health",
+          "en": "",
+          "url": "https://www.dukehealth.org/",
+          "desc": "Durham, North Carolina.",
+          "region": "US"
+        },
+        {
+          "name": "Michigan Medicine",
+          "en": "",
+          "url": "https://www.uofmhealth.org/",
+          "desc": "Ann Arbor, Michigan.",
+          "region": "US"
+        },
+        {
+          "name": "UPMC",
+          "en": "",
+          "url": "https://www.upmc.com/",
+          "desc": "Pittsburgh, Pennsylvania.",
+          "region": "US"
+        },
+        {
+          "name": "Mount Sinai",
+          "en": "",
+          "url": "https://www.mountsinai.org/",
+          "desc": "New York City.",
+          "region": "US"
+        },
+        {
+          "name": "Vanderbilt University Medical Center",
+          "en": "",
+          "url": "https://www.vumc.org/",
+          "desc": "Nashville, Tennessee.",
+          "region": "US"
+        },
+        {
+          "name": "Barnes-Jewish Hospital",
+          "en": "",
+          "url": "https://www.barnesjewish.org/",
+          "desc": "St. Louis, Missouri.",
+          "region": "US"
+        },
+        {
+          "name": "Houston Methodist",
+          "en": "",
+          "url": "https://www.houstonmethodist.org/",
+          "desc": "Houston, Texas.",
+          "region": "US"
+        }
       ]
     },
     {
@@ -226,62 +2765,391 @@
       "cn": "主要政府部门",
       "note": "Central government departments and regulators in the United States and China.",
       "items": [
-        {"name": "中国政府网", "en": "China Government Portal", "url": "https://www.gov.cn/", "desc": "Central government portal.", "region": "CN"},
-        {"name": "外交部", "en": "Ministry of Foreign Affairs", "url": "https://www.mfa.gov.cn/", "desc": "Foreign affairs.", "region": "CN"},
-        {"name": "国家发展改革委", "en": "National Development and Reform Commission", "url": "https://www.ndrc.gov.cn/", "desc": "Macroeconomic policy.", "region": "CN"},
-        {"name": "教育部", "en": "Ministry of Education", "url": "https://www.moe.gov.cn/", "desc": "Education policy.", "region": "CN"},
-        {"name": "科技部", "en": "Ministry of Science and Technology", "url": "https://www.most.gov.cn/", "desc": "Science and technology policy.", "region": "CN"},
-        {"name": "工业和信息化部", "en": "Ministry of Industry and Information Technology", "url": "https://www.miit.gov.cn/", "desc": "Industry and IT policy.", "region": "CN"},
-        {"name": "公安部", "en": "Ministry of Public Security", "url": "https://www.mps.gov.cn/", "desc": "Public security.", "region": "CN"},
-        {"name": "民政部", "en": "Ministry of Civil Affairs", "url": "https://www.mca.gov.cn/", "desc": "Civil affairs and social welfare.", "region": "CN"},
-        {"name": "财政部", "en": "Ministry of Finance", "url": "https://www.mof.gov.cn/", "desc": "Fiscal policy.", "region": "CN"},
-        {"name": "人力资源社会保障部", "en": "Ministry of Human Resources and Social Security", "url": "https://www.mohrss.gov.cn/", "desc": "Employment and social security.", "region": "CN"},
-        {"name": "自然资源部", "en": "Ministry of Natural Resources", "url": "https://www.mnr.gov.cn/", "desc": "Natural resources.", "region": "CN"},
-        {"name": "生态环境部", "en": "Ministry of Ecology and Environment", "url": "https://www.mee.gov.cn/", "desc": "Environmental policy.", "region": "CN"},
-        {"name": "住房城乡建设部", "en": "Ministry of Housing and Urban-Rural Development", "url": "https://www.mohurd.gov.cn/", "desc": "Housing and urban construction.", "region": "CN"},
-        {"name": "交通运输部", "en": "Ministry of Transport", "url": "https://www.mot.gov.cn/", "desc": "Transport policy.", "region": "CN"},
-        {"name": "农业农村部", "en": "Ministry of Agriculture and Rural Affairs", "url": "https://www.moa.gov.cn/", "desc": "Agriculture policy.", "region": "CN"},
-        {"name": "商务部", "en": "Ministry of Commerce", "url": "https://www.mofcom.gov.cn/", "desc": "Trade and commerce.", "region": "CN"},
-        {"name": "国家卫生健康委", "en": "National Health Commission", "url": "https://www.nhc.gov.cn/", "desc": "Health policy.", "region": "CN"},
-        {"name": "应急管理部", "en": "Ministry of Emergency Management", "url": "https://www.mem.gov.cn/", "desc": "Emergency management.", "region": "CN"},
-        {"name": "中国人民银行", "en": "People's Bank of China", "url": "http://www.pbc.gov.cn/", "desc": "Central bank.", "region": "CN"},
-        {"name": "海关总署", "en": "General Administration of Customs", "url": "http://www.customs.gov.cn/", "desc": "Customs.", "region": "CN"},
-        {"name": "国家税务总局", "en": "State Taxation Administration", "url": "https://www.chinatax.gov.cn/", "desc": "Tax administration.", "region": "CN"},
-        {"name": "国家市场监督管理总局", "en": "State Administration for Market Regulation", "url": "https://www.samr.gov.cn/", "desc": "Market regulation.", "region": "CN"},
-        {"name": "国家金融监督管理总局", "en": "National Financial Regulatory Administration", "url": "https://www.nfra.gov.cn/", "desc": "Financial regulation.", "region": "CN"},
-        {"name": "中国证监会", "en": "CSRC", "url": "http://www.csrc.gov.cn/", "desc": "Securities regulator.", "region": "CN"},
-        {"name": "国家统计局", "en": "National Bureau of Statistics", "url": "https://www.stats.gov.cn/", "desc": "Statistics.", "region": "CN"},
-        {"name": "国家医保局", "en": "National Healthcare Security Administration", "url": "https://www.nhsa.gov.cn/", "desc": "Medical insurance.", "region": "CN"},
-        {"name": "国家知识产权局", "en": "China National Intellectual Property Administration", "url": "https://www.cnipa.gov.cn/", "desc": "Intellectual property.", "region": "CN"},
-        {"name": "国家药监局", "en": "National Medical Products Administration", "url": "https://www.nmpa.gov.cn/", "desc": "Drug and device regulator.", "region": "CN"},
-        {"name": "国务院国资委", "en": "SASAC", "url": "http://www.sasac.gov.cn/", "desc": "State-owned assets supervision.", "region": "CN"},
-
-        {"name": "White House", "en": "", "url": "https://www.whitehouse.gov/", "desc": "Executive office of the President.", "region": "US"},
-        {"name": "U.S. Department of State", "en": "", "url": "https://www.state.gov/", "desc": "Foreign affairs.", "region": "US"},
-        {"name": "U.S. Department of Defense", "en": "", "url": "https://www.defense.gov/", "desc": "National defense.", "region": "US"},
-        {"name": "U.S. Department of the Treasury", "en": "", "url": "https://home.treasury.gov/", "desc": "Fiscal policy and sanctions.", "region": "US"},
-        {"name": "U.S. Department of Commerce", "en": "", "url": "https://www.commerce.gov/", "desc": "Trade and commerce.", "region": "US"},
-        {"name": "U.S. Department of Education", "en": "", "url": "https://www.ed.gov/", "desc": "Education policy.", "region": "US"},
-        {"name": "U.S. Department of Energy", "en": "", "url": "https://www.energy.gov/", "desc": "Energy policy.", "region": "US"},
-        {"name": "HHS", "en": "Department of Health and Human Services", "url": "https://www.hhs.gov/", "desc": "Health and human services.", "region": "US"},
-        {"name": "FDA", "en": "Food and Drug Administration", "url": "https://www.fda.gov/", "desc": "Food and drug regulator.", "region": "US"},
-        {"name": "CDC", "en": "Centers for Disease Control and Prevention", "url": "https://www.cdc.gov/", "desc": "Public health.", "region": "US"},
-        {"name": "NIH", "en": "National Institutes of Health", "url": "https://www.nih.gov/", "desc": "Biomedical research.", "region": "US"},
-        {"name": "SEC", "en": "Securities and Exchange Commission", "url": "https://www.sec.gov/", "desc": "Securities regulator.", "region": "US"},
-        {"name": "Federal Reserve", "en": "Federal Reserve System", "url": "https://www.federalreserve.gov/", "desc": "Central bank.", "region": "US"},
-        {"name": "U.S. Department of Justice", "en": "", "url": "https://www.justice.gov/", "desc": "Justice and law enforcement.", "region": "US"},
-        {"name": "DHS", "en": "Department of Homeland Security", "url": "https://www.dhs.gov/", "desc": "Homeland security.", "region": "US"},
-        {"name": "U.S. Department of the Interior", "en": "", "url": "https://www.doi.gov/", "desc": "Public lands and resources.", "region": "US"},
-        {"name": "USDA", "en": "U.S. Department of Agriculture", "url": "https://www.usda.gov/", "desc": "Agriculture and food.", "region": "US"},
-        {"name": "U.S. Department of Labor", "en": "", "url": "https://www.dol.gov/", "desc": "Labor and employment.", "region": "US"},
-        {"name": "U.S. Department of Veterans Affairs", "en": "", "url": "https://www.va.gov/", "desc": "Veterans services.", "region": "US"},
-        {"name": "EPA", "en": "Environmental Protection Agency", "url": "https://www.epa.gov/", "desc": "Environmental regulation.", "region": "US"},
-        {"name": "NASA", "en": "", "url": "https://www.nasa.gov/", "desc": "Space agency.", "region": "US"},
-        {"name": "NSF", "en": "National Science Foundation", "url": "https://www.nsf.gov/", "desc": "Science funding.", "region": "US"},
-        {"name": "USTR", "en": "Office of the United States Trade Representative", "url": "https://ustr.gov/", "desc": "Trade policy.", "region": "US"},
-        {"name": "FTC", "en": "Federal Trade Commission", "url": "https://www.ftc.gov/", "desc": "Consumer protection and antitrust.", "region": "US"},
-        {"name": "FCC", "en": "Federal Communications Commission", "url": "https://www.fcc.gov/", "desc": "Communications regulator.", "region": "US"},
-        {"name": "SBA", "en": "Small Business Administration", "url": "https://www.sba.gov/", "desc": "Small business support.", "region": "US"}
+        {
+          "name": "中国政府网",
+          "en": "China Government Portal",
+          "url": "https://www.gov.cn/",
+          "desc": "Central government portal.",
+          "region": "CN"
+        },
+        {
+          "name": "外交部",
+          "en": "Ministry of Foreign Affairs",
+          "url": "https://www.mfa.gov.cn/",
+          "desc": "Foreign affairs.",
+          "region": "CN"
+        },
+        {
+          "name": "国家发展改革委",
+          "en": "National Development and Reform Commission",
+          "url": "https://www.ndrc.gov.cn/",
+          "desc": "Macroeconomic policy.",
+          "region": "CN"
+        },
+        {
+          "name": "教育部",
+          "en": "Ministry of Education",
+          "url": "https://www.moe.gov.cn/",
+          "desc": "Education policy.",
+          "region": "CN"
+        },
+        {
+          "name": "科技部",
+          "en": "Ministry of Science and Technology",
+          "url": "https://www.most.gov.cn/",
+          "desc": "Science and technology policy.",
+          "region": "CN"
+        },
+        {
+          "name": "工业和信息化部",
+          "en": "Ministry of Industry and Information Technology",
+          "url": "https://www.miit.gov.cn/",
+          "desc": "Industry and IT policy.",
+          "region": "CN"
+        },
+        {
+          "name": "公安部",
+          "en": "Ministry of Public Security",
+          "url": "https://www.mps.gov.cn/",
+          "desc": "Public security.",
+          "region": "CN"
+        },
+        {
+          "name": "民政部",
+          "en": "Ministry of Civil Affairs",
+          "url": "https://www.mca.gov.cn/",
+          "desc": "Civil affairs and social welfare.",
+          "region": "CN"
+        },
+        {
+          "name": "财政部",
+          "en": "Ministry of Finance",
+          "url": "https://www.mof.gov.cn/",
+          "desc": "Fiscal policy.",
+          "region": "CN"
+        },
+        {
+          "name": "人力资源社会保障部",
+          "en": "Ministry of Human Resources and Social Security",
+          "url": "https://www.mohrss.gov.cn/",
+          "desc": "Employment and social security.",
+          "region": "CN"
+        },
+        {
+          "name": "自然资源部",
+          "en": "Ministry of Natural Resources",
+          "url": "https://www.mnr.gov.cn/",
+          "desc": "Natural resources.",
+          "region": "CN"
+        },
+        {
+          "name": "生态环境部",
+          "en": "Ministry of Ecology and Environment",
+          "url": "https://www.mee.gov.cn/",
+          "desc": "Environmental policy.",
+          "region": "CN"
+        },
+        {
+          "name": "住房城乡建设部",
+          "en": "Ministry of Housing and Urban-Rural Development",
+          "url": "https://www.mohurd.gov.cn/",
+          "desc": "Housing and urban construction.",
+          "region": "CN"
+        },
+        {
+          "name": "交通运输部",
+          "en": "Ministry of Transport",
+          "url": "https://www.mot.gov.cn/",
+          "desc": "Transport policy.",
+          "region": "CN"
+        },
+        {
+          "name": "农业农村部",
+          "en": "Ministry of Agriculture and Rural Affairs",
+          "url": "https://www.moa.gov.cn/",
+          "desc": "Agriculture policy.",
+          "region": "CN"
+        },
+        {
+          "name": "商务部",
+          "en": "Ministry of Commerce",
+          "url": "https://www.mofcom.gov.cn/",
+          "desc": "Trade and commerce.",
+          "region": "CN"
+        },
+        {
+          "name": "国家卫生健康委",
+          "en": "National Health Commission",
+          "url": "https://www.nhc.gov.cn/",
+          "desc": "Health policy.",
+          "region": "CN"
+        },
+        {
+          "name": "应急管理部",
+          "en": "Ministry of Emergency Management",
+          "url": "https://www.mem.gov.cn/",
+          "desc": "Emergency management.",
+          "region": "CN"
+        },
+        {
+          "name": "中国人民银行",
+          "en": "People's Bank of China",
+          "url": "http://www.pbc.gov.cn/",
+          "desc": "Central bank.",
+          "region": "CN"
+        },
+        {
+          "name": "海关总署",
+          "en": "General Administration of Customs",
+          "url": "http://www.customs.gov.cn/",
+          "desc": "Customs.",
+          "region": "CN"
+        },
+        {
+          "name": "国家税务总局",
+          "en": "State Taxation Administration",
+          "url": "https://www.chinatax.gov.cn/",
+          "desc": "Tax administration.",
+          "region": "CN"
+        },
+        {
+          "name": "国家市场监督管理总局",
+          "en": "State Administration for Market Regulation",
+          "url": "https://www.samr.gov.cn/",
+          "desc": "Market regulation.",
+          "region": "CN"
+        },
+        {
+          "name": "国家金融监督管理总局",
+          "en": "National Financial Regulatory Administration",
+          "url": "https://www.nfra.gov.cn/",
+          "desc": "Financial regulation.",
+          "region": "CN"
+        },
+        {
+          "name": "中国证监会",
+          "en": "CSRC",
+          "url": "http://www.csrc.gov.cn/",
+          "desc": "Securities regulator.",
+          "region": "CN"
+        },
+        {
+          "name": "国家统计局",
+          "en": "National Bureau of Statistics",
+          "url": "https://www.stats.gov.cn/",
+          "desc": "Statistics.",
+          "region": "CN"
+        },
+        {
+          "name": "国家医保局",
+          "en": "National Healthcare Security Administration",
+          "url": "https://www.nhsa.gov.cn/",
+          "desc": "Medical insurance.",
+          "region": "CN"
+        },
+        {
+          "name": "国家知识产权局",
+          "en": "China National Intellectual Property Administration",
+          "url": "https://www.cnipa.gov.cn/",
+          "desc": "Intellectual property.",
+          "region": "CN"
+        },
+        {
+          "name": "国家药监局",
+          "en": "National Medical Products Administration",
+          "url": "https://www.nmpa.gov.cn/",
+          "desc": "Drug and device regulator.",
+          "region": "CN"
+        },
+        {
+          "name": "国务院国资委",
+          "en": "SASAC",
+          "url": "http://www.sasac.gov.cn/",
+          "desc": "State-owned assets supervision.",
+          "region": "CN"
+        },
+        {
+          "name": "White House",
+          "en": "",
+          "url": "https://www.whitehouse.gov/",
+          "desc": "Executive office of the President.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of State",
+          "en": "",
+          "url": "https://www.state.gov/",
+          "desc": "Foreign affairs.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Defense",
+          "en": "",
+          "url": "https://www.defense.gov/",
+          "desc": "National defense.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of the Treasury",
+          "en": "",
+          "url": "https://home.treasury.gov/",
+          "desc": "Fiscal policy and sanctions.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Commerce",
+          "en": "",
+          "url": "https://www.commerce.gov/",
+          "desc": "Trade and commerce.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Education",
+          "en": "",
+          "url": "https://www.ed.gov/",
+          "desc": "Education policy.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Energy",
+          "en": "",
+          "url": "https://www.energy.gov/",
+          "desc": "Energy policy.",
+          "region": "US"
+        },
+        {
+          "name": "HHS",
+          "en": "Department of Health and Human Services",
+          "url": "https://www.hhs.gov/",
+          "desc": "Health and human services.",
+          "region": "US"
+        },
+        {
+          "name": "FDA",
+          "en": "Food and Drug Administration",
+          "url": "https://www.fda.gov/",
+          "desc": "Food and drug regulator.",
+          "region": "US"
+        },
+        {
+          "name": "CDC",
+          "en": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/",
+          "desc": "Public health.",
+          "region": "US"
+        },
+        {
+          "name": "NIH",
+          "en": "National Institutes of Health",
+          "url": "https://www.nih.gov/",
+          "desc": "Biomedical research.",
+          "region": "US"
+        },
+        {
+          "name": "SEC",
+          "en": "Securities and Exchange Commission",
+          "url": "https://www.sec.gov/",
+          "desc": "Securities regulator.",
+          "region": "US"
+        },
+        {
+          "name": "Federal Reserve",
+          "en": "Federal Reserve System",
+          "url": "https://www.federalreserve.gov/",
+          "desc": "Central bank.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Justice",
+          "en": "",
+          "url": "https://www.justice.gov/",
+          "desc": "Justice and law enforcement.",
+          "region": "US"
+        },
+        {
+          "name": "DHS",
+          "en": "Department of Homeland Security",
+          "url": "https://www.dhs.gov/",
+          "desc": "Homeland security.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of the Interior",
+          "en": "",
+          "url": "https://www.doi.gov/",
+          "desc": "Public lands and resources.",
+          "region": "US"
+        },
+        {
+          "name": "USDA",
+          "en": "U.S. Department of Agriculture",
+          "url": "https://www.usda.gov/",
+          "desc": "Agriculture and food.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Labor",
+          "en": "",
+          "url": "https://www.dol.gov/",
+          "desc": "Labor and employment.",
+          "region": "US"
+        },
+        {
+          "name": "U.S. Department of Veterans Affairs",
+          "en": "",
+          "url": "https://www.va.gov/",
+          "desc": "Veterans services.",
+          "region": "US"
+        },
+        {
+          "name": "EPA",
+          "en": "Environmental Protection Agency",
+          "url": "https://www.epa.gov/",
+          "desc": "Environmental regulation.",
+          "region": "US"
+        },
+        {
+          "name": "NASA",
+          "en": "",
+          "url": "https://www.nasa.gov/",
+          "desc": "Space agency.",
+          "region": "US"
+        },
+        {
+          "name": "NSF",
+          "en": "National Science Foundation",
+          "url": "https://www.nsf.gov/",
+          "desc": "Science funding.",
+          "region": "US"
+        },
+        {
+          "name": "USTR",
+          "en": "Office of the United States Trade Representative",
+          "url": "https://ustr.gov/",
+          "desc": "Trade policy.",
+          "region": "US"
+        },
+        {
+          "name": "FTC",
+          "en": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/",
+          "desc": "Consumer protection and antitrust.",
+          "region": "US"
+        },
+        {
+          "name": "FCC",
+          "en": "Federal Communications Commission",
+          "url": "https://www.fcc.gov/",
+          "desc": "Communications regulator.",
+          "region": "US"
+        },
+        {
+          "name": "SBA",
+          "en": "Small Business Administration",
+          "url": "https://www.sba.gov/",
+          "desc": "Small business support.",
+          "region": "US"
+        }
       ]
     }
   ]
