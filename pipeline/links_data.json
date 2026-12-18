@@ -4,7 +4,7 @@
       "id": "universities",
       "title": "Universities",
       "cn": "中美重要大学",
-      "note": "Major universities in China and the United States.",
+      "note": "Major universities in the United States and China.",
       "items": [
         {"name": "清华大学", "en": "Tsinghua University", "url": "https://www.tsinghua.edu.cn/", "desc": "Science and engineering leader in Beijing.", "region": "CN"},
         {"name": "北京大学", "en": "Peking University", "url": "https://www.pku.edu.cn/", "desc": "Comprehensive university in Beijing.", "region": "CN"},
@@ -179,7 +179,7 @@
       "id": "hospitals",
       "title": "Major hospitals",
       "cn": "主要医院",
-      "note": "Leading hospitals in China and the United States.",
+      "note": "Leading hospitals in the United States and China.",
       "items": [
         {"name": "北京协和医院", "en": "Peking Union Medical College Hospital", "url": "https://www.pumch.cn/", "desc": "Top hospital in Beijing.", "region": "CN"},
         {"name": "四川大学华西医院", "en": "West China Hospital, Sichuan University", "url": "https://www.wchscu.cn/", "desc": "Large hospital in Chengdu.", "region": "CN"},
@@ -224,7 +224,7 @@
       "id": "government",
       "title": "Government",
       "cn": "主要政府部门",
-      "note": "Central government departments and regulators in China and the United States.",
+      "note": "Central government departments and regulators in the United States and China.",
       "items": [
         {"name": "中国政府网", "en": "China Government Portal", "url": "https://www.gov.cn/", "desc": "Central government portal.", "region": "CN"},
         {"name": "外交部", "en": "Ministry of Foreign Affairs", "url": "https://www.mfa.gov.cn/", "desc": "Foreign affairs.", "region": "CN"},

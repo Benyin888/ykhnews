@@ -21,7 +21,7 @@ sys.path.insert(0, HERE)
 
 from render import TEMPLATE  # noqa: E402
 
-REGION_LABELS = [("CN", "China · 中国"), ("US", "United States · 美国")]
+REGION_LABELS = [("US", "United States · 美国"), ("CN", "China · 中国")]
 
 FILTER_JS = """
 <script>
@@ -131,19 +131,19 @@ def main():
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Sortwater Directory",
-        "description": "Curated directory of major universities, journals, paper databases, research institutions, hospitals and government agencies in China and the United States.",
+        "description": "Curated directory of major universities, journals, paper databases, research institutions, hospitals and government agencies in the United States and China.",
         "inLanguage": "en-US",
     }, ensure_ascii=False).replace("</", "<\\/")
 
     page = TEMPLATE.format(
         title="Directory",
-        desc="Curated directory of major universities, journals, paper search portals, research institutions, hospitals and government agencies in China and the United States.",
+        desc="Curated directory of major universities, journals, paper search portals, research institutions, hospitals and government agencies in the United States and China.",
         canonical="/directory", jsonld=jsonld, body_class="page-directory",
         tech_active="", bio_active="", markets_active="", trending_active="",
         videos_active="", directory_active=' class="is-active"',
         kicker="Useful links · China &amp; U.S.",
         heading="Directory",
-        sub="Hand-picked links: universities, journals, paper search, research institutions, hospitals and government agencies in China and the U.S.",
+        sub="Hand-picked links: universities, journals, paper search, research institutions, hospitals and government agencies in the United States and China.",
         note="A static, hand-picked directory — no automated fetching. Every link opens the official external website in a new tab.",
         date="%s · %d links" % (datetime.now(timezone.utc).strftime("%Y-%m-%d"), total),
         body=body,
