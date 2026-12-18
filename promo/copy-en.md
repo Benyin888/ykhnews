@@ -121,7 +121,7 @@ News, sorted. Headlines from 35 outlets grouped by story. Built by @yourhandle.
 ### Image alt text
 
 ```text
-Sortwater logo and the tagline "News, Sorted" on a cream background, with the words News, Tech, Markets, Trending and Bio along the bottom.
+Sortwater logo and the tagline "News, Sorted" on a cream background, with the words News, Videos, Tech, Markets, Trending, Bio and Directory along the bottom.
 ```
 
 ### Do / don't

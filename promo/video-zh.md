@@ -159,7 +159,7 @@ Sortwater 把 35 家英文媒体源的头条按事件并排展示，
 | 数字 | 来源 | 备注 |
 |---|---|---|
 | 35 家媒体源 | 线上 `/api/stories` → `stats.sourcesOk` / `sourcesTotal` | 若某次抓取失败个别源会掉线；片上写"35 家媒体源"是配置数 |
-| 7 个频道 | 导航：News · Tech · Markets · Trending · Videos · Bio · Directory | — |
+| 7 个频道 | 导航：News · Videos · Tech · Markets · Trending · Bio · Directory | — |
 | 60 秒 | Markets 顶部行情条前端刷新间隔 | 后端另有约 60 秒缓存 |
 | 638 条网址 | Directory 当前链接总数（15 个分类） | 改 `pipeline/links_data.json` 后数字会变，需要同步改文案/重生成视频 |
 | 7 天 | Tech / Bio 保留天数（`build_all.py --sections --days 7`） | 由构建参数决定 |

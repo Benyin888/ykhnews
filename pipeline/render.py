@@ -78,10 +78,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <nav class="nav">
   <a href="/">News</a>
+  <a href="/videos"{videos_active}>Videos</a>
   <a href="/tech"{tech_active}>Tech</a>
   <a href="/markets"{markets_active}>Markets</a>
   <a href="/trending"{trending_active}>Trending</a>
-  <a href="/videos"{videos_active}>Videos</a>
   <a href="/bio"{bio_active}>Bio</a>
   <a href="/directory"{directory_active}>Directory</a>
 </nav>
