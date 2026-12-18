@@ -75,7 +75,7 @@ def build(out_dir, min_sources=3, force=False, site_url=""):
     with open(os.path.join(out_dir, ".nojekyll"), "w", encoding="utf-8") as fh:
         fh.write("")
 
-    robots = "User-agent: *\nAllow: /\nDisallow: /api/\n"
+    robots = "User-agent: *\nAllow: /\nDisallow: /api/\nAllow: /api/stories\n"
     if site_url:
         robots += "\nSitemap: %s/sitemap.xml\n" % site_url
     with open(os.path.join(out_dir, "robots.txt"), "w", encoding="utf-8") as fh:
@@ -83,8 +83,9 @@ def build(out_dir, min_sources=3, force=False, site_url=""):
 
     if site_url:
         lastmod = data.get("generatedAt", "")
-        pages = [("/", "1.0", "hourly", lastmod), ("/tech.html", "0.8", "daily", ""),
-                 ("/bio.html", "0.8", "daily", ""), ("/markets.html", "0.9", "hourly", ""), ("/trending.html", "0.9", "hourly", "")]
+        pages = [("/", "1.0", "hourly", lastmod), ("/tech", "0.8", "daily", ""),
+                 ("/bio", "0.8", "daily", ""), ("/markets", "0.9", "hourly", ""),
+                 ("/trending", "0.9", "hourly", ""), ("/videos", "0.9", "hourly", "")]
         parts = ['<?xml version="1.0" encoding="UTF-8"?>',
                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         for p, prio, freq, lm in pages:

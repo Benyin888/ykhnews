@@ -585,7 +585,7 @@ def main():
     }, ensure_ascii=False).replace("</", "<\\/")
     html = TEMPLATE.format(
         title="Markets", desc="Stocks, rates, futures, options and regulation from U.S. and Chinese financial sites.",
-        canonical="markets.html", jsonld=jsonld, body_class="page-markets",
+        canonical="/markets", jsonld=jsonld, body_class="page-markets",
         tech_active="", bio_active="", markets_active=' class="is-active"', trending_active="", videos_active="",
         kicker="Securities &amp; Regulation", heading="Markets",
         sub="U.S. + China markets — stocks, rates, futures & options, regulation; titles in their original language.",

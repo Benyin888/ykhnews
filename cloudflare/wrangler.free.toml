@@ -19,7 +19,8 @@ workers_dev = true
 [assets]
 directory = "../static"
 binding = "ASSETS"
-run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/markets.html", "/trending.html", "/videos.html", "/", "/index.html", "/tech.html", "/bio.html"]
+html_handling = "auto-trailing-slash"
+run_worker_first = ["/api/*", "/sitemap.xml", "/robots.txt", "/feed.xml", "/", "/index.html", "/tech", "/tech.html", "/bio", "/bio.html", "/markets", "/markets.html", "/trending", "/trending.html", "/videos", "/videos.html"]
 
 [[kv_namespaces]]
 binding = "SORTWATER"

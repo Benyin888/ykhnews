@@ -220,7 +220,7 @@ def render_page(items, most, now, e):
     return TEMPLATE.format(
         title="Videos",
         desc="Popular videos from YouTube's U.S., UK, Canada, Australia, Ireland and New Zealand charts, ranked by views and comments.",
-        canonical="videos.html", jsonld=jsonld, body_class="page-videos",
+        canonical="/videos", jsonld=jsonld, body_class="page-videos",
         tech_active="", bio_active="", markets_active="", trending_active="",
         videos_active=' class="is-active"',
         kicker="Popular video · U.S. / UK / Canada / Australia / Ireland / New Zealand",
@@ -241,7 +241,7 @@ def placeholder_page(e):
     return TEMPLATE.format(
         title="Videos",
         desc="Popular videos from YouTube's U.S., UK, Canada, Australia, Ireland and New Zealand charts.",
-        canonical="videos.html",
+        canonical="/videos",
         jsonld='{"@context":"https://schema.org","@type":"CollectionPage","name":"Sortwater Videos","inLanguage":"en-US"}',
         body_class="page-videos", tech_active="", bio_active="", markets_active="",
         trending_active="", videos_active=' class="is-active"',

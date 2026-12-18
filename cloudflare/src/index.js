@@ -11,6 +11,23 @@ const MARKETS_KEY = 'markets_html';
 const TRENDING_KEY = 'trending_html';
 const VIDEOS_KEY = 'videos_html';
 
+// 旧的 .html 地址统一 301 到无扩展名的规范地址
+const LEGACY_HTML_PATHS = {
+  '/index.html': '/',
+  '/tech.html': '/tech',
+  '/bio.html': '/bio',
+  '/markets.html': '/markets',
+  '/trending.html': '/trending',
+  '/videos.html': '/videos',
+};
+
+// 这些栏目页从 KV 读最新 HTML（无扩展名路径）
+const KV_HTML_PAGES = {
+  '/markets': MARKETS_KEY,
+  '/trending': TRENDING_KEY,
+  '/videos': VIDEOS_KEY,
+};
+
 // 顶部行情条/1 分钟刷新：与 markets_build.py 的 QUOTE_SYMBOLS 保持一致
 const QUOTE_SYMBOLS = [
   ['.DJI', 'DJIA'], ['.SPX', 'S&P 500'], ['.IXIC', 'NASDAQ'], ['.VIX', 'VIX'],
@@ -84,16 +101,21 @@ function xmlEsc(s) {
 function htmlWithSeo(html, url) {
   if (!html || html.indexOf('</head>') === -1) return html;
   const origin = url.origin;
-  html = html.replace(/<link rel="canonical" href="([^"]*)"/, function (m, href) {
-    let abs = href;
-    try { abs = new URL(href, origin + '/').href; } catch (_) {}
-    return '<link rel="canonical" href="' + abs + '"';
-  });
+  const pagePath = (url.pathname === '/' || url.pathname === '/index.html')
+    ? '/'
+    : url.pathname.replace(/\.html$/, '');
+  const canonical = origin + pagePath;
+  const canonicalTag = '<link rel="canonical" href="' + canonical + '" />';
+  if (/<link rel="canonical"[^>]*>/.test(html)) {
+    html = html.replace(/<link rel="canonical"[^>]*>/, canonicalTag);
+  } else {
+    html = html.replace('</head>', '  ' + canonicalTag + '\n</head>');
+  }
+  const ogUrlTag = '<meta property="og:url" content="' + canonical + '" />';
   if (html.indexOf('property="og:url"') === -1) {
-    const pagePath = (url.pathname === '/' || url.pathname === '/index.html') ? '/' : url.pathname;
-    html = html.replace('<meta property="og:site_name" content="Sortwater" />',
-      '<meta property="og:site_name" content="Sortwater" />\n'
-      + '<meta property="og:url" content="' + origin + pagePath + '" />');
+    html = html.replace('</head>', '  ' + ogUrlTag + '\n</head>');
+  } else {
+    html = html.replace(/<meta property="og:url" content="[^"]*"\s*\/?>/, ogUrlTag);
   }
   html = html.replace(/content="og-image\.png"/g, 'content="' + origin + '/og-image.png"');
   html = html.replace(/href="apple-touch-icon\.png"/g, 'href="' + origin + '/apple-touch-icon.png"');
@@ -150,6 +172,13 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
+    // 旧 .html 地址 301 到无扩展名版本（保留查询参数）
+    if (Object.prototype.hasOwnProperty.call(LEGACY_HTML_PATHS, url.pathname)) {
+      const target = new URL(url);
+      target.pathname = LEGACY_HTML_PATHS[url.pathname];
+      return Response.redirect(target.toString(), 301);
+    }
+
     if (url.pathname === '/api/stories') {
       const raw = await env.SORTWATER.get(SNAPSHOT_KEY);
       if (!raw) {
@@ -175,7 +204,7 @@ export default {
 
     // ---- SEO 端点：用请求的 origin 拼绝对地址，以后换域名也不用改代码 ----
     if (url.pathname === '/robots.txt') {
-      const body = 'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ' + url.origin + '/sitemap.xml\n';
+      const body = 'User-agent: *\nAllow: /\nDisallow: /api/\nAllow: /api/stories\n\nSitemap: ' + url.origin + '/sitemap.xml\n';
       return text(body, 'text/plain; charset=utf-8', 'public, max-age=3600');
     }
 
@@ -190,11 +219,11 @@ export default {
       }
       const pages = [
         ['/', '1.0', 'hourly', lastmod],
-        ['/tech.html', '0.8', 'daily', ''],
-        ['/bio.html', '0.8', 'daily', ''],
-        ['/markets.html', '0.9', 'hourly', ''],
-        ['/trending.html', '0.9', 'hourly', ''],
-        ['/videos.html', '0.9', 'hourly', ''],
+        ['/tech', '0.8', 'daily', ''],
+        ['/bio', '0.8', 'daily', ''],
+        ['/markets', '0.9', 'hourly', ''],
+        ['/trending', '0.9', 'hourly', ''],
+        ['/videos', '0.9', 'hourly', ''],
       ];
       const body = '<?xml version="1.0" encoding="UTF-8"?>\n'
         + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -246,42 +275,9 @@ export default {
       });
     }
 
-    // /trending.html：优先返回 KV 里最新的热搜页
-    if (url.pathname === '/trending.html') {
-      const raw = await env.SORTWATER.get(TRENDING_KEY);
-      if (raw) {
-        return new Response(htmlWithSeo(raw, url), {
-          headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=120' },
-        });
-      }
-      const asset = await env.ASSETS.fetch(request);
-      if ((asset.headers.get('content-type') || '').indexOf('text/html') === -1) return asset;
-      return new Response(htmlWithSeo(await asset.text(), url), {
-        headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=120' },
-      });
-    }
-
-    // /markets.html：优先返回 KV 里最新的日报（每 10 分钟刷新），没有就回退到静态文件
-    if (url.pathname === '/markets.html') {
-      const raw = await env.SORTWATER.get(MARKETS_KEY);
-      if (raw) {
-        return new Response(htmlWithSeo(raw, url), {
-          headers: {
-            'content-type': 'text/html; charset=utf-8',
-            'cache-control': 'public, max-age=120',
-          },
-        });
-      }
-      const asset = await env.ASSETS.fetch(request);
-      if ((asset.headers.get('content-type') || '').indexOf('text/html') === -1) return asset;
-      return new Response(htmlWithSeo(await asset.text(), url), {
-        headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=120' },
-      });
-    }
-
-    // /videos.html：优先返回 KV 里最新的热门视频页
-    if (url.pathname === '/videos.html') {
-      const raw = await env.SORTWATER.get(VIDEOS_KEY);
+    // 栏目页（无扩展名）：优先返回 KV 里最新的 HTML，没有就回退到静态文件
+    if (Object.prototype.hasOwnProperty.call(KV_HTML_PAGES, url.pathname)) {
+      const raw = await env.SORTWATER.get(KV_HTML_PAGES[url.pathname]);
       if (raw) {
         return new Response(htmlWithSeo(raw, url), {
           headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=120' },
@@ -295,7 +291,7 @@ export default {
     }
 
     // 静态栏目页：让 canonical / og:url / og:image 变成绝对地址
-    const htmlPaths = ['/', '/index.html', '/tech.html', '/bio.html'];
+    const htmlPaths = ['/', '/tech', '/bio'];
     if ((request.method === 'GET' || request.method === 'HEAD') && htmlPaths.indexOf(url.pathname) !== -1) {
       const asset = await env.ASSETS.fetch(request);
       if ((asset.headers.get('content-type') || '').indexOf('text/html') === -1) return asset;
