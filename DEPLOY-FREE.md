@@ -283,13 +283,14 @@ Actions 页 → 左栏 **Sortwater · News + Markets + Trending** → **Run work
 | URL | 内容 |
 |---|---|
 | /robots.txt | Allow: /，禁止 /api/，并指向 sitemap |
-| /sitemap.xml | 六个页面（首页 / tech / bio / markets / trending / videos），首页带 lastmod（新闻快照时间） |
+| /sitemap.xml | 七个页面（/、/tech、/bio、/markets、/trending、/videos、/directory），首页带 lastmod（新闻快照时间） |
 | /feed.xml | 最新 40 条头条的 RSS（浏览器里可以直接订阅） |
 | /markets.html | 证券栏目（KV markets_html 优先，静态文件兜底） |
 | /trending.html | 热搜栏目（KV `trending_html` 优先，静态文件兜底） |
-| /videos.html | 热门视频栏目（KV `videos_html` 优先，静态文件兜底；需要 YOUTUBE_API_KEY） |
+| /videos | 热门视频栏目（KV `videos_html` 优先，静态文件兜底；需要 YOUTUBE_API_KEY） |
+| /directory | 网址导航（纯静态，无定时任务；`pipeline/links_build.py` 生成） |
 
-六个页面的 <head> 里也都补齐了：description、canonical、Open Graph、Twitter Card、JSON-LD
+七个页面的 <head> 里也都补齐了：description、canonical、Open Graph、Twitter Card、JSON-LD
 （首页是 WebSite，Tech/Bio 是 ItemList，列出该页条目）、以及 <link rel="alternate" type="application/rss+xml">。
 Tech/Bio 是服务端渲染的，爬虫能直接读到 25 条 / 20 条标题；首页的新闻列表是前端 JS 拉取渲染的
 （Google 会执行 JS，Bing 的支持弱一些）。

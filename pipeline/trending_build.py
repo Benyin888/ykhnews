@@ -465,7 +465,7 @@ def main():
     html = TEMPLATE.format(
         title="Trending", desc="What is being searched right now across Weibo, Baidu, Toutiao, Douyin, Bilibili, Google Trends and Hacker News.",
         canonical="/trending", jsonld=jsonld, body_class="page-trending",
-        tech_active="", bio_active="", markets_active="", trending_active=' class="is-active"', videos_active="",
+        tech_active="", bio_active="", markets_active="", trending_active=' class="is-active"', videos_active="", directory_active="",
         kicker="Hot lists · China & U.S.", heading="Trending",
         sub="Weibo Hot Search on top (two columns), other Chinese lists merged below, "
             "English lists in one column. Updated every 10 minutes; kept 3 days.",

@@ -139,6 +139,12 @@ def do_videos():
     sync_local(["videos.html", "videos.js"])
 
 
+def do_directory():
+    """Directory（网址导航）：静态精选链接页，没有定时任务。"""
+    run([sys.executable, os.path.join(PIPELINE, "links_build.py")], ROOT, "Directory page")
+    sync_local(["directory.html"])
+
+
 def do_sections(days):
     """Tech + Bio：两条管线各在自己的工作目录里跑，再统一渲染成本站页面。"""
     tech_dir = os.path.join(WORK, "tech")
@@ -176,13 +182,14 @@ def main():
     ap.add_argument("--markets", action="store_true", help="Markets（证券）→ static/markets.html + KV")
     ap.add_argument("--trending", action="store_true", help="Trending（热搜）→ static/trending.html + KV")
     ap.add_argument("--videos", action="store_true", help="Videos（热门视频）→ static/videos.html + KV")
+    ap.add_argument("--directory", action="store_true", help="Directory（网址导航）→ static/directory.html（静态）")
     ap.add_argument("--sections", action="store_true", help="Tech/Bio 日报 → static/*.html")
     ap.add_argument("--all", action="store_true", help="全都跑")
     ap.add_argument("--days", default="7", help="Tech/Bio 的回溯天数，默认 7")
     args = ap.parse_args()
 
     if not (args.news or args.markets or args.trending or args.videos
-            or args.sections or args.all):
+            or args.directory or args.sections or args.all):
         ap.print_help()
         return 2
 
@@ -195,6 +202,8 @@ def main():
         do_trending()
     if args.videos or args.all:
         do_videos()
+    if args.directory or args.all:
+        do_directory()
     if args.sections or args.all:
         do_sections(args.days)
 

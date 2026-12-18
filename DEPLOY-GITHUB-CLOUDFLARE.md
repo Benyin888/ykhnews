@@ -229,10 +229,11 @@ https://sortwater.<你的子域>.workers.dev
 | 检查 | 方法 | 预期 |
 |---|---|---|
 | 首页 | 打开 `/` | 新闻卡片出来，每条标题点开是原站（不是 Google 中转） |
-| 六个栏目 | 点导航 | News · Tech · Markets · Trending · Videos · Bio 都正常 |
+| 七个栏目 | 点导航 | News · Tech · Markets · Trending · Videos · Bio · Directory 都正常 |
 | 行情条 | Markets 页顶部 | 13 项行情（DJIA / S&P 500 / NASDAQ / VIX / US 10-YR / OIL / GOLD / SOYBEAN / BITCOIN / SHANGHAI / SHENZHEN / HANG SENG / USD/CNY） |
 | 行情自动刷新 | F12 → Network | 每 60 秒请求一次 `/api/quotes`，页面数值原地变化 |
 | Videos | 点导航 Videos | 卡片有缩略图、播放量、评论数、地区；点卡片原地播放 |
+| Directory | 点导航 Directory | 6 个分类、200+ 条外链；搜索框能过滤；点开是各官网 |
 | 健康检查 | 打开 `/api/health` | `{"ok":true,"ready":true}` |
 | sitemap | 打开 `/sitemap.xml` | 5 个 URL，绝对地址 |
 | robots | 打开 `/robots.txt` | 有 `Sitemap: https://…/sitemap.xml` |
@@ -308,6 +309,7 @@ Cloudflare 控制台 → **Workers & Pages** → `sortwater` → **Settings** �
 |---|---|
 | 新闻源 `sources.py` / Markets 源 `pipeline/markets_build.py` / Trending 源 `pipeline/trending_build.py` | push 后等下一次 10 分钟任务，或手动跑一次该工作流 |
 | Videos 源 / 过滤 / 权重 `pipeline/videos_build.py`（保留天数 `KEEP_DAYS`） | push 后等下一次 30 分钟任务，或手动跑「Sortwater · Videos」 |
+| Directory 链接 `pipeline/links_data.json` | `python build_all.py --directory`（或 `pipeline/links_build.py`）→ 再跑「部署 Worker（免费版）」 |
 | Tech/Bio 算法（在 `pipeline/tech_build.py`、`bio_build.py`） | 等每小时任务，或手动跑「Sortwater · Tech / Bio」 |
 | 样式 `static/style.css`、图片、`static/index.html`、`pipeline/render.py` | 「部署 Worker（免费版）」手动跑一次，或等每小时 Tech/Bio 部署 |
 | Worker 代码 `cloudflare/src/*` | 「部署 Worker（免费版）」或等每小时部署（里面会 `wrangler deploy`） |
