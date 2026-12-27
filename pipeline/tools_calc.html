@@ -1,0 +1,257 @@
+<section class="dirlink" id="calculators">
+  <h2>Calculators<span class="cn">站内计算器</span></h2>
+  <p class="note">Free quick calculators that run in your browser. Nothing is sent to a server.</p>
+  <div class="calcgrid">
+
+    <div class="calc" data-calc="bmi" id="bmi">
+      <h3>BMI</h3>
+      <p class="calc-note">Body mass index, US or metric units.</p>
+      <div class="cf">
+        <label>Units
+          <select data-k="units">
+            <option value="us">US (ft / in, lb)</option>
+            <option value="metric">Metric (cm, kg)</option>
+          </select>
+        </label>
+        <div class="cf-row us">
+          <label>Height (ft, in)
+            <span class="cf-pair">
+              <input data-k="ft" type="number" step="0.1" min="0" placeholder="ft">
+              <input data-k="in" type="number" step="0.1" min="0" placeholder="in">
+            </span>
+          </label>
+          <label>Weight (lb)<input data-k="lb" type="number" step="0.1" min="0" placeholder="lb"></label>
+        </div>
+        <div class="cf-row metric" hidden>
+          <label>Height (cm)<input data-k="cm" type="number" step="0.1" min="0" placeholder="cm"></label>
+          <label>Weight (kg)<input data-k="kg" type="number" step="0.1" min="0" placeholder="kg"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter your height and weight.</div>
+    </div>
+
+    <div class="calc" data-calc="calories" id="calories">
+      <h3>Calories &amp; BMR</h3>
+      <p class="calc-note">Daily energy needs (Mifflin–St Jeor).</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Units
+            <select data-k="units">
+              <option value="us">US (ft / in, lb)</option>
+              <option value="metric">Metric (cm, kg)</option>
+            </select>
+          </label>
+          <label>Sex
+            <select data-k="sex">
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </label>
+        </div>
+        <div class="cf-row">
+          <label>Age<input data-k="age" type="number" min="0" step="1" placeholder="years"></label>
+          <label>Activity
+            <select data-k="act">
+              <option value="1.2">Sedentary</option>
+              <option value="1.375">Light (1–3 days)</option>
+              <option value="1.55" selected>Moderate (3–5 days)</option>
+              <option value="1.725">Active (6–7 days)</option>
+              <option value="1.9">Very active</option>
+            </select>
+          </label>
+        </div>
+        <div class="cf-row us">
+          <label>Height (ft, in)
+            <span class="cf-pair">
+              <input data-k="ft" type="number" step="0.1" min="0" placeholder="ft">
+              <input data-k="in" type="number" step="0.1" min="0" placeholder="in">
+            </span>
+          </label>
+          <label>Weight (lb)<input data-k="lb" type="number" step="0.1" min="0" placeholder="lb"></label>
+        </div>
+        <div class="cf-row metric" hidden>
+          <label>Height (cm)<input data-k="cm" type="number" step="0.1" min="0" placeholder="cm"></label>
+          <label>Weight (kg)<input data-k="kg" type="number" step="0.1" min="0" placeholder="kg"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter age, height and weight.</div>
+    </div>
+
+    <div class="calc" data-calc="mortgage" id="mortgage">
+      <h3>Mortgage / loan</h3>
+      <p class="calc-note">Monthly principal &amp; interest; excludes taxes, insurance and fees.</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Home price or loan ($)<input data-k="price" type="number" min="0" step="1000" placeholder="350000"></label>
+          <label>Down payment (%)<input data-k="down" type="number" min="0" max="100" step="1" value="20" placeholder="20"></label>
+        </div>
+        <div class="cf-row">
+          <label>Interest rate (%)<input data-k="rate" type="number" min="0" step="0.01" placeholder="6.5"></label>
+          <label>Term (years)<input data-k="years" type="number" min="1" step="1" value="30" placeholder="30"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter price, rate and term.</div>
+    </div>
+
+    <div class="calc" data-calc="compound" id="compound">
+      <h3>Compound interest</h3>
+      <p class="calc-note">Monthly compounding; contributions at month end.</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Starting amount ($)<input data-k="principal" type="number" min="0" step="100" placeholder="10000"></label>
+          <label>Annual return (%)<input data-k="rate" type="number" step="0.01" placeholder="7"></label>
+        </div>
+        <div class="cf-row">
+          <label>Years<input data-k="years" type="number" min="0" step="1" placeholder="20"></label>
+          <label>Monthly contribution ($)<input data-k="contrib" type="number" min="0" step="10" placeholder="0"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter an amount and a time period.</div>
+    </div>
+
+    <div class="calc" data-calc="unit" id="unit">
+      <h3>Unit converter</h3>
+      <p class="calc-note">Length, weight, temperature and cooking volumes.</p>
+      <div class="cf">
+        <label>Category
+          <select data-k="cat">
+            <option value="length">Length</option>
+            <option value="weight">Weight</option>
+            <option value="temp">Temperature</option>
+            <option value="volume">Volume (US cooking)</option>
+          </select>
+        </label>
+        <label>Value<input data-k="val" type="number" step="any" value="1"></label>
+        <div class="cf-row">
+          <label>From<select data-k="from"></select></label>
+          <label>To<select data-k="to"></select></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Choose units to convert.</div>
+    </div>
+
+    <div class="calc" data-calc="datediff" id="datediff">
+      <h3>Date difference</h3>
+      <p class="calc-note">Days between two dates, plus weekdays.</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Start date<input data-k="start" type="date"></label>
+          <label>End date<input data-k="end" type="date"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Pick two dates.</div>
+    </div>
+
+    <div class="calc" data-calc="percent" id="percent">
+      <h3>Percentage</h3>
+      <p class="calc-note">Percent of a number, share, or percent change.</p>
+      <div class="cf">
+        <label>Mode
+          <select data-k="mode">
+            <option value="pct">X% of Y</option>
+            <option value="is">X is what % of Y</option>
+            <option value="change">% change from X to Y</option>
+          </select>
+        </label>
+        <div class="cf-row">
+          <label><span data-k="aLabel">Percent (%)</span><input data-k="a" type="number" step="any" placeholder="X"></label>
+          <label><span data-k="bLabel">Number</span><input data-k="b" type="number" step="any" placeholder="Y"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter two values.</div>
+    </div>
+
+    <div class="calc" data-calc="tip" id="tip">
+      <h3>Tip &amp; split</h3>
+      <p class="calc-note">Tip, total and per-person share.</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Bill ($)<input data-k="bill" type="number" min="0" step="0.01" placeholder="80"></label>
+          <label>Tip (%)<input data-k="tip" type="number" min="0" step="0.5" value="18" placeholder="18"></label>
+        </div>
+        <label>People<input data-k="people" type="number" min="1" step="1" value="2" placeholder="2"></label>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter bill, tip and people.</div>
+    </div>
+
+    <div class="calc" data-calc="salestax" id="salestax">
+      <h3>Sales tax</h3>
+      <p class="calc-note">Tax and total from a price and rate.</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Price ($)<input data-k="price" type="number" min="0" step="0.01" placeholder="100"></label>
+          <label>Tax rate (%)<input data-k="rate" type="number" min="0" step="0.01" placeholder="8.25"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter price and tax rate.</div>
+    </div>
+
+    <div class="calc" data-calc="gpa" id="gpa">
+      <h3>GPA</h3>
+      <p class="calc-note">4.0 scale, weighted by credits.</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Course 1 grade
+            <select data-k="g1"><option value="">—</option><option value="4">A</option><option value="3.7">A-</option><option value="3.3">B+</option><option value="3">B</option><option value="2.7">B-</option><option value="2.3">C+</option><option value="2">C</option><option value="1.7">C-</option><option value="1.3">D+</option><option value="1">D</option><option value="0">F</option></select>
+          </label>
+          <label>Credits<input data-k="c1" type="number" min="0" step="0.5" placeholder="3"></label>
+        </div>
+        <div class="cf-row">
+          <label>Course 2 grade
+            <select data-k="g2"><option value="">—</option><option value="4">A</option><option value="3.7">A-</option><option value="3.3">B+</option><option value="3">B</option><option value="2.7">B-</option><option value="2.3">C+</option><option value="2">C</option><option value="1.7">C-</option><option value="1.3">D+</option><option value="1">D</option><option value="0">F</option></select>
+          </label>
+          <label>Credits<input data-k="c2" type="number" min="0" step="0.5" placeholder="3"></label>
+        </div>
+        <div class="cf-row">
+          <label>Course 3 grade
+            <select data-k="g3"><option value="">—</option><option value="4">A</option><option value="3.7">A-</option><option value="3.3">B+</option><option value="3">B</option><option value="2.7">B-</option><option value="2.3">C+</option><option value="2">C</option><option value="1.7">C-</option><option value="1.3">D+</option><option value="1">D</option><option value="0">F</option></select>
+          </label>
+          <label>Credits<input data-k="c3" type="number" min="0" step="0.5" placeholder="3"></label>
+        </div>
+        <div class="cf-row">
+          <label>Course 4 grade
+            <select data-k="g4"><option value="">—</option><option value="4">A</option><option value="3.7">A-</option><option value="3.3">B+</option><option value="3">B</option><option value="2.7">B-</option><option value="2.3">C+</option><option value="2">C</option><option value="1.7">C-</option><option value="1.3">D+</option><option value="1">D</option><option value="0">F</option></select>
+          </label>
+          <label>Credits<input data-k="c4" type="number" min="0" step="0.5" placeholder="3"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Pick grades and enter credits.</div>
+    </div>
+
+    <div class="calc" data-calc="salary" id="salary">
+      <h3>Salary converter</h3>
+      <p class="calc-note">Hourly ↔ annual, before tax.</p>
+      <div class="cf">
+        <label>Mode
+          <select data-k="mode">
+            <option value="h2a">Hourly → annual</option>
+            <option value="a2h">Annual → hourly</option>
+          </select>
+        </label>
+        <div class="cf-row">
+          <label>Amount ($)<input data-k="amount" type="number" min="0" step="0.01" placeholder="25"></label>
+          <label>Hours per week<input data-k="hweek" type="number" min="1" step="0.5" value="40"></label>
+        </div>
+        <label>Weeks per year<input data-k="wyear" type="number" min="1" max="52" step="1" value="52"></label>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Enter an amount.</div>
+    </div>
+
+    <div class="calc" data-calc="hours" id="hours">
+      <h3>Time between</h3>
+      <p class="calc-note">Hours worked; overnight shifts roll over.</p>
+      <div class="cf">
+        <div class="cf-row">
+          <label>Start time<input data-k="start" type="time"></label>
+          <label>End time<input data-k="end" type="time"></label>
+        </div>
+        <div class="cf-row">
+          <label>Break (minutes)<input data-k="brk" type="number" min="0" step="5" value="0"></label>
+          <label>Hourly rate ($, optional)<input data-k="rate" type="number" min="0" step="0.01" placeholder="20"></label>
+        </div>
+      </div>
+      <div class="calc-res" data-out aria-live="polite">Pick start and end times.</div>
+    </div>
+
+  </div>
+</section>

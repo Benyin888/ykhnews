@@ -1,7 +1,7 @@
 # Sortwater · 美国新闻聚合
 
 把美国三十多个新闻网站的头条抓到一处：同一件事的多家报道并排展示，
-点任意标题直接跳回原网站。另有 Tech 和 Bio 两个栏目（每小时重建一次）。
+点任意标题直接跳回原网站。另有 Tech、Bio、Markets、Trending、Videos、Directory、Tools 栏目。
 
 **这个文件夹是「发布用」的那份** —— 要推到 GitHub、部署到 Cloudflare 的就是它。
 部署仓库：**https://github.com/Benyin888/ykhnews**。
@@ -26,6 +26,8 @@ build_all.py --markets     # 中美金融媒体 + 监管 + 期货/期权 → sta
 build_all.py --trending    # 微博/百度/头条/抖音/B站/Google Trends/HN 热榜 → KV（状态保留 3 天）
 build_all.py --videos      # YouTube 英语 6 区热门视频 → KV（累积保留 3 天，需要 YOUTUBE_API_KEY）
 build_all.py --sections    # Tech + Bio 两套管线 → 渲染 static/tech.html、bio.html（约 2 分钟）
+build_all.py --directory   # Directory（静态网址导航，15 类 638 条外链）
+build_all.py --tools       # Tools（12 个站内计算器 + 105 条常用工具外链，静态）
 build_all.py --all         # 全都跑
 ```
 
@@ -37,6 +39,7 @@ build_all.py --all         # 全都跑
 | Videos | `pipeline/videos_build.py`（YouTube Data API 英语 6 区热门榜，过滤新闻政治 / Shorts，点卡片嵌入播放） | 每 30 分钟 |
 | Tech | `pipeline/tech_build.py`（29 个 RSS + 15 个 Google News 查询 + HN 热度） | 每小时 |
 | Bio | `pipeline/bio_build.py`（22 个源 + arXiv + FDA + SEC Form D） | 每小时 |
+| Tools | `pipeline/tools_build.py`（12 个浏览器内计算器 + 105 条精选工具外链） | 无定时任务（纯静态） |
 
 Tech/Bio 两个脚本是从 `D:\chuanqi\tech-front`、`D:\chuanqi\bio-tech` **原样复制**过来的，
 采集和排序算法一行没改，只是换了运行目录（各自写自己的 `pipeline/work/*/out/`）。
@@ -58,6 +61,8 @@ X（Twitter）的趋势没有免登录接口，英文侧用 Google Trends US + H
 **Directory（网址导航）**：静态精选链接页，15 个分类、638 条链接 —— 中美大学（美国 101 含常春藤/文理学院、中国 164 含全部 985 + 各省重点）、留学与大学排名、重要期刊、论文查询入口、生命科学数据库、
 重点科研机构、主要医院、数据与统计、金融数据与申报、科技与 AI 实验室、智库、法律与法院、专利与标准、政府部门、国际组织；支持页面内搜索过滤，全部外链官网。**没有任何定时任务**，
 改 `pipeline/links_data.json` 后运行 `python build_all.py --directory`（或 `python pipeline/links_build.py`）重新生成。
+
+**Tools（工具）**：纯静态页，12 个**浏览器内计算器**（BMI、BMR/每日热量、房贷/贷款、复利、单位换算、日期差、百分比、小费/AA、销售税、GPA、时薪↔年薪、工时）+ 9 个分类、105 条欧美常用工具外链（计算器、钱/税、时间、写作/学习、文件/图片、网络/安全、出行/天气/快递、参考/查证、日常/课堂）。计算器逻辑在 `pipeline/tools_calc.js`（纯函数，前端运行，不上传数据），外链在 `pipeline/tools_data.json`；改完运行 `python build_all.py --tools` 重新生成。**没有定时任务，也不用 KV**。
 
 ---
 

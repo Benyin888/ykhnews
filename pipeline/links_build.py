@@ -140,7 +140,7 @@ def main():
         desc="Curated directory of major universities, journals, paper search portals, research institutions, hospitals and government agencies in the United States and China.",
         canonical="/directory", jsonld=jsonld, body_class="page-directory",
         tech_active="", bio_active="", markets_active="", trending_active="",
-        videos_active="", directory_active=' class="is-active"',
+        videos_active="", directory_active=' class="is-active"', tools_active="",
         kicker="Useful links · China &amp; U.S.",
         heading="Directory",
         sub="Hand-picked links: universities, journals, paper search, research institutions, hospitals and government agencies in the United States and China.",

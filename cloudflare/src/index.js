@@ -20,6 +20,7 @@ const LEGACY_HTML_PATHS = {
   '/trending.html': '/trending',
   '/videos.html': '/videos',
   '/directory.html': '/directory',
+  '/tools.html': '/tools',
 };
 
 // 这些栏目页从 KV 读最新 HTML（无扩展名路径）
@@ -226,6 +227,7 @@ export default {
         ['/trending', '0.9', 'hourly', ''],
         ['/videos', '0.9', 'hourly', ''],
         ['/directory', '0.6', 'monthly', ''],
+        ['/tools', '0.7', 'monthly', ''],
       ];
       const body = '<?xml version="1.0" encoding="UTF-8"?>\n'
         + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -293,7 +295,7 @@ export default {
     }
 
     // 静态栏目页：让 canonical / og:url / og:image 变成绝对地址
-    const htmlPaths = ['/', '/tech', '/bio', '/directory'];
+    const htmlPaths = ['/', '/tech', '/bio', '/directory', '/tools'];
     if ((request.method === 'GET' || request.method === 'HEAD') && htmlPaths.indexOf(url.pathname) !== -1) {
       const asset = await env.ASSETS.fetch(request);
       if ((asset.headers.get('content-type') || '').indexOf('text/html') === -1) return asset;

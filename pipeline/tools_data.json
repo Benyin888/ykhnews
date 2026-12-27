@@ -1,0 +1,181 @@
+{
+  "sections": [
+    {
+      "id": "morecalc",
+      "title": "More calculators",
+      "cn": "更多计算器",
+      "note": "Large calculator collections and graphing tools.",
+      "items": [
+        {"name": "Calculator.net", "en": "", "url": "https://www.calculator.net/", "desc": "Hundreds of free calculators."},
+        {"name": "Omni Calculator", "en": "", "url": "https://www.omnicalculator.com/", "desc": "Calculators for almost everything."},
+        {"name": "Inch Calculator", "en": "", "url": "https://www.inchcalculator.com/", "desc": "Feet, inches, fractions and DIY math."},
+        {"name": "Desmos", "en": "Graphing calculator", "url": "https://www.desmos.com/calculator", "desc": "Free graphing calculator."},
+        {"name": "WolframAlpha", "en": "", "url": "https://www.wolframalpha.com/", "desc": "Computational answers."},
+        {"name": "GeoGebra", "en": "Calculator", "url": "https://www.geogebra.org/calculator", "desc": "Graphing, geometry and algebra."},
+        {"name": "Symbolab", "en": "", "url": "https://www.symbolab.com/", "desc": "Math solver with steps."},
+        {"name": "RapidTables", "en": "", "url": "https://www.rapidtables.com/", "desc": "Conversions and reference tables."}
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money, tax & salary",
+      "cn": "钱、税与工资",
+      "note": "U.S. pay, tax, loan and savings calculators.",
+      "items": [
+        {"name": "Bankrate calculators", "en": "", "url": "https://www.bankrate.com/calculators/", "desc": "Mortgage, loan, savings and retirement."},
+        {"name": "NerdWallet calculators", "en": "", "url": "https://www.nerdwallet.com/calculator", "desc": "Financial calculators."},
+        {"name": "Zillow mortgage calculator", "en": "", "url": "https://www.zillow.com/mortgage-calculator/", "desc": "Estimate monthly mortgage payments."},
+        {"name": "SmartAsset paycheck calculator", "en": "", "url": "https://smartasset.com/taxes/paycheck-calculator", "desc": "Take-home pay by state."},
+        {"name": "SmartAsset income tax calculator", "en": "", "url": "https://smartasset.com/taxes/income-taxes", "desc": "Federal and state income tax."},
+        {"name": "IRS withholding estimator", "en": "", "url": "https://www.irs.gov/individuals/tax-withholding-estimator", "desc": "Official federal withholding check."},
+        {"name": "Where's My Refund?", "en": "IRS", "url": "https://www.irs.gov/refunds", "desc": "Check federal refund status."},
+        {"name": "SalesTaxHandbook", "en": "", "url": "https://www.salestaxhandbook.com/", "desc": "State and local sales tax rates."},
+        {"name": "Investor.gov compound interest", "en": "", "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator", "desc": "SEC compound interest calculator."},
+        {"name": "BLS inflation calculator", "en": "", "url": "https://www.bls.gov/data/inflation_calculator.htm", "desc": "U.S. inflation by year."},
+        {"name": "XE currency converter", "en": "", "url": "https://www.xe.com/currencyconverter/", "desc": "Live exchange rates."},
+        {"name": "OANDA currency converter", "en": "", "url": "https://www.oanda.com/currency-converter/", "desc": "Live and historical FX rates."},
+        {"name": "Bankrate auto loan calculator", "en": "", "url": "https://www.bankrate.com/loans/auto-loans/auto-loan-calculator/", "desc": "Monthly car payments."}
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Time & date",
+      "cn": "时间与日期",
+      "note": "Clocks, time zones and date tools.",
+      "items": [
+        {"name": "timeanddate.com", "en": "", "url": "https://www.timeanddate.com/", "desc": "World clocks, time zones, date calculators."},
+        {"name": "Date calculators", "en": "timeanddate.com", "url": "https://www.timeanddate.com/date/", "desc": "Duration, add or subtract days, weekdays."},
+        {"name": "Sunrise & sunset", "en": "timeanddate.com", "url": "https://www.timeanddate.com/sun/", "desc": "Sunrise, sunset and daylight."},
+        {"name": "WorldTimeBuddy", "en": "", "url": "https://www.worldtimebuddy.com/", "desc": "Meeting planner across time zones."},
+        {"name": "time.is", "en": "", "url": "https://time.is/", "desc": "Exact time anywhere."},
+        {"name": "Every Time Zone", "en": "", "url": "https://everytimezone.com/", "desc": "Visual time-zone comparison."},
+        {"name": "U.S. federal holidays", "en": "OPM", "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", "desc": "Official federal holiday calendar."}
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing, study & language",
+      "cn": "写作、学习与语言",
+      "note": "Dictionaries, grammar, citations and translation.",
+      "items": [
+        {"name": "Merriam-Webster", "en": "", "url": "https://www.merriam-webster.com/", "desc": "U.S. dictionary."},
+        {"name": "Dictionary.com", "en": "", "url": "https://www.dictionary.com/", "desc": "Definitions and usage."},
+        {"name": "Thesaurus.com", "en": "", "url": "https://www.thesaurus.com/", "desc": "Synonyms and antonyms."},
+        {"name": "Cambridge Dictionary", "en": "", "url": "https://dictionary.cambridge.org/", "desc": "Learner and bilingual dictionaries."},
+        {"name": "OneLook", "en": "Dictionary search", "url": "https://www.onelook.com/", "desc": "Search many dictionaries at once."},
+        {"name": "Urban Dictionary", "en": "", "url": "https://www.urbandictionary.com/", "desc": "Slang and idioms."},
+        {"name": "Grammarly", "en": "", "url": "https://www.grammarly.com/", "desc": "Grammar and spelling."},
+        {"name": "Hemingway Editor", "en": "", "url": "https://hemingwayapp.com/", "desc": "Readability and clear writing."},
+        {"name": "LanguageTool", "en": "", "url": "https://languagetool.org/", "desc": "Free grammar and style checker."},
+        {"name": "WordCounter", "en": "", "url": "https://wordcounter.net/", "desc": "Word and character counts."},
+        {"name": "ZoteroBib", "en": "", "url": "https://zbib.org/", "desc": "Free citation generator."},
+        {"name": "Purdue OWL", "en": "", "url": "https://owl.purdue.edu/owl/purdue_owl.html", "desc": "APA, MLA and Chicago guides."},
+        {"name": "Google Translate", "en": "", "url": "https://translate.google.com/", "desc": "Translation."},
+        {"name": "DeepL", "en": "Translator", "url": "https://www.deepl.com/translator", "desc": "High-quality translation."},
+        {"name": "Reverso", "en": "", "url": "https://www.reverso.net/", "desc": "Translation with example sentences."},
+        {"name": "Linguee", "en": "", "url": "https://www.linguee.com/", "desc": "Bilingual example sentences."},
+        {"name": "WordReference", "en": "", "url": "https://www.wordreference.com/", "desc": "Bilingual dictionaries."},
+        {"name": "AcronymFinder", "en": "", "url": "https://www.acronymfinder.com/", "desc": "Acronyms and abbreviations."}
+      ]
+    },
+    {
+      "id": "files",
+      "title": "Files, images & design",
+      "cn": "文件、图片与设计",
+      "note": "PDF, image, design and link tools.",
+      "items": [
+        {"name": "iLovePDF", "en": "", "url": "https://www.ilovepdf.com/", "desc": "Merge, split and compress PDFs."},
+        {"name": "Smallpdf", "en": "", "url": "https://smallpdf.com/", "desc": "PDF tools and converters."},
+        {"name": "PDF24 Tools", "en": "", "url": "https://tools.pdf24.org/en/", "desc": "Free PDF utilities."},
+        {"name": "TinyPNG", "en": "", "url": "https://tinypng.com/", "desc": "Compress PNG and JPEG."},
+        {"name": "Squoosh", "en": "", "url": "https://squoosh.app/", "desc": "Image compression in the browser."},
+        {"name": "remove.bg", "en": "", "url": "https://www.remove.bg/", "desc": "Remove image backgrounds."},
+        {"name": "CloudConvert", "en": "", "url": "https://cloudconvert.com/", "desc": "Convert between file formats."},
+        {"name": "Zamzar", "en": "", "url": "https://www.zamzar.com/", "desc": "Online file converter."},
+        {"name": "Photopea", "en": "", "url": "https://www.photopea.com/", "desc": "Free Photoshop-style editor."},
+        {"name": "Canva", "en": "", "url": "https://www.canva.com/", "desc": "Design templates and graphics."},
+        {"name": "Coolors", "en": "", "url": "https://coolors.co/", "desc": "Color palette generator."},
+        {"name": "Unsplash", "en": "", "url": "https://unsplash.com/", "desc": "Free stock photos."},
+        {"name": "Pexels", "en": "", "url": "https://www.pexels.com/", "desc": "Free photos and videos."},
+        {"name": "QR Code Monkey", "en": "", "url": "https://www.qrcode-monkey.com/", "desc": "Free QR code generator."},
+        {"name": "Bitly", "en": "", "url": "https://bitly.com/", "desc": "Link shortener."},
+        {"name": "WeTransfer", "en": "", "url": "https://wetransfer.com/", "desc": "Send large files."}
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Web & security",
+      "cn": "网络与安全",
+      "note": "Speed, password and connectivity checks.",
+      "items": [
+        {"name": "Speedtest by Ookla", "en": "", "url": "https://www.speedtest.net/", "desc": "Internet speed test."},
+        {"name": "Fast.com", "en": "", "url": "https://fast.com/", "desc": "Netflix speed test."},
+        {"name": "Have I Been Pwned", "en": "", "url": "https://haveibeenpwned.com/", "desc": "Check email and password breaches."},
+        {"name": "Bitwarden Password Generator", "en": "", "url": "https://bitwarden.com/password-generator/", "desc": "Strong random passwords."},
+        {"name": "WhatIsMyIPAddress", "en": "", "url": "https://whatismyipaddress.com/", "desc": "Your IP and location."},
+        {"name": "DownDetector", "en": "", "url": "https://downdetector.com/", "desc": "Is a service down?"},
+        {"name": "Is It Down Right Now?", "en": "", "url": "https://www.isitdownrightnow.com/", "desc": "Website status checker."},
+        {"name": "Cloudflare Radar", "en": "", "url": "https://radar.cloudflare.com/", "desc": "Internet traffic and outages."}
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel, weather & packages",
+      "cn": "出行、天气与快递",
+      "note": "Maps, flights, weather and package tracking.",
+      "items": [
+        {"name": "Google Maps", "en": "", "url": "https://www.google.com/maps", "desc": "Maps, directions and traffic."},
+        {"name": "Waze", "en": "", "url": "https://www.waze.com/", "desc": "Community traffic and navigation."},
+        {"name": "Google Flights", "en": "", "url": "https://www.google.com/travel/flights", "desc": "Flight search."},
+        {"name": "Kayak", "en": "", "url": "https://www.kayak.com/", "desc": "Flights, hotels and cars."},
+        {"name": "Skyscanner", "en": "", "url": "https://www.skyscanner.com/", "desc": "Flight comparison."},
+        {"name": "FlightAware", "en": "", "url": "https://www.flightaware.com/", "desc": "Live flight tracking."},
+        {"name": "GasBuddy", "en": "", "url": "https://www.gasbuddy.com/", "desc": "Gas prices near you."},
+        {"name": "FuelEconomy.gov", "en": "", "url": "https://www.fueleconomy.gov/", "desc": "MPG and fuel cost data."},
+        {"name": "Weather.com", "en": "", "url": "https://weather.com/", "desc": "The Weather Channel."},
+        {"name": "AccuWeather", "en": "", "url": "https://www.accuweather.com/", "desc": "Local and long-range forecasts."},
+        {"name": "National Weather Service", "en": "", "url": "https://www.weather.gov/", "desc": "U.S. official forecasts and alerts."},
+        {"name": "Windy", "en": "", "url": "https://www.windy.com/", "desc": "Wind and weather maps."},
+        {"name": "USPS tracking", "en": "", "url": "https://tools.usps.com/go/TrackConfirmAction_input", "desc": "Track USPS packages."},
+        {"name": "UPS tracking", "en": "", "url": "https://www.ups.com/track", "desc": "Track UPS packages."},
+        {"name": "FedEx tracking", "en": "", "url": "https://www.fedex.com/en-us/tracking.html", "desc": "Track FedEx packages."},
+        {"name": "USPS ZIP Code Lookup", "en": "", "url": "https://tools.usps.com/zip-code-lookup.htm", "desc": "Find ZIP codes."},
+        {"name": "USPS postage calculator", "en": "", "url": "https://postcalc.usps.com/", "desc": "Postage prices."}
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Reference & fact-check",
+      "cn": "参考与查证",
+      "note": "Encyclopedias, archives and fact-checking.",
+      "items": [
+        {"name": "Wikipedia", "en": "", "url": "https://www.wikipedia.org/", "desc": "Free encyclopedia."},
+        {"name": "Encyclopaedia Britannica", "en": "", "url": "https://www.britannica.com/", "desc": "Encyclopedia."},
+        {"name": "CIA World Factbook", "en": "", "url": "https://www.cia.gov/the-world-factbook/", "desc": "Country profiles and data."},
+        {"name": "Wayback Machine", "en": "", "url": "https://web.archive.org/", "desc": "Archived web pages."},
+        {"name": "Snopes", "en": "", "url": "https://www.snopes.com/", "desc": "Rumors and fact checks."},
+        {"name": "PolitiFact", "en": "", "url": "https://www.politifact.com/", "desc": "Political fact-checking."},
+        {"name": "FactCheck.org", "en": "", "url": "https://www.factcheck.org/", "desc": "Fact-checking U.S. politics."},
+        {"name": "AllSides", "en": "", "url": "https://www.allsides.com/", "desc": "Media bias and news comparison."},
+        {"name": "Ground News", "en": "", "url": "https://ground.news/", "desc": "Compare news coverage and bias."},
+        {"name": "Pew Research Center", "en": "", "url": "https://www.pewresearch.org/", "desc": "Public opinion and social research."},
+        {"name": "Google Trends", "en": "", "url": "https://trends.google.com/", "desc": "Search interest by region and time."}
+      ]
+    },
+    {
+      "id": "everyday",
+      "title": "Everyday & classroom",
+      "cn": "日常与课堂",
+      "note": "Random pickers, timers, baking and price history.",
+      "items": [
+        {"name": "Wheel of Names", "en": "", "url": "https://wheelofnames.com/", "desc": "Random name and choice picker."},
+        {"name": "Random.org", "en": "", "url": "https://www.random.org/", "desc": "True random numbers and coin flip."},
+        {"name": "Online Stopwatch", "en": "", "url": "https://www.online-stopwatch.com/", "desc": "Timer and stopwatch."},
+        {"name": "King Arthur Ingredient Weight Chart", "en": "", "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart", "desc": "Cups to grams for baking."},
+        {"name": "Numbeo", "en": "", "url": "https://www.numbeo.com/cost-of-living/", "desc": "Cost of living by city."},
+        {"name": "CamelCamelCamel", "en": "", "url": "https://camelcamelcamel.com/", "desc": "Amazon price history."},
+        {"name": "Keepa", "en": "", "url": "https://keepa.com/", "desc": "Amazon price tracker."}
+      ]
+    }
+  ]
+}

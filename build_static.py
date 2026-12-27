@@ -86,7 +86,8 @@ def build(out_dir, min_sources=3, force=False, site_url=""):
         pages = [("/", "1.0", "hourly", lastmod), ("/tech", "0.8", "daily", ""),
                  ("/bio", "0.8", "daily", ""), ("/markets", "0.9", "hourly", ""),
                  ("/trending", "0.9", "hourly", ""), ("/videos", "0.9", "hourly", ""),
-                 ("/directory", "0.6", "monthly", "")]
+                 ("/directory", "0.6", "monthly", ""),
+                 ("/tools", "0.7", "monthly", "")]
         parts = ['<?xml version="1.0" encoding="UTF-8"?>',
                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         for p, prio, freq, lm in pages:

@@ -8,6 +8,8 @@ Sortwater 唯一入口：新闻快照 + Markets（证券）+ Tech/Bio，都从�
     python build_all.py --trending     # 8 个热榜 → static/trending.html + KV trending_html
     python build_all.py --trending     # 8 个热榜 → static/trending.html + KV trending_html
     python build_all.py --sections     # Tech + Bio → static/tech.html、bio.html（保留 7 天）
+    python build_all.py --directory    # Directory 网址导航（静态）
+    python build_all.py --tools        # Tools 计算器 + 工具外链（静态）
     python build_all.py --all          # 全都跑
 
 工作流里的节奏：
@@ -145,6 +147,12 @@ def do_directory():
     sync_local(["directory.html"])
 
 
+def do_tools():
+    """Tools（站内计算器 + 日常工具外链）：纯静态，没有定时任务。"""
+    run([sys.executable, os.path.join(PIPELINE, "tools_build.py")], ROOT, "Tools page")
+    sync_local(["tools.html"])
+
+
 def do_sections(days):
     """Tech + Bio：两条管线各在自己的工作目录里跑，再统一渲染成本站页面。"""
     tech_dir = os.path.join(WORK, "tech")
@@ -183,13 +191,14 @@ def main():
     ap.add_argument("--trending", action="store_true", help="Trending（热搜）→ static/trending.html + KV")
     ap.add_argument("--videos", action="store_true", help="Videos（热门视频）→ static/videos.html + KV")
     ap.add_argument("--directory", action="store_true", help="Directory（网址导航）→ static/directory.html（静态）")
+    ap.add_argument("--tools", action="store_true", help="Tools（计算器 + 工具导航）→ static/tools.html（静态）")
     ap.add_argument("--sections", action="store_true", help="Tech/Bio 日报 → static/*.html")
     ap.add_argument("--all", action="store_true", help="全都跑")
     ap.add_argument("--days", default="7", help="Tech/Bio 的回溯天数，默认 7")
     args = ap.parse_args()
 
     if not (args.news or args.markets or args.trending or args.videos
-            or args.directory or args.sections or args.all):
+            or args.directory or args.tools or args.sections or args.all):
         ap.print_help()
         return 2
 
@@ -204,6 +213,8 @@ def main():
         do_videos()
     if args.directory or args.all:
         do_directory()
+    if args.tools or args.all:
+        do_tools()
     if args.sections or args.all:
         do_sections(args.days)
 
