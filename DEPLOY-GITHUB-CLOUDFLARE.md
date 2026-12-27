@@ -14,7 +14,7 @@
 ```
 GitHub 仓库 Benyin888/ykhnews（Public）
 ├── .github/workflows/
-│   ├── deploy-worker.yml        手动：部署 Worker + 全部静态文件
+│   ├── deploy-worker.yml        手动：先重建 Tech/Bio，再部署 Worker + 全部静态文件
 │   ├── cloudflare-sync.yml      每 10 分钟：新闻 + Markets + Trending → 写 KV
 │   ├── sections-sync.yml        每小时：Tech + Bio → 重建页面并部署
 │   ├── videos-sync.yml          每 30 分钟：YouTube 热门视频 → KV
@@ -185,6 +185,10 @@ Actions → 左侧 **「部署 Worker（免费版）」** → 右上 **Run workf
 - 点绿色 **Run workflow**
 
 等 1–2 分钟变绿。日志最后应显示类似：
+
+> 这个 workflow 会先跑一次 `python3 build_all.py --sections --days 7`，再执行 `wrangler deploy`。
+> 因为手动部署会把仓库里的 `static/tech.html` / `bio.html` 一起上传，而仓库里这两页可能很旧；
+> 不先重建的话，`/tech`、`/bio` 会被覆盖回旧日期，直到下一次定时 Tech/Bio 任务跑完才恢复。
 
 ```
 Published sortwater (…)

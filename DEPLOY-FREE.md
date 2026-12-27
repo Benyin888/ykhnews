@@ -225,7 +225,7 @@ GitHub 仓库 → **Settings** → 左栏 **Secrets and variables** → **Action
 GitHub 仓库 → **Actions** 标签页 → 左栏点 **部署 Worker（免费版）** →
 右边 **Run workflow** → 下拉框保持默认 `wrangler.free.toml` → 绿色 **Run workflow**。
 
-等十几秒刷新页面，会出现一条运行记录。点进去看 **wrangler deploy** 这一步的日志，
+等 2–3 分钟（它会先重建 Tech/Bio 再部署）刷新页面，会出现一条运行记录。点进去看 **wrangler deploy** 这一步的日志，
 成功的话末尾会有类似：
 
 ```
@@ -447,7 +447,7 @@ sortwater/                                    ← 推到 GitHub 的就是这个�
 └── .github/workflows/
     ├── cloudflare-sync.yml                 新闻 + Markets：每 10 分钟写 KV
     ├── sections-sync.yml                   Tech/Bio：每小时抓取 + 部署静态页
-    ├── deploy-worker.yml                   手动点一下部署 Worker
+    ├── deploy-worker.yml                   手动：重建 Tech/Bio 后部署 Worker
     └── keepalive.yml                       每天提交一次，防止公共仓库被停用
 ```
 

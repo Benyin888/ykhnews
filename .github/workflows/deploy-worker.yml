@@ -2,6 +2,11 @@
 #
 # 用法：Actions 页 →「部署 Worker（免费版）」→ Run workflow → 选配置文件 → 跑
 #
+# 注意：这个 workflow 会先重建 Tech / Bio 静态页，再部署。
+# 原因是 wrangler deploy 会连同仓库里的 static/*.html 一起上传；
+# 而仓库里的 tech.html / bio.html 只有定时任务才会刷新，可能很旧。
+# 不先重建的话，手动部署会把线上刚生成的 Tech/Bio 页面覆盖回旧日期。
+#
 # 需要两个 secret（和云同步用的是同一套）：
 #   CF_API_TOKEN   权限要包含 Workers Scripts:Edit + Workers KV Storage:Edit
 #                  （直接选「Edit Cloudflare Workers」模板最省事）
@@ -34,10 +39,17 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 重建 Tech / Bio（避免仓库里的旧页覆盖线上）
+        run: python3 build_all.py --sections --days 7
 
       - uses: actions/setup-node@v4
         with:

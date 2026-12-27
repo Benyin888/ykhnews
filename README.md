@@ -98,6 +98,10 @@ cd sortwater && npm install --prefix cloudflare   # 只有 wrangler
 npx --prefix cloudflare wrangler deploy -c cloudflare/wrangler.free.toml
 ```
 
+> 注意：`wrangler deploy` 会连同本地 `static/` 一起上传。如果本地 `static/tech.html` / `bio.html`
+> 是很久以前提交的旧页面，这样部署会把线上刚生成的 Tech/Bio 覆盖回旧日期。
+> 请先跑 `python build_all.py --sections --days 7`，或直接用 Actions 里的「部署 Worker（免费版）」（它会自动先重建）。
+
 ---
 
 ## 为什么要做「事件」而不只是标题列表
@@ -349,7 +353,7 @@ sortwater/                       ← 推到 GitHub 的就是这个文件夹
 └── .github/workflows/
     ├── cloudflare-sync.yml    每 10 分钟：新闻 + Markets + Trending → KV
     ├── sections-sync.yml      每小时：Tech / Bio 重建 + 部署
-    ├── deploy-worker.yml      手动部署 Worker
+    ├── deploy-worker.yml      手动部署 Worker（先重建 Tech/Bio）
     └── keepalive.yml          每日保活提交（防 60 天停用定时任务）
 ```
 
